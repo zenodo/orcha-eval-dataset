@@ -1,5 +1,21 @@
 {
   "doi": "10.1007/s42452-022-05122-9",
+  "issn": [
+    {
+      "value": "2523-3963",
+      "type": "print"
+    },
+    {
+      "value": "2523-3971",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "SN Applied Sciences",
+    "volume": "4",
+    "issue": "8",
+    "article_number": "235"
+  },
   "title": "Influence of the high granularity calorimeter stainless steel absorbers onto the Compact Muon Solenoid inner magnetic field",
   "publication_date": "2022-07-27",
   "language": "English",

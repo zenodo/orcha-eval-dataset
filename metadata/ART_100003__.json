@@ -1,5 +1,17 @@
 {
   "doi": "10.1140/epjc/s10052-026-15502-9",
+  "issn": [
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "86",
+    "issue": "3",
+    "article_number": "289"
+  },
   "title": "Measurement of the cosmic-ray rate over the period 2019–2025 at very high latitude (78.9°N)",
   "publication_date": "2026-03-20",
   "language": "English",
