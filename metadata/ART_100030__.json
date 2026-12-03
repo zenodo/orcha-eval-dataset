@@ -1,5 +1,17 @@
 {
   "doi": "10.1063/5.0326525",
+  "issn": [
+    {
+      "value": "2166-532X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "APL Materials",
+    "volume": "14",
+    "issue": "4",
+    "article_number": "041103"
+  },
   "title": "Anisotropic crystallization of orthorhombic ScSi on Si(001) substrates",
   "publication_date": "2026-04-10",
   "language": "English",

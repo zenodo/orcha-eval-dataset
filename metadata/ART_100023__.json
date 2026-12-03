@@ -1,5 +1,17 @@
 {
   "doi": "10.1088/0004-637X/808/2/106",
+  "issn": [
+    {
+      "value": "1538-4357",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The Astrophysical Journal",
+    "volume": "808",
+    "issue": "2",
+    "pages": "106"
+  },
   "title": "MAPPING THE OUTER EDGE OF THE YOUNG STELLAR CLUSTER IN THE GALACTIC CENTER",
   "publication_date": "2015-07-27",
   "language": "English",

@@ -1,5 +1,21 @@
 {
   "doi": "10.1126/science.53.1373.389-b",
+  "issn": [
+    {
+      "value": "0036-8075",
+      "type": "print"
+    },
+    {
+      "value": "1095-9203",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Science",
+    "volume": "53",
+    "issue": "1373",
+    "pages": "389-389"
+  },
   "title": "ATMOSPHERIC POLLUTION",
   "publication_date": "1922-06-02",
   "language": "English",

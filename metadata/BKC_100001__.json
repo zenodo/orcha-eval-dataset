@@ -1,5 +1,15 @@
 {
   "doi": "10.1007/978-3-031-60931-2_4",
+  "issn": [
+    {
+      "value": "2213-1965",
+      "type": "print"
+    },
+    {
+      "value": "2213-1973",
+      "type": "electronic"
+    }
+  ],
   "title": "Tracing Different Types of Local Economic Benefits of RIs: The Case Study of LHC",
   "publication_date": "2025",
   "language": "English",
