@@ -1,5 +1,17 @@
 {
   "doi": "10.1088/1748-0221/21/02/P02014",
+  "issn": [
+    {
+      "value": "1748-0221",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Instrumentation",
+    "volume": "21",
+    "issue": "02",
+    "pages": "P02014"
+  },
   "title": "Investigation of the FastIC+ ASIC for timing characterisation of heterostructured scintillators and BGO",
   "publication_date": "2026-02-05",
   "language": "English",

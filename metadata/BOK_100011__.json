@@ -1,5 +1,15 @@
 {
   "doi": "10.1007/978-3-031-91167-5",
+  "issn": [
+    {
+      "value": "0939-9585",
+      "type": "print"
+    },
+    {
+      "value": "2197-9359",
+      "type": "electronic"
+    }
+  ],
   "title": "Together Again for Geodesy",
   "subtitle": "Proceedings of the General Assembly of the International Association of Geodesy, Berlin, Germany, 11–20 July, 2023",
   "publication_date": "2025",

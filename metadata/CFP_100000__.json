@@ -1,5 +1,17 @@
 {
   "doi": "10.1088/1748-0221/21/04/C04028",
+  "issn": [
+    {
+      "value": "1748-0221",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Instrumentation",
+    "volume": "21",
+    "issue": "04",
+    "pages": "C04028"
+  },
   "title": "First prototype of a low-power timing chip for strip LGAD readout: LATRIC0",
   "publication_date": "2026-04-14",
   "language": "English",

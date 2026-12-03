@@ -1,5 +1,17 @@
 {
   "doi": "10.1088/1748-0221/19/05/P05021",
+  "issn": [
+    {
+      "value": "1748-0221",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Instrumentation",
+    "volume": "19",
+    "issue": "05",
+    "pages": "P05021"
+  },
   "title": "Improvement on the linearity response of PandaX-4T with new photomultiplier tube bases",
   "publication_date": "2024-05-10",
   "language": "English",

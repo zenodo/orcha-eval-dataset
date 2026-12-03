@@ -1,5 +1,25 @@
 {
   "doi": " 10.1109/TASC.2026.3661477",
+  "issn": [
+    {
+      "value": "1051-8223",
+      "type": "print"
+    },
+    {
+      "value": "1558-2515",
+      "type": "electronic"
+    },
+    {
+      "value": "2378-7074",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IEEE Transactions on Applied Superconductivity",
+    "volume": "36",
+    "issue": "5",
+    "pages": "1-5"
+  },
   "title": "AC Loss Measurement and Validation of an HTS Soldered Stack Cable for Accelerator Magnets",
   "publication_date": "2026-02-06",
   "language": "English",

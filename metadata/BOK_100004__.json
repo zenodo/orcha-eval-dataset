@@ -1,5 +1,15 @@
 {
   "doi": "10.1007/978-3-031-59120-4",
+  "issn": [
+    {
+      "value": "0921-3767",
+      "type": "print"
+    },
+    {
+      "value": "2352-3905",
+      "type": "electronic"
+    }
+  ],
   "title": "Noncommutative Geometry and Particle Physics",
   "publication_date": "2025",
   "language": "English",

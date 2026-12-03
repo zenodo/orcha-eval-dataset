@@ -1,5 +1,17 @@
 {
   "doi": "10.1088/1748-0221/21/01/C01008",
+  "issn": [
+    {
+      "value": "1748-0221",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Instrumentation",
+    "volume": "21",
+    "issue": "01",
+    "pages": "C01008"
+  },
   "title": "Up-to-date test beam results of ATLAS ITk pixel sensors and modules",
   "publication_date": "2026-01-09",
   "language": "English",

@@ -1,5 +1,17 @@
 {
   "doi": "10.1038/s41467-025-66912-4",
+  "issn": [
+    {
+      "value": "2041-1723",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Nature Communications",
+    "volume": "16",
+    "issue": "1",
+    "article_number": "11710"
+  },
   "title": "Dynamical development of strength and stability of asteroid material under 440 GeV proton beam irradiation",
   "publication_date": "2025-11-28",
   "language": "English",

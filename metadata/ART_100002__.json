@@ -1,5 +1,21 @@
 {
   "doi": "10.3847/1538-4357/ae5938",
+  "issn": [
+    {
+      "value": "0004-637X",
+      "type": "print"
+    },
+    {
+      "value": "1538-4357",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The Astrophysical Journal",
+    "volume": "1002",
+    "issue": "1",
+    "pages": "8"
+  },
   "title": "The DREAMS Project: Disentangling the Impact of Halo-to-halo Variance and Baryonic Feedback on Milky Way Dark Matter Density Profiles",
   "publication_date": "2026-05-01",
   "language": "English",

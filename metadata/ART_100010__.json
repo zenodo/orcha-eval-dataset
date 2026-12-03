@@ -1,5 +1,17 @@
 {
   "doi": "10.1016/j.radphyschem.2026.113884",
+  "issn": [
+    {
+      "value": "0969-806X",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Radiation Physics and Chemistry",
+    "volume": "245",
+    "pages": "113884",
+    "article_number": "113884"
+  },
   "title": "Production of negatively charged atomic ions inside a linear Paul trap for theformation of antiprotonic atoms",
   "publication_date": "2026-03-31",
   "language": "English",

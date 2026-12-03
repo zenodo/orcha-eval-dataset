@@ -1,5 +1,17 @@
 {
   "doi": "10.1140/epjc/s10052-026-15570-x",
+  "issn": [
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "86",
+    "issue": "5",
+    "article_number": "451"
+  },
   "title": "Amplification of energy of low-energy neutrinos",
   "publication_date": "2026-05-02",
   "language": "English",
