@@ -1,5 +1,17 @@
 {
   "doi": "10.3390/app14010387",
+  "issn": [
+    {
+      "value": "2076-3417",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Applied Sciences",
+    "volume": "14",
+    "issue": "1",
+    "pages": "387"
+  },
   "title": "Quantum Information with Integrated Photonics",
   "publication_date": "2023-12-31",
   "language": "English",

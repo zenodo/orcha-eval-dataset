@@ -1,5 +1,21 @@
 {
   "doi": "10.1088/1742-6596/3206/1/012065",
+  "issn": [
+    {
+      "value": "1742-6588",
+      "type": "print"
+    },
+    {
+      "value": "1742-6596",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Physics: Conference Series",
+    "volume": "3206",
+    "issue": "1",
+    "pages": "012065"
+  },
   "title": "Development of the Topological Trigger for LHCb Run 3",
   "publication_date": "2026",
   "language": "English",

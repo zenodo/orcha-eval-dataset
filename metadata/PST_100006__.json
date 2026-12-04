@@ -1,5 +1,18 @@
 {
   "doi": "10.1016/j.jcyt.2026.102246",
+  "issn": [
+    {
+      "value": "1465-3249",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Cytotherapy",
+    "volume": "28",
+    "issue": "5",
+    "pages": "102246",
+    "article_number": "102246"
+  },
   "title": "INDUCED MESENCHYMAL STEM/STROMAL CELLS (MSC) PRODUCE LESS SYSTEMIC CELLULAR IMMUNE RESPONSE THAN PRIMARY MSC AFTER IN VIVO ALLOGENEIC ADMINISTRATION IN THE HORSE",
   "publication_date": null,
   "language": "English",

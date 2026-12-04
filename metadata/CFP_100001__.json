@@ -1,5 +1,16 @@
 {
   "doi": "10.1051/epjconf/202533701026",
+  "issn": [
+    {
+      "value": "2100-014X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "EPJ Web of Conferences",
+    "volume": "337",
+    "pages": "01026"
+  },
   "title": "Low-latency AI for triggering on electrons at High Luminosity LHC with the CMS Level-1 hardware Trigger",
   "publication_date": "2025",
   "language": "English",

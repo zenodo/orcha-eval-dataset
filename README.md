@@ -77,6 +77,27 @@ uv run python3 scripts/check_dataset.py --fetch-remote
 This check requires network access and fails on download errors or mismatched bytes.
 It does not save downloaded documents or change the manifest.
 
+## Journal information
+
+`scripts/add_journal_info.py` looks up each record's DOI in the Crossref API
+and adds two fields after `doi` when Crossref has them:
+
+- `issn`: the print and/or electronic ISSNs of the journal or book series.
+- `journal` (journal articles only): `title`, `volume`, `issue`, `pages`,
+  and `article_number`.
+
+Records without a DOI, or with a DOI that Crossref does not know
+(such as Zenodo or arXiv DOIs), are left unchanged.
+The script is safe to rerun.
+
+It changes metadata files, so rebuild and check the manifest afterwards:
+
+```bash
+uv run python3 scripts/add_journal_info.py
+uv run python3 scripts/build_manifest.py
+uv run python3 scripts/check_dataset.py
+```
+
 ## Zenodo publishing
 
 The publishing script creates a new Zenodo record or a new version

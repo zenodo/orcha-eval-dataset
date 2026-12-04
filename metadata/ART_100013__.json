@@ -1,5 +1,17 @@
 {
   "doi": "10.1103/1jh5-65xh",
+  "issn": [
+    {
+      "value": "2469-9888",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review Accelerators and Beams",
+    "volume": "29",
+    "issue": "3",
+    "article_number": "033101"
+  },
   "title": "RF characterization of 1.3 GHz one-cell Nb/Cu full-seamless cavities manufactured by hydroforming",
   "publication_date": "2026-03-02",
   "language": "English",

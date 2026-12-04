@@ -1,5 +1,15 @@
 {
   "doi": "10.21468/SciPostPhysCommRep.15",
+  "issn": [
+    {
+      "value": "3051-3197",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "SciPost Physics Community Reports",
+    "article_number": "15"
+  },
   "title": "Simplified template cross sections – Stage 1.1 and 1.2",
   "publication_date": "2026-01-07",
   "language": "English",
