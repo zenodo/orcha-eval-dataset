@@ -19,9 +19,8 @@ JOURNAL_FIELDS = {
     "article-number": "article_number",
 }
 
-# A page or page range under 1000, like "8" or "10-15". Crossref sometimes has
-# electronic IDs such as "012125" or "P05021" instead, which aren't printed as
-# page numbers in the PDF.
+# A page or page range under 1000, like "8" or "10-15". Some publishers put the
+# article number, such as "012125" or "P05021", in Crossref's page field instead.
 PAGES = re.compile(r"[1-9]\d{0,2}(-[1-9]\d{0,2})?")
 
 
@@ -37,8 +36,11 @@ def fetch_fields(session: requests.Session, doi: str) -> dict:
         fields["issn"] = work["issn-type"]
     if work.get("type") == "journal-article":
         journal = {key: work[k] for k, key in JOURNAL_FIELDS.items() if work.get(k)}
-        if not PAGES.fullmatch(journal.get("pages", "")):
-            journal.pop("pages", None)
+        pages = journal.pop("pages", "")
+        if PAGES.fullmatch(pages):
+            journal["pages"] = pages
+        elif pages and "article_number" not in journal:
+            journal["article_number"] = pages
         if "title" in journal:
             journal["title"] = journal["title"][0]
             fields["journal"] = journal

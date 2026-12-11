@@ -13,7 +13,8 @@
   "journal": {
     "title": "Journal of Physics: Conference Series",
     "volume": "3206",
-    "issue": "1"
+    "issue": "1",
+    "article_number": "012130"
   },
   "title": "Speeding up Madgraph5 aMC@NLO through CPU vectorization and GPU offloading: towards a first alpha release",
   "publication_date": "2023-12-08",
