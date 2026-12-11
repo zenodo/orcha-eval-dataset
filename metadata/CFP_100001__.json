@@ -8,7 +8,8 @@
   ],
   "journal": {
     "title": "EPJ Web of Conferences",
-    "volume": "337"
+    "volume": "337",
+    "article_number": "01026"
   },
   "title": "Low-latency AI for triggering on electrons at High Luminosity LHC with the CMS Level-1 hardware Trigger",
   "publication_date": "2025",

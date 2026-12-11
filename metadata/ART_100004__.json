@@ -13,7 +13,8 @@
   "journal": {
     "title": "Journal of Physics: Conference Series",
     "volume": "3206",
-    "issue": "1"
+    "issue": "1",
+    "article_number": "012125"
   },
   "title": "Towards an open-source framework to perform quantum calibration and characterization",
   "publication_date": "2026",

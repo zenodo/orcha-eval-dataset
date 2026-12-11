@@ -52,8 +52,8 @@
       },
       "metadata": {
         "path": "metadata/ART_100004__.json",
-        "sha256": "f8fba405ce7ea2e986897dc9f36d935ae9cf38e115dc51f07ef2c0c1274c7046",
-        "size": 3505
+        "sha256": "5964f8a11d88f23a4df3c2a73af75f62ea8f84aefb139255b63c453220cbab16",
+        "size": 3537
       }
     },
     "ART_100008__": {
@@ -150,8 +150,8 @@
       },
       "metadata": {
         "path": "metadata/ART_100015__.json",
-        "sha256": "e00298a150d2c9dba6ae7c554955931a7593b669af73b64a736028f020b3664f",
-        "size": 4080
+        "sha256": "c49260323cdd4f1f82b49e0c3c0c82475a1a93804b48e04db1c4b1b9c1a67e98",
+        "size": 4112
       }
     },
     "ART_100016__": {
@@ -164,8 +164,8 @@
       },
       "metadata": {
         "path": "metadata/ART_100016__.json",
-        "sha256": "f755ee160455af3b507ea0e668c87897129a6ceb2b38aab7e4d4c64406b15105",
-        "size": 3143
+        "sha256": "81b37dbb6e5e64f1a1c3dddf44b22e96a7ceef5994e042d145b92c0e4b1b2ea1",
+        "size": 3175
       }
     },
     "ART_100017__": {
@@ -192,8 +192,8 @@
       },
       "metadata": {
         "path": "metadata/ART_100018__.json",
-        "sha256": "28941e230dbe947aa2c5b53d8a4da515c1f158eff0aa62952bef886bffb375ee",
-        "size": 5871
+        "sha256": "e3d5205019fdb2e1e52733923acdb954e1f6a764be4fd841cba024353f5c7e8d",
+        "size": 5903
       }
     },
     "ART_100019__": {
@@ -766,8 +766,8 @@
       },
       "metadata": {
         "path": "metadata/CFP_100000__.json",
-        "sha256": "8c80adf4332d318979458b6a989ec1440b5606ef06be085ac18b25a85dad8fd5",
-        "size": 8825
+        "sha256": "e0534fac35e4e1f16bacd195cef3208b4606ada3a72b4f1aed831f77235237fb",
+        "size": 8857
       }
     },
     "CFP_100001__": {
@@ -780,8 +780,8 @@
       },
       "metadata": {
         "path": "metadata/CFP_100001__.json",
-        "sha256": "50000b052eb7c99bd76742cad05000640cbec25b1a944107542f2b600671a907",
-        "size": 2464
+        "sha256": "1a03a2ab6a772f7c3f7ccf1c4642d4d1045fcf538a1327cd3a16fadcf80e6510",
+        "size": 2495
       }
     },
     "CFP_100002__": {
@@ -794,8 +794,8 @@
       },
       "metadata": {
         "path": "metadata/CFP_100002__.json",
-        "sha256": "f3607859bba468d72639d02dde66e7a720b382d8ee3da42020e49e978e3a7da2",
-        "size": 5056
+        "sha256": "5c5fa92fe84dc36de825de05e731daca0be797e7210fbe1b8b837788364d1d7a",
+        "size": 5088
       }
     },
     "CFP_100003__": {
@@ -851,8 +851,8 @@
       },
       "metadata": {
         "path": "metadata/CFP_100006__.json",
-        "sha256": "00dfb0d429054828ae2314cba0cba5f1bbee2bde9acb692b0934abec8547f283",
-        "size": 4903
+        "sha256": "80b3e7666f0636ff76be7aa32e61d5524fda76000e93b10a58cb9a913dbad15c",
+        "size": 4935
       }
     },
     "CFP_100007__": {

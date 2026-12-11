@@ -86,8 +86,9 @@ and adds two fields after `doi` when Crossref has them:
 - `journal` (journal articles only): `title`, `volume`, `issue`, `pages`,
   and `article_number`.
   `pages` is kept only when it is a page or page range under 1000
-  (like `8` or `10-15`), since some journals register electronic IDs
-  (like `012125`) that are not printed as page numbers.
+  (like `8` or `10-15`). Some publishers put the article number
+  (like `012125`) in Crossref's page field; it is moved to `article_number`
+  when that is empty.
 
 Records without a DOI, or with a DOI that Crossref does not know
 (such as Zenodo or arXiv DOIs), are left unchanged.
