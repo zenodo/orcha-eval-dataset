@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from pathlib import Path
 from urllib.parse import quote
 
@@ -25,7 +26,12 @@ PAGES = re.compile(r"[1-9]\d{0,2}(-[1-9]\d{0,2})?")
 
 
 def fetch_fields(session: requests.Session, doi: str) -> dict:
-    response = session.get("https://api.crossref.org/works/" + quote(doi, safe=""))
+    url = "https://api.crossref.org/works/" + quote(doi, safe="")
+    for attempt in range(5):
+        response = session.get(url)
+        if response.status_code != 429:  # rate limited
+            break
+        time.sleep(int(response.headers.get("Retry-After", 0)) or 2**attempt)
     if response.status_code == 404:  # not a Crossref DOI, e.g. Zenodo or arXiv
         return {}
     response.raise_for_status()
