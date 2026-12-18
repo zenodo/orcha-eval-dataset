@@ -1,9 +1,18 @@
 {
   "doi": null,
   "title": "EVALUATION REPORT 2025",
-  "publication_date": null,
+  "publication_date": "2025",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Alberto Di Meglio",

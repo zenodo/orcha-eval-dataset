@@ -16,6 +16,19 @@
   "publication_date": "2025-11-28",
   "language": "English",
   "abstract": "Asteroid materials experience rapid thermoelastic and plastic stress evolution when subjected to high-energy irradiation – an effect that has not previously been captured through non-destructive, time-resolved experiments. Yet, accurate modeling of asteroid deflection scenarios, such as those proposed for planetary defense, critically depends on precise knowledge of the material’s mechanical behavior under extreme conditions to predict kinetic energy transfer and orbital deviation. In an experimental campaign at CERN’s High Radiation to Materials facility (HiRadMat), we irradiated a Campo del Cielo iron meteorite sample with 440 GeV protons from the Super Proton Synchrotron. Using Laser Doppler Vibrometry, we captured the resulting thermally induced stress waves in real time. Our results demonstrate that asteroid materials can absorb significantly more energy without structural failure than normal material parameters would suggest. Crucially, we were able to reproduce–under controlled laboratory conditions–the discrepancy factor observed between laboratory-derived yield strength values and those inferred from atmospheric meteor breakup events.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2025",
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon Europe",
+      "grant_number": "101057511"
+    },
+    {
+      "funder_name": "UKRI",
+      "grant_number": "EP/Y035038/1"
+    }
+  ],
   "authors": [
     {
       "name": "Melanie Bochmann",
@@ -76,7 +89,7 @@
       "orcid": null
     },
     {
-      "name": "M. Ambarki",
+      "name": "Mohamed Ambarki",
       "affiliation": [
         {
           "name": "European Organization for Nuclear Research (CERN)",
@@ -134,7 +147,7 @@
       "orcid": null
     },
     {
-      "name": "A. Ebn Rahmoun",
+      "name": "Aboubakr Ebn Rahmoun",
       "affiliation": [
         {
           "name": "European Organization for Nuclear Research (CERN)",
@@ -144,7 +157,7 @@
       "orcid": null
     },
     {
-      "name": "A. M. Goillot",
+      "name": "Alice Marie Goillot",
       "affiliation": [
         {
           "name": "European Organization for Nuclear Research (CERN)",
@@ -222,7 +235,7 @@
       "orcid": "0000-0002-5545-0346"
     },
     {
-      "name": "J.-M. Quetsch",
+      "name": "Jean-Marc Quetsch",
       "affiliation": [
         {
           "name": "European Organization for Nuclear Research (CERN)",
@@ -282,14 +295,14 @@
       "orcid": "0000-0003-2575-3730"
     },
     {
-      "name": "E. Soria",
+      "name": "Enrica Soria",
       "affiliation": [
         {
           "name": "European Organization for Nuclear Research (CERN)",
           "ror": "01ggx4157"
         }
       ],
-      "orcid": null
+      "orcid": "0000-0002-1364-6439"
     },
     {
       "name": "Vasiliki Stergiou",

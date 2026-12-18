@@ -1,0 +1,75 @@
+{
+  "doi": null,
+  "title": "The Casimir Effect in (3+1)-dimensional lattice Yang-Mills theory at finite temperature: the unexpected universality of quarkiton and glueton boundary states",
+  "publication_date": "2024",
+  "language": "English",
+  "abstract": "In our earlier work on the Casimir effect in (3 + 1)-dimensional Yang-Mills theory, we identified two novel nonperturbative states arising in QCD with boundaries: the glueton and the quarkiton. The glueton, or “gluon exciton”, is a colorless bound state formed by gluons interacting with their negatively colored images in a chromometallic mirror. The quarkiton, or “quark exciton”, is a meson-like state comprising a heavy quark attracted to its image through the mirror. In this study, we extend our analysis to finite temperatures near the deconfinement phase transition (푇 ≈ 0.78푇푐), where we observe a linear potential between a color-neutral chromometallic mirror and a heavy test quark. Our result suggests that the quarkiton state can have a physical relevance since mirrors for photons and, presumably, gluons can be realized in field theories as domain-wall solutions. Furthermore, we find a striking universality: the ratio of the glueton mass to the bulk 0++ glueball mass—defining the bulk mass gap—matches the ratio of the quarkiton string tension to the string tension between quark and anti-quark in the absence of the mirror, with a value R = 0.294(11).",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "Ministry of Science and Higher Education of Russia",
+      "grant_number": "FZNS-2024-0002"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Maxim N. Chernodub",
+      "affiliation": [
+        {
+          "name": "Institut Denis Poisson",
+          "ror": "05djhd259"
+        }
+      ],
+      "orcid": "0000-0003-2101-4914"
+    },
+    {
+      "name": "Vladimir Goy",
+      "affiliation": [
+        {
+          "name": "Pacific Quantum Center, Far Eastern Federal University",
+          "ror": "0412y9z21"
+        }
+      ],
+      "orcid": "0000-0002-3124-3887"
+    },
+    {
+      "name": "Alexander Molochkov",
+      "affiliation": [
+        {
+          "name": "Pacific Quantum Center, Far Eastern Federal University",
+          "ror": "0412y9z21"
+        },
+        {
+          "name": "Beijing Institute of Mathematical Sciences and Applications",
+          "ror": "05t6hvr95"
+        }
+      ],
+      "orcid": "0000-0002-3578-703X"
+    },
+    {
+      "name": "Konstantin R. Pak",
+      "affiliation": [
+        {
+          "name": "Pacific Quantum Center, Far Eastern Federal University",
+          "ror": "0412y9z21"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Aleksei Tanashkin",
+      "affiliation": [
+        {
+          "name": "Pacific Quantum Center, Far Eastern Federal University",
+          "ror": "0412y9z21"
+        }
+      ],
+      "orcid": "0000-0002-0763-8619"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100041__QCHSC24_036.pdf"
+  ]
+}

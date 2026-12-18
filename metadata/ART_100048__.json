@@ -1,0 +1,127 @@
+{
+  "doi": "10.1088/1742-6596/3206/1/012050",
+  "issn": [
+    {
+      "value": "1742-6588",
+      "type": "print"
+    },
+    {
+      "value": "1742-6596",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Physics: Conference Series",
+    "volume": "3206",
+    "issue": "1",
+    "article_number": "012050"
+  },
+  "title": "Of Frames and schema evolution - The newest features of podio",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "The podio event data model (EDM) toolkit provides an easy way to generate a performant implementation of an EDM from a high-level description in YAML format. We present the most recent developments in podio, most importantly the inclusion of a schema evolution mechanism for generated EDMs as well as the \"Frame\", a thread-safe, generalized event data container. For the former, we discuss some of the technical aspects in relation to supporting different I/O backends and leveraging potentially existing schema evolution mechanisms provided by them. Regarding the Frame, we introduce the basic concept and highlight some of the functionality as well as important aspects of its implementation. The usage of podio for generating different EDMs for future collider projects (most importantly EDM4hep, the common EDM for the Key4hep project) has inspired new features. We present some of those smaller new features and end with a brief overview of current developments towards a first stable version as well as an outlook on future developments beyond that.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon 2020 Research and Innovation programme",
+      "grant_number": "101004761"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Placido Fernandez Declara",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8432-2183"
+    },
+    {
+      "name": "Frank Gaede",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0002-7055-9200"
+    },
+    {
+      "name": "Gerardo Ganis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1175-206X"
+    },
+    {
+      "name": "Benedikt Hegner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0009-2020-1620"
+    },
+    {
+      "name": "Clement Helsens",
+      "affiliation": [
+        {
+          "name": "KIT",
+          "ror": "04t3en479"
+        }
+      ],
+      "orcid": "0000-0002-9243-7554"
+    },
+    {
+      "name": "Thomas Madlener",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0002-0128-6536"
+    },
+    {
+      "name": "Andre Sailer",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9897-5214"
+    },
+    {
+      "name": "Graeme A Stewart",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0182-7088"
+    },
+    {
+      "name": "Valentin Völkl",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9172-6629"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100048__Declara_2026_J._Phys.__Conf._Ser._3206_012050.pdf"
+  ]
+}

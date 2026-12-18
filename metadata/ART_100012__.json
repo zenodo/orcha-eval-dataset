@@ -16,6 +16,21 @@
   "publication_date": "2023-12-31",
   "language": "English",
   "abstract": "Since the 1980s, researchers have taken giant steps in understanding how to use quantum mechanics for solving real problems—for example, making a computer that works according to the laws of quantum mechanics. In recent decades, researchers have tried to develop a platform for quantum information and computation that can be integrated into digital and telecom technologies without the need of a cryogenic environment. The current status of research in the field of quantum integrated photonics will be reviewed. A review of the most common integrated photonic platforms will be given, together with the main achievements and results in the last decade.",
+  "keywords": [
+    "quantum information",
+    "quantum computation",
+    "integrated photonics",
+    "quantum processors",
+    "quantum technologies"
+  ],
+  "license": "Creative Commons Attribution (CC BY)",
+  "copyright": "2023 by the authors",
+  "funding": [
+    {
+      "funder_name": "INFN through the CSN5 QUANTEP project",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Paolo Piergentili",
@@ -369,7 +384,7 @@
           "ror": "005ta0471"
         }
       ],
-      "orcid": "0001-7631-3933"
+      "orcid": "0000-0001-7631-3933"
     },
     {
       "name": "Domenic Prete",

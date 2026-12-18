@@ -4,6 +4,10 @@
   "publication_date": null,
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Claudia Viviana Santivañez Ramallo",
@@ -17,6 +21,6 @@
     }
   ],
   "file_paths": [
-    "files/Book_chapter/BKC_100007__Capítulo 11.pdf"
+    "files/Book_chapter/BKC_100007__Capítulo 11.pdf"
   ]
 }

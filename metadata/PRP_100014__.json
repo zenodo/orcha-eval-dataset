@@ -4,6 +4,51 @@
   "publication_date": "2025-05-29",
   "language": "English",
   "abstract": "We investigate the roughening transition in the pure Z2 lattice gauge theory in (2+1) dimensions. Using numerical simulations with matrix product states, we explore the static and dynamical properties of an electric flux string between two static charges as the coupling is varied and approaches the deconfinement phase transition from the confined phase. Within the roughening region, we obtain the universal Lüscher correction to the confining potential and observe the expected restoration of rotational symmetry. Our simulations of the out-of-equilibrium evolution of a string reveal that the growth of the entanglement entropy of the state and the string width exhibit qualitatively different behavior in the roughening region compared to the deeply confined one. In particular, we find that the rate of entropy growth is consistent with an effective description of the string excitations by a bosonic model in the roughening phase.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "IKUR Strategy under the collaboration agreement between the Ikerbasque Foundation and UPV/EHU on behalf of the Department of Education of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BasQ strategy of the Department of Science, Universities, and Innovation of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MCIN/AEI/10.13039/501100011033 and by “ERDF A way of making Europe”",
+      "grant_number": "PID2021-126273NB-I00"
+    },
+    {
+      "funder_name": "Basque Government",
+      "grant_number": "IT1470-22"
+    },
+    {
+      "funder_name": "EU via QuantERA project T-NiSQ funded by MCIN/AEI/10.13039/501100011033 and by the European Union “NextGenerationEU”/PRTR",
+      "grant_number": "PCI2022-132984"
+    },
+    {
+      "funder_name": "Ministry of Economic Affairs and Digital Transformation of the Spanish Government through the QUANTUM ENIA project, called Quantum Spain project, and by the European Union through the Recovery, Transformation, and Resilience Plan – NextGenerationEU within the framework of the Digital Spain 2026 Agenda",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under Germany’s Excellence Strategy",
+      "grant_number": "EXC2111 – 390814868"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) Research Unit FOR 5522",
+      "grant_number": "499180199"
+    },
+    {
+      "funder_name": "EU-QUANTERA project TNiSQ",
+      "grant_number": "BA 6059/1-1"
+    },
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Francesco Di Marcantonio",

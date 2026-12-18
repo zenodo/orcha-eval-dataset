@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Enhancing the FPGA synthesis service platform “Gofer”",
+  "publication_date": "2025-08-18",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN openlab",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Anushka Bilandani",
+      "affiliation": [
+        {
+          "name": "Indian Institute of Information Technology, Pune",
+          "ror": "01f8qyw75"
+        }
+      ],
+      "orcid": "0009-0005-8115-2309"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100040__CERN Openlab presentation_Anushka Bilandani.pdf"
+  ]
+}

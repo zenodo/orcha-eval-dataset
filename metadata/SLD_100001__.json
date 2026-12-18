@@ -4,6 +4,19 @@
   "publication_date": "2025-10-07",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "NASA",
+      "grant_number": "80NSSC22K0325"
+    },
+    {
+      "funder_name": "JPL",
+      "grant_number": "1604489"
+    }
+  ],
   "authors": [
     {
       "name": "Chaoyang Zhang",

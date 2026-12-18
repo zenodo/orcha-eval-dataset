@@ -1,0 +1,180 @@
+{
+  "doi": null,
+  "title": "Off-shell Higgs Interpretations Task Force",
+  "subtitle": "Models and Effective Field Theories Subgroup Report",
+  "publication_date": "2022-05-16",
+  "language": "English",
+  "abstract": "This report presents the results of the Models and Effective Field Theories Subgroup of the Off-Shell Interpretations Task Force in the LHC Higgs Working Group. The main goal of the subgroup was to discuss and advance the potential impact of off-shell Higgs measurements on searches for BSM physics carried out in the EFT framework or as benchmark model studies. In the first contribution, the off-shell potential to resolve flat directions in parameter space for on-shell measurements is studied. Furthermore, the sensitivity of off-shell measurements to SMEFT dimension-6 operators for the gg → ZZ process is discussed, and studies of explicit models that are testable in off-shell production are reviewed. In the second contribution, the SMEFT effects in the off-shell gluon fusion and electroweak processes are discussed. Subsequently, the computation of integrated and differential effects using SMEFT@NLO and MG5_aMC@NLO, or JHUGen and MCFM, is demonstrated. On that basis, a study of the prospects of obtaining additional SMEFT constraints – beyond those from existing global fits – by utilising the off-shell process is presented. For clarification, a revised introduction, definition and discussion of the Higgs basis parametrisation of the SMEFT is given in the third contribution. In short notes on the SMEFT, the Higgs basis with an additional constraint is discussed and relations between the Higgs and Warsaw bases are presented. Lastly, an overview of EFT calculations and tools is given.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "MIUR",
+      "grant_number": "2017L5W2PT"
+    },
+    {
+      "funder_name": "FEDER/Junta de Andalucía",
+      "grant_number": "P18-FRJ-3735"
+    },
+    {
+      "funder_name": "Agence Nationale de la Recherche (ANR)",
+      "grant_number": "ANR-19-CE31-0012"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "860881"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "grant_number": "EXC 2121 “Quantum Universe” – 390833306"
+    },
+    {
+      "funder_name": "Science and Technology Facilities Council",
+      "grant_number": "ST/P000738/1"
+    },
+    {
+      "funder_name": "Royal Society",
+      "grant_number": "URF/R1/201553"
+    },
+    {
+      "funder_name": "U.S. NSF",
+      "grant_number": "PHY-1707887"
+    },
+    {
+      "funder_name": "U.S. DOE",
+      "grant_number": "DE-SC0011702"
+    },
+    {
+      "funder_name": "CERN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Aleksandr Azatov",
+      "affiliation": [
+        {
+          "name": "SISSA International School for Advanced Studies",
+          "ror": "004fze387"
+        },
+        {
+          "name": "INFN – Sezione di Trieste",
+          "ror": "05j3snm48"
+        }
+      ],
+      "orcid": "0000-0003-1874-7447"
+    },
+    {
+      "name": "Jorge de Blas",
+      "affiliation": [
+        {
+          "name": "CAFPE and Departamento de Fısica Teorica y del Cosmos, Universidad de Granada, Campus de Fuentenueva",
+          "ror": "04njjy449"
+        }
+      ],
+      "orcid": "0000-0003-3016-5327"
+    },
+    {
+      "name": "Adam Falkowski",
+      "affiliation": [
+        {
+          "name": "Universite Paris-Saclay",
+          "ror": "03xjwb503"
+        }
+      ],
+      "orcid": "0000-0002-5297-761X"
+    },
+    {
+      "name": "Andrei Gritsan",
+      "affiliation": [
+        {
+          "name": "Dept. of Physics and Astronomy, Johns Hopkins University",
+          "ror": "00za53h95"
+        }
+      ],
+      "orcid": "0000-0002-3545-7970"
+    },
+    {
+      "name": "Christophe Grojean",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY",
+          "ror": "01js2sh04"
+        },
+        {
+          "name": "Institut fur Physik, Humboldt-Universitat zu Berlin",
+          "ror": "01hcx6992"
+        }
+      ],
+      "orcid": "0000-0002-7196-7361"
+    },
+    {
+      "name": "Lucas Kang",
+      "affiliation": [
+        {
+          "name": "Dept. of Physics and Astronomy, Johns Hopkins University",
+          "ror": "00za53h95"
+        }
+      ],
+      "orcid": "0000-0002-0941-4512"
+    },
+    {
+      "name": "Nikolas Kauer",
+      "affiliation": [
+        {
+          "name": "Dept. of Physics, Royal Holloway, University of London",
+          "ror": "04g2vpn86"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ennio Salvioni",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica e Astronomia, Universita di Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN – Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-2173-5116"
+    },
+    {
+      "name": "Ulascan Sarica",
+      "affiliation": [
+        {
+          "name": "Dept. of Physics, University of California at Santa Barbara",
+          "ror": "02t274463"
+        }
+      ],
+      "orcid": "0000-0002-1557-4424"
+    },
+    {
+      "name": "Marion Thomas",
+      "affiliation": [
+        {
+          "name": "Dept. of Physics and Astronomy, University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0003-4243-5291"
+    },
+    {
+      "name": "Eleni Vryonidou",
+      "affiliation": [
+        {
+          "name": "Dept. of Physics and Astronomy, University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0003-4481-3639"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100016__2203.02418v2.pdf"
+  ]
+}

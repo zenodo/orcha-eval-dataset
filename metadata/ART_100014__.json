@@ -4,6 +4,23 @@
   "publication_date": "2025",
   "language": "English",
   "abstract": "In many programming languages, memory access patterns exhibited by an application are dictated by the data structures defined by the programmer, which, in turn, dictate how the data are ordered in memory. Exploring access pattern optimizations is essential for performance: we demonstrate, through several benchmarks, the effects of Array of Structures (AoS) and Structure of Arrays (SoA) layouts on cache utilization, auto-vectorization, and false sharing. Despite these benefits, exploration remains a time-consuming task because it requires rewriting data structure definitions and, very often, computing kernel code to accommodate these changes. We argue that such changes could and should be automated. In this work, we propose the design of a C++ framework for automatically redefining data structures to modify the data layout and access patterns. Leveraging experimental C++26 reflection and token injection features, we can modify the structure while preserving the original C++ syntax for accessing data. Our framework enables rapid prototyping of access pattern optimizations, potentially unlocking significant performance gains.",
+  "keywords": [
+    "Data Layouts",
+    "Memory Access Patterns",
+    "Automatic Layout Transformations",
+    "C++ Reflection",
+    "Array of Structures",
+    "Structures of Arrays",
+    "Array of Structures of Arrays"
+  ],
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "2025 Copyright held by the owner/author(s)",
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Jolly Chen",

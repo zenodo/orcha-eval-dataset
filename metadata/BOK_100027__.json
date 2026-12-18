@@ -1,0 +1,37 @@
+{
+  "doi": "10.11588/heibooks.979",
+  "title": "E-Science-Tage 2021",
+  "subtitle": "Share Your Research Data",
+  "publication_date": "2022",
+  "language": "German",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons-Lizenz 4.0 (CC BY-SA 4.0) veröffentlicht",
+  "copyright": "2022. Das Copyright der Texte liegt beim jeweiligen Verfasser",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Vincent Heuveline",
+      "affiliation": [
+        {
+          "name": "Universität Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0002-2217-7558"
+    },
+    {
+      "name": "Nina Bisheh",
+      "affiliation": [
+        {
+          "name": "Universität Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0003-1132-1179"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100027__heiBOOKS-979-978-3-948083-54-0.pdf"
+  ]
+}

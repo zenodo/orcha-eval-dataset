@@ -4,6 +4,10 @@
   "publication_date": "2019-12-31",
   "language": "English",
   "abstract": "We review the capabilities of two projects that have been proposed as the next major European facility, for consideration in the upcoming update of the European Strategy for Particle Physics: CLIC and FCC. We focus on their physics potentials and emphasise the key differences between the linear or circular approaches. We stress the uniqueness of the FCC-ee programme for precision electroweak physics at the Z peak and the WW threshold, as well as its unequalled statistics for Higgs physics and high accuracy for observing possible new phenomena in Higgs and Z decays, whereas CLIC and FCC-ee offer similar capabilities near the tt threshold. Whilst CLIC offers the possibility of energy upgrades to 1500 and 3000 GeV, FCC-ee paves the way for FCC-hh. The latter offers unique capabilities for making direct or indirect discoveries in a new energy range, and has the highest sensitivity to the self-couplings of the Higgs boson and any anomalous couplings. We consider the FCC programme to be the best option to maintain Europe's place at the high-energy frontier during the coming decades.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Ugo Amaldi",
@@ -46,7 +50,7 @@
       "orcid": null
     },
     {
-      "name": "P. Bloch",
+      "name": "Philippe Bloch",
       "affiliation": [
         {
           "name": "CERN",
@@ -57,7 +61,7 @@
           "ror": "041kmwe10"
         }
       ],
-      "orcid": null
+      "orcid": "0000-0001-6716-979X"
     },
     {
       "name": "T. Camporesi",
@@ -140,7 +144,7 @@
       "orcid": "0000-0002-9243-4425"
     },
     {
-      "name": "J. Ellis",
+      "name": "Jonathan R. Ellis",
       "affiliation": [
         {
           "name": "King's College London",
@@ -168,7 +172,7 @@
       "orcid": null
     },
     {
-      "name": "C. Fabjan",
+      "name": "Christian Fabjan",
       "affiliation": [
         {
           "name": "University of Technology",
@@ -222,7 +226,7 @@
       "orcid": null
     },
     {
-      "name": "P. Innocenti",
+      "name": "Pier Giorgio Innocenti",
       "affiliation": [
         {
           "name": "CERN",
@@ -262,14 +266,14 @@
       "orcid": null
     },
     {
-      "name": "C. Lourenço",
+      "name": "Carlos Lourenço",
       "affiliation": [
         {
           "name": "CERN",
           "ror": "01ggx4157"
         }
       ],
-      "orcid": null
+      "orcid": "0000-0003-0885-6711"
     },
     {
       "name": "L. Maiani",
@@ -392,14 +396,14 @@
       "orcid": "0000-0002-0635-274X"
     },
     {
-      "name": "A. Schopper",
+      "name": "Andreas Schopper",
       "affiliation": [
         {
           "name": "CERN",
           "ror": "01ggx4157"
         }
       ],
-      "orcid": null
+      "orcid": "0000-0002-8581-3312"
     },
     {
       "name": "J. Schukraft",
@@ -432,7 +436,7 @@
       "orcid": null
     },
     {
-      "name": "T. Taylor",
+      "name": "Thomas Taylor",
       "affiliation": [
         {
           "name": "CERN",
@@ -462,14 +466,14 @@
       "orcid": null
     },
     {
-      "name": "G. Unal",
+      "name": "Guillaume Unal",
       "affiliation": [
         {
           "name": "CERN",
           "ror": "01ggx4157"
         }
       ],
-      "orcid": null
+      "orcid": "0000-0001-8130-7423"
     },
     {
       "name": "F. Vannucci",
@@ -506,14 +510,14 @@
       "orcid": "0000-0001-7429-2198"
     },
     {
-      "name": "R. Voss",
+      "name": "Rudiger Voss",
       "affiliation": [
         {
           "name": "CERN",
           "ror": "01ggx4157"
         }
       ],
-      "orcid": null
+      "orcid": "0000-0003-4000-4893"
     },
     {
       "name": "Rainer Wallny",

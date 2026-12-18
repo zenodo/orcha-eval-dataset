@@ -1,0 +1,35 @@
+{
+  "doi": null,
+  "title": "Enhancing Experimental Particle Physics with Machine Learning Techniques: Applications to JUNO and LHCb",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "101034319"
+    },
+    {
+      "funder_name": "European Union — NextGenerationEU",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Arsenii Gavrikov",
+      "affiliation": [
+        {
+          "name": "Università di Padova, Dipartimento di Fisica e Astronomia “Galileo Galilei”",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0002-6741-5409"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100032__PhD_thesis_Gavrikov.pdf"
+  ]
+}

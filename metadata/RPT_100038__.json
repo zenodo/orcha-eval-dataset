@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Summer student programme report",
+  "subtitle": "Outdoor pop-up science show",
+  "publication_date": "2024",
+  "language": "English",
+  "abstract": "This report presents the work done by Léo Londeix Pagnard during his summer student contract at CERN. The task given was to design and perform an outdoor pop-up science show at the science gateway museum. This report present the show and the feedback after 3 week of performing it in front of the museum’s public.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Léo Londeix Pagnard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Sorbonne Université",
+          "ror": "02en5vm52"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100038__PopUpShow_Londeix.pdf"
+  ]
+}

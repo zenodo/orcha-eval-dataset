@@ -1,0 +1,593 @@
+{
+  "doi": "10.1088/1748-0221/20/06/P06006",
+  "issn": [
+    {
+      "value": "1748-0221",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Instrumentation",
+    "volume": "20",
+    "issue": "06",
+    "article_number": "P06006"
+  },
+  "title": "Study of the radiation hardness of the ATLAS Tile Calorimeter optical instrumentation with Run 2 data",
+  "publication_date": "2025-06-06",
+  "language": "English",
+  "abstract": "This paper presents a study of the radiation hardness of the hadronic Tile Calorimeter of the ATLAS experiment in the LHC Run 2. Both the plastic scintillators constituting the detector active media and the wavelength-shifting optical fibres collecting the scintillation light into the photodetector readout are elements susceptible to radiation damage. The dedicated calibration and monitoring systems of the detector (caesium radioactive sources, laser and minimum bias integrator) allow to assess the response of these optical components. Data collected with these systems between 2015 and 2018 are analysed to measure the degradation of the optical instrumentation across Run 2. Moreover, a simulation of the total ionising dose in the calorimeter is employed to study and model the degradation profile as a function of the exposure conditions, both integrated dose and dose rate. The measurement of the relative light output loss in Run 2 is presented and extrapolations to future scenarios are drawn based on current data. The impact of radiation damage on the cell response uniformity is also analysed.",
+  "keywords": [
+    "Calorimeters",
+    "Radiation damage to detector materials (solid state)",
+    "Radiation-hard detectors",
+    "Scintillators and scintillating fibres and light guides"
+  ],
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": "2025 The Author(s)",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Jalal Abdallah",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Texas at Arlington",
+          "ror": "019kgqr73"
+        }
+      ],
+      "orcid": "0009-0006-6687-0836"
+    },
+    {
+      "name": "Merve Nazlim Agaras",
+      "affiliation": [
+        {
+          "name": "LPC, Université Clermont Auvergne",
+          "ror": "01a8ajp46"
+        }
+      ],
+      "orcid": "0000-0002-4355-5589"
+    },
+    {
+      "name": "Ammara Ahmad",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8638-0582"
+    },
+    {
+      "name": "Giorgi Arabidze",
+      "affiliation": [
+        {
+          "name": "Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Pavol Bartos",
+      "affiliation": [
+        {
+          "name": "Faculty of Mathematics, Physics and Informatics, Comenius University",
+          "ror": "0587ef340"
+        }
+      ],
+      "orcid": "0000-0003-1419-3213"
+    },
+    {
+      "name": "Adrián Berrocal Guardia",
+      "affiliation": [
+        {
+          "name": "Institut de Física d’Altes Energies (IFAE), Barcelona Institute of Science and Technology",
+          "ror": "01sdrjx85"
+        }
+      ],
+      "orcid": "0000-0002-1976-5703"
+    },
+    {
+      "name": "Danijela Bogavac",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2138-9062"
+    },
+    {
+      "name": "Fernando Carrió Argos",
+      "affiliation": [
+        {
+          "name": "Instituto de Física Corpuscular (IFIC), Centro Mixto Universidad de Valencia (CSIC)",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0003-1990-2947"
+    },
+    {
+      "name": "Leonor Cerda Alberich",
+      "affiliation": [
+        {
+          "name": "Instituto de Física Corpuscular (IFIC), Centro Mixto Universidad de Valencia (CSIC)",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0002-5567-4278"
+    },
+    {
+      "name": "Bakar Chargeishvili",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi State University",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0002-5376-2397"
+    },
+    {
+      "name": "Patricia Conde Muíño",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-9187-7478"
+    },
+    {
+      "name": "Arely Cortes Gonzalez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3279-3370"
+    },
+    {
+      "name": "Agostinho Gomes",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-5940-9893"
+    },
+    {
+      "name": "Tomas Davidek",
+      "affiliation": [
+        {
+          "name": "Charles University, Faculty of Mathematics and Physics",
+          "ror": "024d6js02"
+        }
+      ],
+      "orcid": "0000-0002-3770-8307"
+    },
+    {
+      "name": "Tamar Djobava",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi State University",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0002-9414-8350"
+    },
+    {
+      "name": "Archil Durglishvili",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi State University",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0003-4157-592X"
+    },
+    {
+      "name": "Shalini Epari",
+      "affiliation": [
+        {
+          "name": "Institut de Física d’Altes Energies (IFAE), Barcelona Institute of Science and Technology",
+          "ror": "01sdrjx85"
+        }
+      ],
+      "orcid": "0000-0002-4095-4808"
+    },
+    {
+      "name": "Gabriel Facini",
+      "affiliation": [
+        {
+          "name": "Enrico Fermi Institute, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0002-4056-4578"
+    },
+    {
+      "name": "Jana Faltova",
+      "affiliation": [
+        {
+          "name": "Charles University, Faculty of Mathematics and Physics",
+          "ror": "024d6js02"
+        }
+      ],
+      "orcid": "0000-0003-4278-7182"
+    },
+    {
+      "name": "Luca Fiorini",
+      "affiliation": [
+        {
+          "name": "Instituto de Física Corpuscular (IFIC), Centro Mixto Universidad de Valencia (CSIC)",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0002-5070-2735"
+    },
+    {
+      "name": "Miguel Fontes Medeiros",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Silvia Fracchia",
+      "affiliation": [
+        {
+          "name": "Institut de Física d’Altes Energies (IFAE), Barcelona Institute of Science and Technology",
+          "ror": "01sdrjx85"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Julian Glatzer",
+      "affiliation": [
+        {
+          "name": "Enrico Fermi Institute, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0003-3078-0733"
+    },
+    {
+      "name": "Antonio Jesus Gomez Delegido",
+      "affiliation": [
+        {
+          "name": "Instituto de Física Corpuscular (IFIC), Centro Mixto Universidad de Valencia (CSIC)",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0003-4315-2621"
+    },
+    {
+      "name": "Siarhei Harkusha",
+      "affiliation": [
+        {
+          "name": "Yerevan Physics Institute",
+          "ror": "00ad27c73"
+        }
+      ],
+      "orcid": "0000-0002-0309-4490"
+    },
+    {
+      "name": "Ana Maria Henriques Correia",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5653-0519"
+    },
+    {
+      "name": "Marina Kholodenko",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-8340-9455"
+    },
+    {
+      "name": "Pawel Klimek",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1661-6873"
+    },
+    {
+      "name": "Ilya Korolkov",
+      "affiliation": [
+        {
+          "name": "Institut de Física d’Altes Energies (IFAE), Barcelona Institute of Science and Technology",
+          "ror": "01sdrjx85"
+        }
+      ],
+      "orcid": "0000-0002-9211-9775"
+    },
+    {
+      "name": "Amelia Maio",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0001-9099-0009"
+    },
+    {
+      "name": "Filipe Pedro Martins",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0003-2965-7746"
+    },
+    {
+      "name": "João Gentil Mendes Saraiva",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-7006-0864"
+    },
+    {
+      "name": "Sven Menke",
+      "affiliation": [
+        {
+          "name": "Max-Planck-Institut für Physik (Werner-Heisenberg-Institut)",
+          "ror": "0079jjr10"
+        }
+      ],
+      "orcid": "0000-0002-8186-4032"
+    },
+    {
+      "name": "Kristina Mihule",
+      "affiliation": [
+        {
+          "name": "Charles University, Faculty of Mathematics and Physics",
+          "ror": "024d6js02"
+        }
+      ],
+      "orcid": "0000-0002-0654-8398"
+    },
+    {
+      "name": "Irakli Minashvili",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi State University",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0002-4688-3510"
+    },
+    {
+      "name": "Michaela Mlynáriková",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2028-1930"
+    },
+    {
+      "name": "Maia Mosidze",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi State University",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0002-1720-0493"
+    },
+    {
+      "name": "Nugzar Mosulishvili",
+      "affiliation": [
+        {
+          "name": "University of Georgia",
+          "ror": "00te3t702"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Stanislav Nemecek",
+      "affiliation": [
+        {
+          "name": "Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        }
+      ],
+      "orcid": "0000-0001-8978-7150"
+    },
+    {
+      "name": "Rute Pedro",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-7139-9587"
+    },
+    {
+      "name": "Beatriz Pinheiro Pereira",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-9639-7887"
+    },
+    {
+      "name": "Vojtech Pleskot",
+      "affiliation": [
+        {
+          "name": "Charles University, Faculty of Mathematics and Physics",
+          "ror": "024d6js02"
+        }
+      ],
+      "orcid": "0000-0001-5435-497X"
+    },
+    {
+      "name": "Stanislav Poláček",
+      "affiliation": [
+        {
+          "name": "Charles University, Faculty of Mathematics and Physics",
+          "ror": "024d6js02"
+        }
+      ],
+      "orcid": "0000-0002-9929-9713"
+    },
+    {
+      "name": "Yang Qin",
+      "affiliation": [
+        {
+          "name": "Institut de Física d’Altes Energies (IFAE), Barcelona Institute of Science and Technology",
+          "ror": "01sdrjx85"
+        }
+      ],
+      "orcid": "0000-0002-6960-502X"
+    },
+    {
+      "name": "Valerio Rossetti",
+      "affiliation": [
+        {
+          "name": "Stockholm University",
+          "ror": "05f0yaq80"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Rachel Rosten",
+      "affiliation": [
+        {
+          "name": "Institut de Física d’Altes Energies (IFAE), Barcelona Institute of Science and Technology",
+          "ror": "01sdrjx85"
+        }
+      ],
+      "orcid": "0000-0002-9095-7142"
+    },
+    {
+      "name": "Helena Santos",
+      "affiliation": [
+        {
+          "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0003-1710-9291"
+    },
+    {
+      "name": "Douglas Schaefer",
+      "affiliation": [
+        {
+          "name": "Enrico Fermi Institute, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0002-8637-6134"
+    },
+    {
+      "name": "Fabrizio Scuri",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica E. Fermi, Università di Pisa",
+          "ror": "05symbg58"
+        }
+      ],
+      "orcid": "0000-0001-9569-3089"
+    },
+    {
+      "name": "Yuri Smirnov",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Northern Illinois University",
+          "ror": "012wxa772"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Carlos Antonio Solans Sanchez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0518-4086"
+    },
+    {
+      "name": "Alexander Solodkov",
+      "affiliation": [
+        {
+          "name": "School of Physics, University of the Witwatersrand",
+          "ror": "03rp50x72"
+        }
+      ],
+      "orcid": "0000-0002-2737-8674"
+    },
+    {
+      "name": "Oleg Solovyanov",
+      "affiliation": [
+        {
+          "name": "LPC, Université Clermont Auvergne",
+          "ror": "01a8ajp46"
+        }
+      ],
+      "orcid": "0000-0002-2598-5657"
+    },
+    {
+      "name": "Alberto Valero",
+      "affiliation": [
+        {
+          "name": "Instituto de Física Corpuscular (IFIC), Centro Mixto Universidad de Valencia (CSIC)",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0002-9776-5880"
+    },
+    {
+      "name": "Henric Wilkens",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8483-9502"
+    },
+    {
+      "name": "Tamar Zakareishvili",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi State University",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0001-7909-4772"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100044__Abdallah_2025_J._Inst._20_P06006.pdf"
+  ]
+}

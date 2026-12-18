@@ -1,9 +1,18 @@
 {
   "doi": null,
   "title": "Advancing the CMS Level-1 Trigger: Jet Tagging with DeepSets at the HL-LHC",
-  "publication_date": "null",
+  "publication_date": null,
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Christopher Brown",

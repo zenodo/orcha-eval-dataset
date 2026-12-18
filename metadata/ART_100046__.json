@@ -1,0 +1,120 @@
+{
+  "doi": "10.1088/1748-0221/21/01/P01008",
+  "issn": [
+    {
+      "value": "1748-0221",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Instrumentation",
+    "volume": "21",
+    "issue": "01",
+    "article_number": "P01008"
+  },
+  "title": "Optimization of 3D diamond detectors with graphitized electrodes based on an innovative numerical simulation.",
+  "publication_date": "2026-01-07",
+  "language": "English",
+  "abstract": "Future experiments at hadron colliders require an evolution of the tracking sensors to ensure sufficient radiation hardness as well as space and time resolution to handle unprecedented particle fluxes. 3D diamond sensors with laser-graphitized electrodes are promising candidates due to their strong binding energy, small atomic number, and high carrier mobility. However, the high resistance of the engraved electrodes delays the propagation of the induced signals towards the readout electronics, thereby degrading the precision of the timing measurements. So far, this effect has been the dominant factor limiting the time resolution of these devices, with other contributions, such as those due to electric field inhomogeneities or electronic noise, typically neglected. Recent advancements in graphitization technology, however, motivate a renewed effort in modeling signal generation in 3D diamond detectors, to achieve more reliable predictions. To this purpose, we apply an extended version of the Ramo-Shockley theorem, describing the effect of signal propagation as a time-dependent weighting potential, obtained by numerically solving the Maxwell’s equations in a quasi-static approximation. We developed a custom spectral method solver and validated it against COMSOL MultiPhysics® . The response of the modeled sensor to a beam of particles is then simulated using Garfield++ and is compared to the data acquired in a beam test carried on in 2021 by the TimeSPOT Collaboration at the SPS, at CERN. Based on the results obtained with this simulation workflow, we conclude that reducing the resistivity of the graphitic columns remains the priority for significantly improving the time resolution of 3D diamond detectors. Once achieved, optimization of the detector geometry and readout electronics design will become equally important steps to further enhance the timing performance of these devices.",
+  "keywords": [
+    "Detector modelling and simulations II (electric fields, charge transport, multiplication and induction, pulse formation, electron emission, etc)",
+    "Diamond Detectors",
+    "Particle tracking detectors (Solid-state detectors)",
+    "Timing detectors"
+  ],
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": "2026 The Author(s)",
+  "funding": [
+    {
+      "funder_name": "ICSC — Centro Nazionale di Ricerca in High Performance Computing, Big Data and Quantum Computing (European Union NextGenerationEU)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Progetto ICSC — Spoke 2 (Missione 4 Istruzione e ricerca, Componente 2 Dalla ricerca all’impresa, Investimento 1.4)",
+      "grant_number": "CN00000013 / CUP I53C21000340006"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Lucio Anderlini",
+      "affiliation": [
+        {
+          "name": "INFN Firenze",
+          "ror": "02vv5y108"
+        }
+      ],
+      "orcid": "0000-0001-6808-2418"
+    },
+    {
+      "name": "Alessandro Bombini",
+      "affiliation": [
+        {
+          "name": "INFN Firenze",
+          "ror": "02vv5y108"
+        }
+      ],
+      "orcid": "0000-0001-7225-3355"
+    },
+    {
+      "name": "Clarissa Buti",
+      "affiliation": [
+        {
+          "name": "INFN Firenze",
+          "ror": "02vv5y108"
+        },
+        {
+          "name": "Physics and Astronomy Department, University of Florence",
+          "ror": "04jr1s763"
+        }
+      ],
+      "orcid": "0009-0009-2488-5548"
+    },
+    {
+      "name": "Djunes Janssens",
+      "affiliation": [
+        {
+          "name": "European Council for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1155-9710"
+    },
+    {
+      "name": "Stefano Lagomarsino",
+      "affiliation": [
+        {
+          "name": "Physics and Astronomy Department, University of Florence",
+          "ror": "04jr1s763"
+        }
+      ],
+      "orcid": "0000-0002-1306-560X"
+    },
+    {
+      "name": "Giovanni Passaleva",
+      "affiliation": [
+        {
+          "name": "INFN Firenze",
+          "ror": "02vv5y108"
+        }
+      ],
+      "orcid": "0000-0002-8077-8378"
+    },
+    {
+      "name": "Michele Veltri",
+      "affiliation": [
+        {
+          "name": "INFN Firenze",
+          "ror": "02vv5y108"
+        },
+        {
+          "name": "Pure and Applied Science Department, University of Urbino",
+          "ror": "04q4kt073"
+        }
+      ],
+      "orcid": "0000-0001-7917-9661"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100046__Anderlini_2026_J._Inst._21_P01008.pdf"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "doi": null,
+  "title": "Racetrack Fixed Field Accelerator with pulsed quadrupoles for variable energy extraction",
+  "publication_date": "2019-04-15",
+  "language": "English",
+  "abstract": "In this paper, a novel concept combining a fixed field alternating gradient accelerator with timevarying quadrupoles is presented which solves some of the major problems of conventional fixed field accelerators. This concept combines a stable racetrack fixed field configuration with dispersion free straight sections to enable continuous variable energy extraction. In the long straight sections, a time-varying synchrotron-like alternating gradient focusing structure makes it possible for the first time to correct the beam optics of an FFA accelerator in order to heuristically maximize the beam transmission by minimizing the tune excursion and avoiding the crossing of harmful betatron resonances. This accelerator makes it possible to design a compact variable energy extraction machine which is particularly useful for research and medical applications such as heavy ion therapy.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Malek Haj Tahar",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2995-2868"
+    },
+    {
+      "name": "David Jonathan Brenner",
+      "affiliation": [
+        {
+          "name": "Center for Radiological Research, Columbia University Medical Center",
+          "ror": "01esghr10"
+        }
+      ],
+      "orcid": "0000-0002-0926-1210"
+    },
+    {
+      "name": "Gerhard Randers-Pehrson",
+      "affiliation": [
+        {
+          "name": "Center for Radiological Research, Columbia University Medical Center",
+          "ror": "01esghr10"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100029__1801.04188.pdf"
+  ]
+}

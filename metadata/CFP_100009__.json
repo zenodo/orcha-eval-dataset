@@ -4,6 +4,175 @@
   "publication_date": "2020-07-31",
   "language": "English",
   "abstract": "A measurement of CP-violating observables is performed using the decays B± → DK± and B± → Dπ±, where the D meson is reconstructed in one of the selfconjugate three-body final states K0Sπ+π− and K0SK+K− (h±h∓ = π±π∓, K±K∓). The decays are analysed in bins of the D-decay phase space, leading to a measurement that is independent of the modelling of the D-decay amplitude. Using the full Run 1 and 2 LHCb data sample, the observables of interest are measured to be xDK− = ( 5.6 ± 1.0 ± 0.2 ± 0.3) × 10−2 yDK− = ( 6.5 ± 1.1 ± 0.3 ± 0.4) × 10−2 xDK+ = (−9.2 ± 1.0 ± 0.2 ± 0.2) × 10−2 yDK+ = (−1.2 ± 1.2 ± 0.3 ± 0.3) × 10−2 xDπξ = (−5.3 ± 2.0 ± 0.3 ± 0.2) × 10−2 yDπξ = ( 1.0 ± 2.3 ± 0.5 ± 0.3) × 10−2 where the first uncertainty is statistical, the second arises from systematic effects in the method or other experimental effects, and the third from external inputs of strong-phase measurements from CLEO and BESIII. The measurements can be interpreted in terms of the CKM angle γ, leading to γ = (69 ± 5)◦. Measurements of the hadronic parameters rDKB, rDπB,δDKB, and δDπB are also reported.",
+  "keywords": null,
+  "license": "CC BY 4.0 licence",
+  "copyright": "2020 CERN",
+  "funding": [
+    {
+      "funder_name": "CAPES",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNPq",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FAPERJ",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FINEP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MOST",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSFC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNRS/IN2P3",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BMBF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DFG",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MPG",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NWO",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MNiSW",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NCN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MEN/IFA",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MSHE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MinECo",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SNSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SER",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NASU",
+      "grant_number": null
+    },
+    {
+      "funder_name": "STFC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DOE NP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "AvH Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "EPLANET",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Marie Sk lodowska-Curie Actions",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ERC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ANR",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Labex P2IO and OCEVU",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Region Auvergne-Rhone-Alpes",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Key Research Program of Frontier Sciences of CAS",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CAS PIFI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Thousand Talents Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": null
+    },
+    {
+      "funder_name": "RSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Yandex LLC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "GVA",
+      "grant_number": null
+    },
+    {
+      "funder_name": "XuntaGal",
+      "grant_number": null
+    },
+    {
+      "funder_name": "GENCAT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Royal Society",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Leverhulme Trust",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Sneha Malde",

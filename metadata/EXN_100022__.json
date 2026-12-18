@@ -1,0 +1,130 @@
+{
+  "doi": null,
+  "title": "Optimization of the muon reconstruction algorithms for LHCb Run 2",
+  "publication_date": "2017-11-06",
+  "language": "English",
+  "abstract": "The muon identification algorithm in the LHCb HLT software trigger and offline reconstruction has been revisited in view of LHC Run 2. The software has undergone a significant refactorisation, resulting in a modularized common code base shared between the HLT and offline event processing. As a result, the muon identification is now identical in the HLT and offline. The HLT1 algorithm sequence has been updated to meet the new rate and timing constraints. In addition, information from the TT subdetector is used to reduce ghost tracks and optimize the reconstruction of low-pT muons. The current software is presented together with performance studies showing improved efficiencies and reduced processing time.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Roel Aaij",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0533-1952"
+    },
+    {
+      "name": "Johannes Albrecht",
+      "affiliation": [
+        {
+          "name": "Fakultat Physik, Technische Universitat Dortmund",
+          "ror": "01k97gp34"
+        }
+      ],
+      "orcid": "0000-0001-8636-1621"
+    },
+    {
+      "name": "Francesco Dettori",
+      "affiliation": [
+        {
+          "name": "Oliver Lodge Laboratory, University of Liverpool",
+          "ror": "04xs57h96"
+        }
+      ],
+      "orcid": "0000-0003-0256-8663"
+    },
+    {
+      "name": "Kevin Dungs",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Fakultat Physik, Technische Universitat Dortmund",
+          "ror": "01k97gp34"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "José Helder Lopes",
+      "affiliation": [
+        {
+          "name": "Universidade Federal do Rio de Janeiro (UFRJ)",
+          "ror": "03490as77"
+        }
+      ],
+      "orcid": "0000-0003-1168-9547"
+    },
+    {
+      "name": "Diego Martinez Santos",
+      "affiliation": [
+        {
+          "name": "Universidade de Santiago de Compostela",
+          "ror": "030eybx10"
+        }
+      ],
+      "orcid": "0000-0002-6438-4483"
+    },
+    {
+      "name": "Jessica Prisciandaro",
+      "affiliation": [
+        {
+          "name": "Universidade de Santiago de Compostela",
+          "ror": "030eybx10"
+        }
+      ],
+      "orcid": "0000-0001-8260-8068"
+    },
+    {
+      "name": "Barbara Sciascia",
+      "affiliation": [
+        {
+          "name": "Laboratori Nazionali dell’INFN di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0003-0670-006X"
+    },
+    {
+      "name": "Vasileios Syropoulos",
+      "affiliation": [
+        {
+          "name": "Nikhef National Institute for Subatomic Physics and VU University Amsterdam",
+          "ror": "008xxew50"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sascha Stahl",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8243-400X"
+    },
+    {
+      "name": "Ricardo Vazquez Gomez",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5319-1128"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100022__LHCb-PUB-2017-007.pdf"
+  ]
+}

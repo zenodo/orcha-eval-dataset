@@ -1,0 +1,209 @@
+{
+  "doi": null,
+  "title": "Near-limit quantum control beyond analytic tractability in many-body spin systems",
+  "publication_date": "2026-03-03",
+  "language": "English",
+  "abstract": "As quantum control approaches hardware-imposed performance limits, weak effects omitted by reduced models become consequential. Assumptions required for analytic tractability then cease to guide control design and instead constrain further improvement. Here, we relax such assumptions and use simulation-guided stochastic tree search to navigate combinatorially large, discrete pulse-sequence spaces for robust many-body spin control. Experimentally, in a solid-state spin ensemble, the resulting computationally discovered pulse sequences substantially outperform analytically optimized baselines, despite being excluded by construction from analytic design criteria. Importantly, these unconventional sequences expose predictive structural features that enable rapid neural network–based performance evaluation. This efficiency gain makes the combinatorial scaling tractable and expands the control alphabet from 8 symmetry-restricted pulses to over 26,000 hardware-resolved options. The resulting fine-grained design freedom provides the control resolution required to reliably address weak, performance-limiting effects, unlocking qualitatively different spin-control capabilities beyond decades of traditional sequence design. Together, these results show that near performance limits, simplifying assumptions can become a primary constraint on quantum control in realistic hardware, and must be repurposed to guide computational discovery.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CityUHK start-up grant",
+      "grant_number": "9382006"
+    },
+    {
+      "funder_name": "EU Horizon Project AMADEUS",
+      "grant_number": "101080136"
+    },
+    {
+      "funder_name": "EU Horizon Project SPINUS",
+      "grant_number": "101135699"
+    },
+    {
+      "funder_name": "EU Quantum Flagship Project C-QuENS",
+      "grant_number": "101135359"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research (BMBF) through DiaqNOS",
+      "grant_number": "13N16462"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research (BMBF) through NeuroQ",
+      "grant_number": "13N16487"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research (BMBF) through QSOLID",
+      "grant_number": "13N16159"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research (BMBF) through QECHQS",
+      "grant_number": "16KIS1590K"
+    },
+    {
+      "funder_name": "German Federal Ministry of Education and Research (BMBF) through the Future Cluster QSens QHMI2",
+      "grant_number": "03ZU2110FB"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "GRK 2642"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG) project FOR 2724",
+      "grant_number": "384846402"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Jixing Zhang",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-1983-5409"
+    },
+    {
+      "name": "Bo Peng",
+      "affiliation": [
+        {
+          "name": "Department of Data Science, City University of Hong Kong",
+          "ror": "03q8dnn23"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Yang Wang",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Cheuk Kit Cheung",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Guodong Bian",
+      "affiliation": [
+        {
+          "name": "School of Chemistry, University of Birmingham",
+          "ror": "03angcq70"
+        }
+      ],
+      "orcid": "0000-0003-2131-6998"
+    },
+    {
+      "name": "Hualuo Pang",
+      "affiliation": [
+        {
+          "name": "Department of Data Science, City University of Hong Kong",
+          "ror": "03q8dnn23"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andrew Edmondson",
+      "affiliation": [
+        {
+          "name": "Element Six Global Innovation Centre",
+          "ror": "02dw7ch21"
+        }
+      ],
+      "orcid": "0000-0002-9300-5665"
+    },
+    {
+      "name": "Matthew Markham",
+      "affiliation": [
+        {
+          "name": "Element Six Global Innovation Centre",
+          "ror": "02dw7ch21"
+        }
+      ],
+      "orcid": "0000-0001-8898-5884"
+    },
+    {
+      "name": "Zhe Zhao",
+      "affiliation": [
+        {
+          "name": "Department of Data Science, City University of Hong Kong",
+          "ror": "03q8dnn23"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Yuan Hou",
+      "affiliation": [
+        {
+          "name": "Max Planck Institute for Solid State Research",
+          "ror": "005bk2339"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Durga B Rao Dasari",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-7899-6755"
+    },
+    {
+      "name": "Ruoming Peng",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0003-0910-2866"
+    },
+    {
+      "name": "Ye Wei",
+      "affiliation": [
+        {
+          "name": "Department of Data Science, City University of Hong Kong",
+          "ror": "03q8dnn23"
+        },
+        {
+          "name": "Department of Materials Science, City University of Hong Kong",
+          "ror": "03q8dnn23"
+        }
+      ],
+      "orcid": "0000-0003-1965-2298"
+    },
+    {
+      "name": "Joerg Wrachtrup",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, University of Stuttgart",
+          "ror": "04vnq7t77"
+        },
+        {
+          "name": "Max Planck Institute for Solid State Research",
+          "ror": "005bk2339"
+        }
+      ],
+      "orcid": "0000-0003-3328-9093"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100062__SPINUS 2510.07802v3.pdf"
+  ]
+}

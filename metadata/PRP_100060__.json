@@ -1,0 +1,221 @@
+{
+  "doi": null,
+  "title": "Mesoscopic cavity quantum electrodynamics with phase-disordered emitters in a Kerr nonlinear resonator",
+  "publication_date": "2025-04-12",
+  "language": "English",
+  "abstract": "The field of cavity quantum electrodynamics (QED) has seen a recent resurgence of interest in fewand many-body physics owing to the realization that the breaking of symmetries and the presence of disorder can give rise to entirely new phenomena1,2. Here we demonstrate a few-emitter cavity QED system capable of realizing new Hamiltonians in quantum optics based on breaking of symmetries and the realization of an in situ Kerr nonlinearity. Our experiment relies on a high-finesse silicon carbide whispering gallery mode resonator hosting an ensemble of silicon vacancy color centers3. The simultaneous presence of spectral and spatial disorder of the mesoscopic atom system gives rise to emergent chirality, and the optical nonlinearity of the silicon carbide host crystal enables the observation of atom-photon correlations induced by a four-photon nonlinear process. This work demonstrates the potential for solid state defect systems to realize emerging proposals4–6 and to study fundamental physics in quantum electrodynamics.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Vannevar Bush Faculty Fellowship from the US Department of Defense",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Harvard Quantum Initiative Postdoctoral Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Munich Center for Quantum Science and Technology (MCQST), funded by the Deutsche Forschungsgemeinschaft (DFG) under Germany’s Excellence Strategy",
+      "grant_number": "EXC2111-390814868"
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "grant_number": "VR 2020-05444"
+    },
+    {
+      "funder_name": "European Union’s HORIZON project SPINUS",
+      "grant_number": "101135699"
+    },
+    {
+      "funder_name": "SIP 3rd, Promoting Application of Advanced Quantum Technologies to Social Challenges",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Stanford Bloch Postdoctoral Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF Graduate Research Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "ECCS-2026822"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Daniil M. Lukin",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        },
+        {
+          "name": "John A. Paulson School of Engineering and Applied Sciences, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Bennet Windt",
+      "affiliation": [
+        {
+          "name": "Max-Planck-Institute for Quantum Optics",
+          "ror": "01vekys64"
+        }
+      ],
+      "orcid": "0000-0003-2782-1709"
+    },
+    {
+      "name": "Miguel Bello",
+      "affiliation": [
+        {
+          "name": "Max-Planck-Institute for Quantum Optics",
+          "ror": "01vekys64"
+        }
+      ],
+      "orcid": "0000-0002-4036-3039"
+    },
+    {
+      "name": "Dominic Catanzaro",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0009-0005-7778-627X"
+    },
+    {
+      "name": "Melissa Guidry",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0001-8873-054X"
+    },
+    {
+      "name": "Eran Lustig",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0002-5207-0225"
+    },
+    {
+      "name": "Souvik Biswas",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Giovanni Scuri",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0003-1050-3114"
+    },
+    {
+      "name": "Trung Kien Le",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Joshua Yang",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0003-2410-7817"
+    },
+    {
+      "name": "Arina A. Nikitina",
+      "affiliation": [
+        {
+          "name": "Department of Molecular Cellular and Developmental Biology, University of California, Santa Barbara",
+          "ror": "02t274463"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Misagh Ghezellou",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chemistry and Biology, Linkoping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0002-1969-3324"
+    },
+    {
+      "name": "Hiroshi Abe",
+      "affiliation": [
+        {
+          "name": "National Institutes for Quantum Science and Technology",
+          "ror": "020rbyg91"
+        }
+      ],
+      "orcid": "0000-0001-9659-8382"
+    },
+    {
+      "name": "Takeshi Ohshima",
+      "affiliation": [
+        {
+          "name": "National Institutes for Quantum Science and Technology",
+          "ror": "020rbyg91"
+        },
+        {
+          "name": "Department of Materials Science, Tohoku University",
+          "ror": "01dq60k83"
+        }
+      ],
+      "orcid": "0000-0002-7850-3164"
+    },
+    {
+      "name": "Jawad Ul-Hassan",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chemistry and Biology, Linkoping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0001-9537-2226"
+    },
+    {
+      "name": "Jelena Vuckovic",
+      "affiliation": [
+        {
+          "name": "E. L. Ginzton Laboratory, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0002-4603-9686"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100060__SPINUS 2504.09324v1.pdf"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "doi": null,
+  "title": "Large Language Model Integration for Knowledge Retrieval and Interaction for the DUNE Experiment",
+  "publication_date": "2026-01-13",
+  "language": "English",
+  "abstract": "The Deep Underground Neutrino Experiment (DUNE) is a next-generation neutrino experiment that will generate an unprecedented volume of heterogeneous information—from documentation and technical notes to experimental data and reconstruction pipelines. Efficient knowledge retrieval and contextual understanding are increasingly critical for collaborationwide productivity and onboarding. In this work, we present DUNE-GPT, a prototype framework that leverages large language models (LLMs) and retrieval-augmented generation (RAG) to enable natural-language querying of DUNE’s internal documentation and technical resources. The system provides an intelligent interface for DUNE collaborators to interact with experiment-specific knowledge while maintaining data privacy and infrastructure compliance within Fermilab computing resources.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Fermi Forward Discovery Group, LLC",
+      "grant_number": "89243024CSC000002"
+    },
+    {
+      "funder_name": "CNPq",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FAPERJ",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FAPEG",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Fundacao Araucaria",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CFI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "IPP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSERC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CERN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ANID-FONDECYT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MSMT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ERDF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FSE+",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Horizon ˇ Europe",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MSCA",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NextGenerationEU",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNRS/IN2P3",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CEA",
+      "grant_number": null
+    },
+    {
+      "funder_name": "PRISMA+",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FCT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CERN-RO/CDI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NRF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Generalitat Valenciana",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Junta de Andaluc´ıa",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MICINN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Xunta de Galicia",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SERI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SNSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "TUB¨ ˙ITAK",
+      "grant_number": null
+    },
+    {
+      "funder_name": "The Royal Society",
+      "grant_number": null
+    },
+    {
+      "funder_name": "UKRI/STFC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Aleena Rafique",
+      "affiliation": [
+        {
+          "name": "Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        }
+      ],
+      "orcid": "0000-0001-8057-4087"
+    },
+    {
+      "name": "Avinash Singh",
+      "affiliation": [
+        {
+          "name": "Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "R. Srinivas",
+      "affiliation": [
+        {
+          "name": "Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100015__2601.05278v2.pdf"
+  ]
+}

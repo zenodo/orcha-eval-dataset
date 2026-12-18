@@ -1,0 +1,219 @@
+{
+  "doi": "10.1093/clinchem/hvaa002",
+  "issn": [
+    {
+      "type": "print",
+      "value": "0009-9147"
+    },
+    {
+      "type": "electronic",
+      "value": "1530-8561"
+    }
+  ],
+  "journal": {
+    "title": "Clinical Chemistry",
+    "volume": "66",
+    "issue": "3",
+    "pages": "463-473"
+  },
+  "title": "Easy One-Step Amplification and Labeling Procedure for Copy Number Variation Detection",
+  "publication_date": "2020-10-21",
+  "language": "English",
+  "abstract": "The specific characteristics of copy number variations (CNVs) require specific methods of detection and characterization. We developed the Easy One-Step Amplification and Labeling procedure for CNV detection (EOSAL-CNV), a new method based on proportional amplification and labeling of amplicons in 1 PCR.",
+  "keywords": null,
+  "license": "Creative Commons Attribution License",
+  "copyright": "American Association for Clinical Chemistry 2020",
+  "funding": [
+    {
+      "funder_name": "Generalitat Valenciana",
+      "grant_number": "INNTAL30/18/005"
+    },
+    {
+      "funder_name": "Instituto de Salud Carlos III",
+      "grant_number": "IFI15/00138"
+    },
+    {
+      "funder_name": "European Social Fund “Investing in your future.”",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sebastian Blesa",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        }
+      ],
+      "orcid": "0000-0002-5219-0796"
+    },
+    {
+      "name": "María D. Olivares",
+      "affiliation": [
+        {
+          "name": "I+D+I Department, Sequencing Multiplex SL (I+D+I, Seqplexing), Serra, Valencian Community",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andy S Alic",
+      "affiliation": [
+        {
+          "name": "I+D+I Department, Sequencing Multiplex SL (I+D+I, Seqplexing), Serra, Valencian Community",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-4350-7832"
+    },
+    {
+      "name": "Alicia Serrano-Alcalá",
+      "affiliation": [
+        {
+          "name": "Hematology Department, Clinical University Hospital of Valencia (HCUV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        },
+        {
+          "name": "Physiology Department, University of Valencia (FD, UV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-3392-4336"
+    },
+    {
+      "name": "Veronica Lendinez-Tortajada",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        }
+      ],
+      "orcid": "0000-0003-1625-1480"
+    },
+    {
+      "name": "Veronica Gonzalez-Albert",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Laura Olivares-Ordóñez",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        }
+      ],
+      "orcid": "0000-0001-7902-9911"
+    },
+    {
+      "name": "Sergio Martínez Hervás",
+      "affiliation": [
+        {
+          "name": "Endocrinology Service, Clinical University Hospital of Valencia (HCUV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-6775-2034"
+    },
+    {
+      "name": "Jose M. Juanes",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        }
+      ],
+      "orcid": "0000-0002-2213-7097"
+    },
+    {
+      "name": "Pablo Marín",
+      "affiliation": [
+        {
+          "name": "Computational and Clinical Genomics Department, Kanteron Systems SLU (CCGD, Kanteron), Valencia, Valencian Community",
+          "ror": "03fkbz285"
+        }
+      ],
+      "orcid": "0000-0002-1642-2051"
+    },
+    {
+      "name": "Jose T. Real",
+      "affiliation": [
+        {
+          "name": "Endocrinology Service, Clinical University Hospital of Valencia (HCUV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        },
+        {
+          "name": "Department of Medicine, University of Valencia (DM; UV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-0658-4292"
+    },
+    {
+      "name": "Blanca Navarro",
+      "affiliation": [
+        {
+          "name": "Hematology Department, Clinical University Hospital of Valencia (HCUV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        },
+        {
+          "name": "Physiology Department, University of Valencia (FD, UV), Valencia, Valencian Community",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-5445-5225"
+    },
+    {
+      "name": "Ana Barbara García-García",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        },
+        {
+          "name": "CIBER of Diabetes and Associated Metabolic Diseases (CIBERDEM), Madrid, Autonomous Community of Madrid",
+          "ror": "00nd8zg79"
+        }
+      ],
+      "orcid": "0000-0002-2162-6606"
+    },
+    {
+      "name": "Felipe J. Chaves",
+      "affiliation": [
+        {
+          "name": "Genomic and Genetic Diagnosis Unit, INCLIVA Biomedical Research Institute (UGDG, INCLIVA), Valencia, Valencian Community",
+          "ror": "059wbyv33"
+        },
+        {
+          "name": "I+D+I Department, Sequencing Multiplex SL (I+D+I, Seqplexing), Serra, Valencian Community",
+          "ror": null
+        },
+        {
+          "name": "CIBER of Diabetes and Associated Metabolic Diseases (CIBERDEM), Madrid, Autonomous Community of Madrid",
+          "ror": "00nd8zg79"
+        }
+      ],
+      "orcid": "0000-0001-8009-3689"
+    },
+    {
+      "name": "Carmen Ivorra",
+      "affiliation": [
+        {
+          "name": "I+D+I Department, Sequencing Multiplex SL (I+D+I, Seqplexing), Serra, Valencian Community",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-4699-6689"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100041__32068788.pdf"
+  ]
+}

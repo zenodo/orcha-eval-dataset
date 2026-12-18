@@ -1,0 +1,161 @@
+{
+  "doi": "10.1103/PhysRevA.110.062429",
+  "issn": [
+    {
+      "value": "2469-9926",
+      "type": "print"
+    },
+    {
+      "value": "2469-9934",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review A",
+    "volume": "110",
+    "issue": "6",
+    "article_number": "062429"
+  },
+  "title": "Coherence fraction in Grover’s search algorithm",
+  "publication_date": "2024-12-31",
+  "language": "English",
+  "abstract": "The question of which resources drive the advantages in quantum algorithms has long been a fundamental challenge. While entanglement and coherence are critical to many quantum algorithms, our results indicate that they do not fully explain the quantum advantage achieved by the Grover search algorithm. By introducing a generalized Grover search algorithm, we demonstrate that the success probability depends not only on the querying number of oracles but also on the coherence fraction, which quantifies the fidelity between an arbitrary initial quantum state and the equal superposition state. Additionally, we explore the role of the coherence fraction in the quantum minimization algorithm, which offers a framework for solving complex problems in quantum machine learning. These findings offer insights into the origins of quantum advantage and open pathways for the development of new quantum algorithms.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Fundamental Research Funds for the Central Universities",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12371132"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12075159"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12171044"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12405006"
+    },
+    {
+      "funder_name": "Innovation Platform for Academicians of Hainan Province",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Research Foundation, Singapore",
+      "grant_number": null
+    },
+    {
+      "funder_name": "A*STAR Quantum Engineering Programme",
+      "grant_number": "NRF2021-QEP2-02-P03"
+    },
+    {
+      "funder_name": "A*STAR Central Research Funds",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Q.InC Strategic Research",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Translational Thrust",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Si-Qi Zhou",
+      "affiliation": [
+        {
+          "name": "School of Mathematical Sciences, MOE-LSC, Shanghai Jiao Tong University",
+          "ror": "0220qvk04"
+        },
+        {
+          "name": "Shanghai Seres Information Technology Co., Ltd",
+          "ror": null
+        },
+        {
+          "name": "Shenzhen Institute for Quantum Science and Engineering, Southern University of Science and Technology",
+          "ror": "049tv2d57"
+        }
+      ],
+      "orcid": "0009-0005-2693-771X"
+    },
+    {
+      "name": "Hai Jin",
+      "affiliation": [
+        {
+          "name": "School of Mathematical Sciences, MOE-LSC, Shanghai Jiao Tong University",
+          "ror": "0220qvk04"
+        }
+      ],
+      "orcid": "0000-0002-9254-566X"
+    },
+    {
+      "name": "Jin-Min Liang",
+      "affiliation": [
+        {
+          "name": "State Key Laboratory for Mesoscopic Physics, School of Physics, Frontiers Science Center for Nano-Optoelectronics, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0002-8210-1504"
+    },
+    {
+      "name": "Shao-Ming Fei",
+      "affiliation": [
+        {
+          "name": "School of Mathematical Sciences, Capital Normal University",
+          "ror": "005edt527"
+        },
+        {
+          "name": "Max Planck Institute for Mathematics in the Sciences",
+          "ror": "00ez2he07"
+        }
+      ],
+      "orcid": "0000-0003-2412-8626"
+    },
+    {
+      "name": "Yunlong Xiao",
+      "affiliation": [
+        {
+          "name": "Quantum Innovation Centre (Q.InC), Agency for Science Technology and Research (A*STAR)",
+          "ror": "036wvzt09"
+        },
+        {
+          "name": "Institute of High Performance Computing (IHPC), Agency for Science, Technology and Research (A*STAR)",
+          "ror": "036wvzt09"
+        }
+      ],
+      "orcid": "0000-0001-5414-7946"
+    },
+    {
+      "name": "Zhihao Ma",
+      "affiliation": [
+        {
+          "name": "School of Mathematical Sciences, MOE-LSC, Shanghai Jiao Tong University",
+          "ror": "0220qvk04"
+        },
+        {
+          "name": "Shanghai Seres Information Technology Co., Ltd",
+          "ror": null
+        },
+        {
+          "name": "Shenzhen Institute for Quantum Science and Engineering, Southern University of Science and Technology",
+          "ror": "049tv2d57"
+        }
+      ],
+      "orcid": "0000-0001-7412-5314"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100055__PhysRevA.110.062429.pdf"
+  ]
+}

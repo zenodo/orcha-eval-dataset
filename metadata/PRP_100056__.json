@@ -1,0 +1,552 @@
+{
+  "doi": null,
+  "title": "Injection and capture of antiprotons in a Penning-Malmberg trap using a drift tube accelerator and degrader foil",
+  "publication_date": "2024-02-27",
+  "language": "English",
+  "abstract": "The Antiproton Decelerator (AD) at CERN provides antiproton bunches with a kinetic energy of 5.3 MeV. The Extra-Low ENergy Antiproton ring at CERN, commissioned at the AD in 2018, now supplies a bunch of electroncooled antiprotons at a fixed energy of 100 keV. The MUSASHI antiproton trap was upgraded by replacing the radio-frequency quadrupole decelerator with a pulsed drift tube to re-accelerate antiprotons and optimize the injection energy into the degrader foils. By increasing the beam energy to 119 keV, a cooled antiproton accumulation efficiency of (26 ± 6)% was achieved.",
+  "keywords": [
+    "Drift tube",
+    "Antiproton",
+    "Penning-Malmberg trap",
+    "Antihydrogen"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "JSPS KAKENHI Fostering Joint International Research",
+      "grant_number": "19KK0075"
+    },
+    {
+      "funder_name": "Grant-in-Aid for Scientific Research",
+      "grant_number": "20H01930"
+    },
+    {
+      "funder_name": "Austrian Science Fund (FWF)",
+      "grant_number": "P 32468"
+    },
+    {
+      "funder_name": "Austrian Science Fund (FWF)",
+      "grant_number": "W1252-N27"
+    },
+    {
+      "funder_name": "Austrian Science Fund (FWF)",
+      "grant_number": "P 34438"
+    },
+    {
+      "funder_name": "Special Research Projects for Basic Science of RIKEN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Universit`a di Brescia",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Istituto Nazionale di Fisica Nucleare",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation program under the Marie Sklodowska-Curie Grant Agreement",
+      "grant_number": "721559"
+    },
+    {
+      "funder_name": "Heisenberg Program and Individual Grant Program of the Deutsche Forschungsgemeinschaft",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Research Grants Program of the Royal Society",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Claude Amsler",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0002-7695-501X"
+    },
+    {
+      "name": "Horst Breuker",
+      "affiliation": [
+        {
+          "name": "Ulmer Fundamental Symmetries Laboratory, RIKEN",
+          "ror": "01sjwvz98"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marcus Bumbar",
+      "affiliation": [
+        {
+          "name": "Experimental Physics Department, CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Vienna Doctoral School in Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0009-0004-1171-6730"
+    },
+    {
+      "name": "Svetlana Chesnevskaya",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0002-2883-1856"
+    },
+    {
+      "name": "Giovanni Costantini",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Ingegneria dell’Informazione, Universita degli Studi di Brescia",
+          "ror": "02q2d2610"
+        },
+        {
+          "name": "INFN - Sezione di Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": "0000-0001-7875-5815"
+    },
+    {
+      "name": "Rafael Omar Ferragut",
+      "affiliation": [
+        {
+          "name": "L-NESS and Department of Physics, Politecnico di Milano",
+          "ror": "01nffqt88"
+        },
+        {
+          "name": "INFN - Sezione di Milano",
+          "ror": "04w4m6z96"
+        }
+      ],
+      "orcid": "0000-0002-6079-1831"
+    },
+    {
+      "name": "Marco Giammarchi",
+      "affiliation": [
+        {
+          "name": "INFN - Sezione di Milano",
+          "ror": "04w4m6z96"
+        }
+      ],
+      "orcid": "0000-0002-6509-6467"
+    },
+    {
+      "name": "Angela Gligorova",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0001-6742-4260"
+    },
+    {
+      "name": "Giulia Gosta",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Ingegneria dell’Informazione, Universita degli Studi di Brescia",
+          "ror": "02q2d2610"
+        },
+        {
+          "name": "INFN - Sezione di Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": "0000-0001-7431-2179"
+    },
+    {
+      "name": "Hiroyuki Higaki",
+      "affiliation": [
+        {
+          "name": "Graduate School of Advanced Science and Engineering, Hiroshima University",
+          "ror": "03t78wx29"
+        }
+      ],
+      "orcid": "0000-0002-9989-3229"
+    },
+    {
+      "name": "Masaki Hori",
+      "affiliation": [
+        {
+          "name": "Blackett Laboratory, Imperial College London",
+          "ror": "041kmwe10"
+        },
+        {
+          "name": "QUANTUM, Institut fur Physik, Johannes Gutenberg-Universitat Mainz",
+          "ror": "023b0x485"
+        },
+        {
+          "name": "Max-Planck-Institut fur Quantenoptik",
+          "ror": "01vekys64"
+        }
+      ],
+      "orcid": "0000-0002-4999-3141"
+    },
+    {
+      "name": "Eric David Hunter",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "Experimental Physics Department, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Carina Killian",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0002-5511-8175"
+    },
+    {
+      "name": "Viktoria Kraxberger",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "Vienna Doctoral School in Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0000-0002-3236-6272"
+    },
+    {
+      "name": "Naofumi Kuroda",
+      "affiliation": [
+        {
+          "name": "Institute of Physics, Graduate School of Arts and Sciences, The University of Tokyo",
+          "ror": "057zh3y96"
+        }
+      ],
+      "orcid": "0000-0003-2727-790X"
+    },
+    {
+      "name": "Andreas Lanz",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "Vienna Doctoral School in Physics, University of Vienna",
+          "ror": "03prydq77"
+        },
+        {
+          "name": "University College London",
+          "ror": "02jx3x895"
+        }
+      ],
+      "orcid": "0000-0003-3706-3892"
+    },
+    {
+      "name": "Marco Leali",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Ingegneria dell’Informazione, Universita degli Studi di Brescia",
+          "ror": "02q2d2610"
+        },
+        {
+          "name": "INFN - Sezione di Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Giancarlo Maero",
+      "affiliation": [
+        {
+          "name": "INFN - Sezione di Milano",
+          "ror": "04w4m6z96"
+        },
+        {
+          "name": "Dipartimento di Fisica, Universita degli Studi di Milano",
+          "ror": "00wjc7c48"
+        }
+      ],
+      "orcid": "0000-0002-4225-9235"
+    },
+    {
+      "name": "Chloé Malbrunot",
+      "affiliation": [
+        {
+          "name": "Experimental Physics Department, CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "TRIUMF",
+          "ror": "03kgj4539"
+        }
+      ],
+      "orcid": "0000-0001-6193-6601"
+    },
+    {
+      "name": "Valerio Mascagna",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Ingegneria dell’Informazione, Universita degli Studi di Brescia",
+          "ror": "02q2d2610"
+        },
+        {
+          "name": "INFN - Sezione di Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": "0000-0003-3612-1608"
+    },
+    {
+      "name": "Yasuyuki Matsuda",
+      "affiliation": [
+        {
+          "name": "Institute of Physics, Graduate School of Arts and Sciences, The University of Tokyo",
+          "ror": "057zh3y96"
+        }
+      ],
+      "orcid": "0000-0002-9847-3791"
+    },
+    {
+      "name": "Volkhard Mäckel",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "INFICON GmbH",
+          "ror": "003p0bk22"
+        }
+      ],
+      "orcid": "0000-0002-9843-8689"
+    },
+    {
+      "name": "Stefano Migliorati",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Ingegneria dell’Informazione, Universita degli Studi di Brescia",
+          "ror": "02q2d2610"
+        },
+        {
+          "name": "INFN - Sezione di Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": "0000-0002-1562-5201"
+    },
+    {
+      "name": "Daniel Murtagh",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0003-3042-136X"
+    },
+    {
+      "name": "Yugo Nagata",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Tokyo University of Science",
+          "ror": "05sj3n476"
+        }
+      ],
+      "orcid": "0000-0002-6246-8253"
+    },
+    {
+      "name": "Amit Nanda",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "Vienna Doctoral School in Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0000-0002-9304-2431"
+    },
+    {
+      "name": "Lilian Nowak",
+      "affiliation": [
+        {
+          "name": "Experimental Physics Department, CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Vienna Doctoral School in Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0009-0009-7002-5426"
+    },
+    {
+      "name": "Fredrik Olof Andre Parnefjord Gustafsson",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "Experimental Physics Department, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2063-4310"
+    },
+    {
+      "name": "Simon Rheinfrank",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Massimiliano Romé",
+      "affiliation": [
+        {
+          "name": "INFN - Sezione di Milano",
+          "ror": "04w4m6z96"
+        },
+        {
+          "name": "Dipartimento di Fisica, Universita degli Studi di Milano",
+          "ror": "00wjc7c48"
+        }
+      ],
+      "orcid": "0000-0003-3490-7949"
+    },
+    {
+      "name": "Martin Simon",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0003-3098-914X"
+    },
+    {
+      "name": "Minori Tajima",
+      "affiliation": [
+        {
+          "name": "RIKEN Nishina Center for Accelerator-Based Science",
+          "ror": "05tqx4s13"
+        },
+        {
+          "name": "Japan Synchrotron Radiation Research Institute",
+          "ror": "01xjv7358"
+        }
+      ],
+      "orcid": "0000-0003-4715-080X"
+    },
+    {
+      "name": "Valerio Toso",
+      "affiliation": [
+        {
+          "name": "L-NESS and Department of Physics, Politecnico di Milano",
+          "ror": "01nffqt88"
+        },
+        {
+          "name": "INFN - Sezione di Milano",
+          "ror": "04w4m6z96"
+        }
+      ],
+      "orcid": "0000-0002-4853-4613"
+    },
+    {
+      "name": "Stefan Ulmer",
+      "affiliation": [
+        {
+          "name": "Ulmer Fundamental Symmetries Laboratory, RIKEN",
+          "ror": "01sjwvz98"
+        }
+      ],
+      "orcid": "0000-0002-4185-4147"
+    },
+    {
+      "name": "Luca Venturelli",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Ingegneria dell’Informazione, Universita degli Studi di Brescia",
+          "ror": "02q2d2610"
+        },
+        {
+          "name": "INFN - Sezione di Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": "0000-0001-7865-8820"
+    },
+    {
+      "name": "Alina Weiser",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        },
+        {
+          "name": "Vienna Doctoral School in Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0000-0002-3131-5182"
+    },
+    {
+      "name": "Eberhard Widmann",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": "0000-0003-0486-6023"
+    },
+    {
+      "name": "Yasunori Yamazaki",
+      "affiliation": [
+        {
+          "name": "Ulmer Fundamental Symmetries Laboratory, RIKEN",
+          "ror": "01sjwvz98"
+        }
+      ],
+      "orcid": "0000-0001-5712-0853"
+    },
+    {
+      "name": "J. Zmeskal",
+      "affiliation": [
+        {
+          "name": "Stefan Meyer Institute for Subatomic Physics, Austrian Academy of Sciences",
+          "ror": "05kdjqf72"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100056__CERN-EP-2024-060.pdf"
+  ]
+}

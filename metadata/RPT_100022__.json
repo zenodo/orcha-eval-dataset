@@ -1,0 +1,42 @@
+{
+  "doi": "10.23730/CYRSP-2026-001",
+  "title": "Proceedings of the 2024 European School for High-Energy Physics",
+  "subtitle": "Peebles, United Kingdom, 25 September – 8 October 2024",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "The European School of High-Energy Physics is intended to give young physicists an introduction to the theoretical and experimental aspects of recent advances in elementary particle physics. These proceedings contain lecture notes on field theory and the electroweak Standard Model, the theory of practical statistics for particle physics, and a tribute to Peter Higgs.",
+  "keywords": [
+    "Standard Model",
+    "Statistics",
+    "Higgs",
+    "Lecture notes"
+  ],
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2026",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Sascha Stahl",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8243-400X"
+    },
+    {
+      "name": "Alexander Huss",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7799-909X"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100022__279-310-PB.pdf"
+  ]
+}

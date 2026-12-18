@@ -1,0 +1,81 @@
+{
+  "doi": null,
+  "title": "Advancing the CMS Level-1 Trigger: Jet Tagging with DeepSets at the HL-LHC",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Duc Hoang",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-8250-870X"
+    },
+    {
+      "name": "Christopher Brown",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7766-6615"
+    },
+    {
+      "name": "Stella Felice Schaefer",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-3478-1786"
+    },
+    {
+      "name": "Sebastian Wuchterl",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9955-9258"
+    },
+    {
+      "name": "Sioni Summers",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4244-2061"
+    },
+    {
+      "name": "Philip Harris",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0001-8189-3741"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100019__DH_Poster.pdf"
+  ]
+}

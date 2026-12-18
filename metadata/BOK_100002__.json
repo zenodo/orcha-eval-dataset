@@ -1,16 +1,14 @@
 {
   "doi": "10.5281/zenodo.18807429",
-  "titles": [
-    {
-      "serbian_title": "ЗДРАВСТВЕНЕ ЗАДРУГЕ – СРПСКИ КОРЕНИ ГЛОБАЛНОГ РАЗВОЈА И МОДЕРНЕ ИНИЦИЈАТИВЕ"
-    },
-    {
-      "english_title": "HEALTH COOPERATIVES – SERBIAN ROOTS FOR GLOBAL DEVELOPMENT"
-    }
-  ],
+  "title": "ЗДРАВСТВЕНЕ ЗАДРУГЕ – СРПСКИ КОРЕНИ ГЛОБАЛНОГ РАЗВОЈА И МОДЕРНЕ ИНИЦИЈАТИВЕ",
+  "title_english": "HEALTH COOPERATIVES – SERBIAN ROOTS FOR GLOBAL DEVELOPMENT",
   "publication_date": "2020",
   "language": "Serbian",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Milorad Stamenovic",

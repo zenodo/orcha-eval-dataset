@@ -1,0 +1,335 @@
+{
+  "doi": null,
+  "title": "Advantages of Nuclear Fusion with Polarized Fuel",
+  "publication_date": "2018",
+  "language": "English",
+  "abstract": "The use of nuclear polarized fuel, i.e. polarized D, T or 3He, for coming fusion reactors promises to increase their energy output and to optimize the complete fusion process in various ways. But before these advantages can be utilized, several questions have to be answered and technical issues must be overcome. Among others, the members of the PREFER collaboration started to investigate the different challenges of “polarized fusion”.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "grant_number": "BU 2227/1-1"
+    },
+    {
+      "funder_name": "Russian Science Foundation",
+      "grant_number": "RSF 16-42-01009"
+    },
+    {
+      "funder_name": "“Progetto Strategico” INFN-Energia",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Ralf Engels",
+      "affiliation": [
+        {
+          "name": "Institute for Nuclear Physics, Research Center Jülich",
+          "ror": "02nv7yv05"
+        }
+      ],
+      "orcid": "0000-0002-6430-9280"
+    },
+    {
+      "name": "Hani Marius Awwad",
+      "affiliation": [
+        {
+          "name": "Institute for Nuclear Physics, Research Center Jülich",
+          "ror": "02nv7yv05"
+        }
+      ],
+      "orcid": "0000-0002-5729-587X"
+    },
+    {
+      "name": "Kirill Grigoryev",
+      "affiliation": [
+        {
+          "name": "Institute for Nuclear Physics, Research Center Jülich",
+          "ror": "02nv7yv05"
+        }
+      ],
+      "orcid": "0000-0002-6693-8021"
+    },
+    {
+      "name": "Lukas Huxold",
+      "affiliation": [
+        {
+          "name": "Institute for Nuclear Physics, Research Center Jülich",
+          "ror": "02nv7yv05"
+        },
+        {
+          "name": "Heinrich-Heine University Düsseldorf, Institute for Laser- and Plasma Physics",
+          "ror": "024z2rq82"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Markus Büscher",
+      "affiliation": [
+        {
+          "name": "Peter Grünberg Institute (PGI-6), Research Center Jülich",
+          "ror": "02nv7yv05"
+        },
+        {
+          "name": "Heinrich-Heine University Düsseldorf, Institute for Laser- and Plasma Physics",
+          "ror": "024z2rq82"
+        }
+      ],
+      "orcid": "0000-0001-5265-7248"
+    },
+    {
+      "name": "Ilhan Engin",
+      "affiliation": [
+        {
+          "name": "Peter Grünberg Institute (PGI-6), Research Center Jülich",
+          "ror": "02nv7yv05"
+        }
+      ],
+      "orcid": "0000-0001-9115-0781"
+    },
+    {
+      "name": "Anna Hützen",
+      "affiliation": [
+        {
+          "name": "Peter Grünberg Institute (PGI-6), Research Center Jülich",
+          "ror": "02nv7yv05"
+        },
+        {
+          "name": "Heinrich-Heine University Düsseldorf, Institute for Laser- and Plasma Physics",
+          "ror": "024z2rq82"
+        }
+      ],
+      "orcid": "0000-0003-4660-1736"
+    },
+    {
+      "name": "Giuseppe Ciullo",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica e Scienze della Terra, Università di Ferrara and INFN - sezione di Ferrara, Polo Scientifico e Tecnologico",
+          "ror": "00zs3y046"
+        }
+      ],
+      "orcid": "0000-0001-8297-2206"
+    },
+    {
+      "name": "V.D. Fotyev",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Kuzma Ivshin",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": "0000-0001-8403-0706"
+    },
+    {
+      "name": "E.N. Komarov",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "L.M. Kotchenda",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Polina Kravchenko",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": "0000-0002-4036-2060"
+    },
+    {
+      "name": "Peter kravtsov",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": "0000-0002-1886-6924"
+    },
+    {
+      "name": "S.G. Sherman",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alexander N. Soloviev",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ivan Solovyev",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": "0000-0003-4254-6012"
+    },
+    {
+      "name": "Viktor Trofimov",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alexandr A. Vasilyev",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marat Vznuzdaev",
+      "affiliation": [
+        {
+          "name": "Petersburg Nuclear Physics Institute named by B.P. Konstantinov of National Research Centre “Kurchatov Institute (PNPI)”",
+          "ror": "037styt87"
+        }
+      ],
+      "orcid": "0000-0003-4448-0539"
+    },
+    {
+      "name": "Dimitry Toporkov",
+      "affiliation": [
+        {
+          "name": "Budker Institute of Nuclear Physics",
+          "ror": "03e5eem51"
+        },
+        {
+          "name": "Novosibirsk State University",
+          "ror": "04t2ss102"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ivan Rachek",
+      "affiliation": [
+        {
+          "name": "Budker Institute of Nuclear Physics",
+          "ror": "03e5eem51"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Yury Shestakov",
+      "affiliation": [
+        {
+          "name": "Budker Institute of Nuclear Physics",
+          "ror": "03e5eem51"
+        },
+        {
+          "name": "Novosibirsk State University",
+          "ror": "04t2ss102"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "T.Peter Rakitzis",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Crete",
+          "ror": "00dr28g20"
+        },
+        {
+          "name": "Institute of Electronic Structure and Laser, Foundation for Research and Technology-Hellas",
+          "ror": "02a3mhk13"
+        }
+      ],
+      "orcid": "0000-0002-0385-3936"
+    },
+    {
+      "name": "Dimitrios Sofikitis",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Crete",
+          "ror": "00dr28g20"
+        },
+        {
+          "name": "Institute of Electronic Structure and Laser, Foundation for Research and Technology-Hellas",
+          "ror": "02a3mhk13"
+        }
+      ],
+      "orcid": "0000-0002-3451-9260"
+    },
+    {
+      "name": "Chrysovalantis S. Kannis",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Crete",
+          "ror": "00dr28g20"
+        },
+        {
+          "name": "Institute of Electronic Structure and Laser, Foundation for Research and Technology-Hellas",
+          "ror": "02a3mhk13"
+        }
+      ],
+      "orcid": "0000-0002-2915-472X"
+    },
+    {
+      "name": "Greg Boulogiannis",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Crete",
+          "ror": "00dr28g20"
+        },
+        {
+          "name": "Institute of Electronic Structure and Laser, Foundation for Research and Technology-Hellas",
+          "ror": "02a3mhk13"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100043__SPIN2018_176.pdf"
+  ]
+}

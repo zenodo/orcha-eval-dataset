@@ -20,6 +20,71 @@
   "publication_date": "2026-05-01",
   "language": "English",
   "abstract": "In this work, we utilize a new suite of Milky Way–mass halos from the DREAMS Project, simulated with cold dark matter (CDM), to quantify the influence of baryon feedback and intrinsic halo-to-halo variance on dark matter density profiles. Our suite of 1024 halos varies over supernova and black hole feedback parameters from the IllustrisTNG model, as well as variations in two cosmological parameters. We find that, for the DREAMS parameter variations, Milky Way–mass dark matter density profiles in the IllustrisTNG model are largely insensitive to astrophysics and cosmology variations, with the dominant source of scatter instead arising from halo-to-halo variance. However, most of the (comparatively minor) feedback-driven variations come from the changes to supernova prescriptions. By comparing to dark-matter-only simulations, we find that the strongest supernova wind energies are so effective at preventing galaxy formation that the halos are nearly entirely collisionless dark matter. Finally, regardless of physics variation, all of the DREAMS halos are roughly consistent with a halo contracting adiabatically from the presence of baryons, unlike models that have bursty stellar feedback. This work represents a step toward assessing the uncertainty in Milky Way dark matter profiles, with direct implications for dark matter searches where systematic uncertainty in the density profile remains a major challenge.",
+  "keywords": [
+    "Hydrodynamical simulations",
+    "Dark matter distribution",
+    "Cold dark matter"
+  ],
+  "license": "Creative Commons Attribution 4.0 licence (CC BY 4.0)",
+  "copyright": "2026. The Author(s)",
+  "funding": [
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "2421782"
+    },
+    {
+      "funder_name": "Simons Foundation",
+      "grant_number": "MPS-AI-00010515"
+    },
+    {
+      "funder_name": "Department of Energy (DOE)",
+      "grant_number": "DE-SC0007968"
+    },
+    {
+      "funder_name": "Simons Investigator Award",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Benoziyo Endowment Fund for the Advancement of Science",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Research Council (ERC)",
+      "grant_number": "101117510"
+    },
+    {
+      "funder_name": "Sloan Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF CAREER",
+      "grant_number": "2337864"
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "2307788"
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "PHY2019786"
+    },
+    {
+      "funder_name": "NASA",
+      "grant_number": "JWST-AR-04814"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "PHY-2210452"
+    },
+    {
+      "funder_name": "U.S. Department of Energy",
+      "grant_number": "DE-SC0026297"
+    },
+    {
+      "funder_name": "Cecile K. Dalton Career Development Professorship",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Alex M. Garcia",

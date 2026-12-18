@@ -5,6 +5,10 @@
   "publication_date": "2020",
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": "licencia Creative Commons Atribución 4.0 Internacional",
+  "copyright": "Ediciones Universidad Simón Bolívar",
+  "funding": null,
   "authors": [
     {
       "name": "Francisco Gorjón-Gómez",
@@ -48,6 +52,6 @@
     }
   ],
   "file_paths": [
-    "files/Book/BOK_100013__Estrategias_construcción-de-paz_Colombia.pdf"
+    "files/Book/BOK_100013__Estrategias_construcción-de-paz_Colombia.pdf"
   ]
 }

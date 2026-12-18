@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "FELIX Phase-II, the ATLAS readout system for LHC Run 4",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "The Front End LInk eXchange (FELIX) system, initially deployed for ATLAS in LHC Run 3, will evolve for Run 4, serving all subdetectors. The system will consist of 350 servers with new custom PCIe FELIX cards and 200 GbE interfaces, handling data at a 1 MHz readout rate with a total throughput of 4.6 TB/s. The new PCIe cards, featuring an AMD Versal Premium FPGA/SoC and advanced connectivity, run upgraded firmware to decode data and manage timing and control information. The server and software will also evolve to adapt to the increased trigger rate and data throughput. Preliminary reviews in 2022 and 2024 confirmed the validity of the firmware and card design.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Melvin Sequoia Leguijt",
+      "affiliation": [
+        {
+          "name": "Nikhef National institute for subatomic physics",
+          "ror": "00f9tz983"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0006-8479-6836"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100033__Poster-2024-1177.pdf"
+  ]
+}

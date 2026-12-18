@@ -5,6 +5,19 @@
   "publication_date": "1969",
   "language": "Latin",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": "kadémiai Kiadó, Budapest (1969)",
+  "funding": [
+    {
+      "funder_name": "Hungarian Physical Society",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Hungarian Academy of Sciences",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "P. GOMBÁS",

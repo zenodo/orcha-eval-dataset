@@ -4,6 +4,23 @@
   "publication_date": null,
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": "CC BY-NC-ND",
+  "funding": [
+    {
+      "funder_name": "Harte Charitable Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Harte Research Institute for Gulf of Mexico Studies",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CONABIO (Comisión Nacional para el Conocimiento y Uso de la Biodiversidad)",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Rosana M. Rocha",

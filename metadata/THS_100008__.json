@@ -4,12 +4,16 @@
   "publication_date": "2020",
   "language": "French",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Marie-Helene Genest",
       "affiliation": [
         {
-          "name": " l’Université de Montréal",
+          "name": "l’Université de Montréal",
           "ror": "0161xgx34"
         }
       ],

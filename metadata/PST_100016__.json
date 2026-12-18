@@ -5,6 +5,15 @@
   "publication_date": "2025",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers project",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Gabriele Bortolato",

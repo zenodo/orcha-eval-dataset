@@ -1,0 +1,27 @@
+{
+  "doi": null,
+  "title": "Determination of Fake Electrons, Muons and Taus in the tbH+ Search for the 2lSS1tau Channel Using Template Fit Method",
+  "subtitle": "Summer Student Report",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "This study contributes to the search for the charged Higgs boson tbH+. In this search with two same-sign electrically charged light leptons and one hadronically decaying tau (2ℓSS1τ channel), the tt¯, ttW¯, and ttZ¯ backgrounds are dominant for fake lepton contributions. The estimation of fake events for these backgrounds by a data-driven method is particularly important. For the data-driven background determination, the Template Fit method is used. The resulting normalization factors including statistical and systematic uncertainties, for fake light lepton events from heavy flavour decays are 0.84±0.15 for electrons, 0.94±0.08 for muons, and 1.05±0.02 for taus.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Amnah Alkandari",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100026__External_CERN_report_Amnah_10Dec23.pdf"
+  ]
+}

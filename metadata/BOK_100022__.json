@@ -1,0 +1,52 @@
+{
+  "doi": "10.1007/978-3-032-09893-1",
+  "issn": [
+    {
+      "value": "0075-8450",
+      "type": "print"
+    },
+    {
+      "value": "1616-6361",
+      "type": "electronic"
+    }
+  ],
+  "title": "From Inflation to Hot Big Bang",
+  "subtitle": "A Tutorial on Cosmological Perturbations",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Editor(s) (if applicable) and The Author(s) 2026",
+  "funding": [
+    {
+      "funder_name": "Sponsoring Consortium for Open Access Publishing in Particle Physics (SCOAP3)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Mikko Laine",
+      "affiliation": [
+        {
+          "name": "AEC, Institute for Theoretical Physics University of Bern",
+          "ror": "02k7v4d05"
+        }
+      ],
+      "orcid": "0000-0002-2680-4213"
+    },
+    {
+      "name": "Simona Procacci",
+      "affiliation": [
+        {
+          "name": "Department of Theoretical Physics University of Geneva",
+          "ror": "01swzsf04"
+        }
+      ],
+      "orcid": "0000-0001-6469-7968"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100022__978-3-032-09893-1.pdf"
+  ]
+}

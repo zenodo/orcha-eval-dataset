@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Anomaly Detection in the CMS L1 Trigger with AXOL1TL",
+  "publication_date": "2025-06-16",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Melissa Quinnan",
+      "affiliation": [
+        {
+          "name": "University of California, San Diego",
+          "ror": "0168r3w48"
+        }
+      ],
+      "orcid": "0000-0003-2902-5597"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100052__ad4hep_quinnan.pdf"
+  ]
+}

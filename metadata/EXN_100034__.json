@@ -1,0 +1,529 @@
+{
+  "doi": null,
+  "title": "Beam Test Performance of Prototype Silicon Detectors for the Outer Tracker for the Phase-2 Upgrade of CMS",
+  "publication_date": "2019-11-13",
+  "language": "English",
+  "abstract": "A new CMS tracker detector will be installed for operation at the High Luminosity LHC (HL-LHC). This detector comprises modules with two closely spaced parallel sensor plates and front-end ASICs capable of transmitting tracking information to the CMS Level-1 (L1) trigger at the 40 MHz beam crossing rate. The inclusion of tracking information in the L1 trigger decision will be essential for selecting events of interest efficiently at the HL-LHC. The CMS Binary Chip (CBC) has been designed to read out and correlate hits from pairs of tracker sensors, forming so-called track stubs. For the first time, a prototype irradiated module and a full-sized module, both equipped with the version 2 of the CBC, have been operated in test beam facilities. The efficiency of the stub finding logic of the modules for various angles of incidence has been studied. The ability of the modules to reject tracks with transverse momentum less than 2 GeV has been demonstrated. For modules built with irradiated sensors, no significant drop in the stub finding performance has been observed. Results from the beam tests are described in this paper.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "BMWFW",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FWF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FNRS",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FWO",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CERN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MSE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MEC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "HIP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CEA",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNRS/IN2P3",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BMBF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DFG",
+      "grant_number": null
+    },
+    {
+      "funder_name": "HGF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "GSRT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NKFIA",
+      "grant_number": "K124850"
+    },
+    {
+      "funder_name": "Bolyai Fellowship of the Hungarian Academy of Sciences",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DAE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DST",
+      "grant_number": null
+    },
+    {
+      "funder_name": "IPM",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "PAEC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SEIDI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CPAN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "PCTI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FEDER",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Swiss Funding Agencies",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MST",
+      "grant_number": null
+    },
+    {
+      "funder_name": "STFC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "HFRI",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Jeremy Andrea",
+      "affiliation": [
+        {
+          "name": "Universite de Strasbourg",
+          "ror": "00pg6eq24"
+        }
+      ],
+      "orcid": "0000-0002-8298-7560"
+    },
+    {
+      "name": "Panagiotis Assiouras",
+      "affiliation": [
+        {
+          "name": "Institute of Nuclear and Particle Physics (INPP)",
+          "ror": "03znpfq81"
+        }
+      ],
+      "orcid": "0000-0002-5152-9006"
+    },
+    {
+      "name": "Georg Auzinger",
+      "affiliation": [
+        {
+          "name": "Imperial College, London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": "0000-0001-7077-8262"
+    },
+    {
+      "name": "Rajarshi Bhattacharya",
+      "affiliation": [
+        {
+          "name": "Saha Institute of Nuclear Physics, HBNI",
+          "ror": "0491yz035"
+        }
+      ],
+      "orcid": "0000-0002-7575-8639"
+    },
+    {
+      "name": "Anadi Canepa",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0003-4045-3998"
+    },
+    {
+      "name": "Nicolas Chanon",
+      "affiliation": [
+        {
+          "name": "Universite de Lyon, Universite Claude Bernard Lyon 1, CNRS-IN2P3, Institut de Physique Nucleaire de Lyon",
+          "ror": "029brtt94"
+        }
+      ],
+      "orcid": "0000-0002-2939-5646"
+    },
+    {
+      "name": "Vladimir Cherepanov",
+      "affiliation": [
+        {
+          "name": "Universite de Strasbourg",
+          "ror": "00pg6eq24"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Nikkie Deelen",
+      "affiliation": [
+        {
+          "name": "CERN, European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4010-7155"
+    },
+    {
+      "name": "Martin Delcourt",
+      "affiliation": [
+        {
+          "name": "Universite Catholique de Louvain",
+          "ror": "02495e989"
+        }
+      ],
+      "orcid": "0000-0001-8206-1787"
+    },
+    {
+      "name": "Alexander Dierlamm",
+      "affiliation": [
+        {
+          "name": "Institut fur Experimentelle Teilchenphysik, Karlsruhe",
+          "ror": "030qw5707"
+        }
+      ],
+      "orcid": "0000-0001-7804-9902"
+    },
+    {
+      "name": "Suchandra Dutta",
+      "affiliation": [
+        {
+          "name": "Saha Institute of Nuclear Physics, HBNI",
+          "ror": "0491yz035"
+        }
+      ],
+      "orcid": "0000-0001-6448-2203"
+    },
+    {
+      "name": "Thomas Eichhorn",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0001-7014-9861"
+    },
+    {
+      "name": "Tomasz Gadek",
+      "affiliation": [
+        {
+          "name": "CERN, European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1547-9678"
+    },
+    {
+      "name": "Yuri Gershtein",
+      "affiliation": [
+        {
+          "name": "Rutgers, The State University of New Jersey",
+          "ror": "05vt9qd57"
+        }
+      ],
+      "orcid": "0000-0002-4871-5449"
+    },
+    {
+      "name": "Geoffrey Hall",
+      "affiliation": [
+        {
+          "name": "Imperial College, London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": "0000-0002-6299-8385"
+    },
+    {
+      "name": "Mykyta Haranko",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0002-9376-9235"
+    },
+    {
+      "name": "Robert Harr",
+      "affiliation": [
+        {
+          "name": "Wayne State University",
+          "ror": "01070mq45"
+        }
+      ],
+      "orcid": "0000-0003-3294-8691"
+    },
+    {
+      "name": "Siew Yan Hoh",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0003-3233-5123"
+    },
+    {
+      "name": "Alan Honma",
+      "affiliation": [
+        {
+          "name": "CERN, European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2515-8499"
+    },
+    {
+      "name": "Tom James",
+      "affiliation": [
+        {
+          "name": "Imperial College, London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Mark Kovacs",
+      "affiliation": [
+        {
+          "name": "CERN, European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Aristoteles Kyriakis",
+      "affiliation": [
+        {
+          "name": "Institute of Nuclear and Particle Physics (INPP)",
+          "ror": "03znpfq81"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Dimitrios Loukas",
+      "affiliation": [
+        {
+          "name": "Institute of Nuclear and Particle Physics (INPP)",
+          "ror": "03znpfq81"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jelena Luetic",
+      "affiliation": [
+        {
+          "name": "Universite Libre de Bruxelles",
+          "ror": "01r9htc13"
+        }
+      ],
+      "orcid": "0000-0001-7965-512X"
+    },
+    {
+      "name": "Stefano Mersi",
+      "affiliation": [
+        {
+          "name": "CERN, European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2155-6692"
+    },
+    {
+      "name": "Mark Pesaresi",
+      "affiliation": [
+        {
+          "name": "Imperial College, London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": "0000-0002-9759-1083"
+    },
+    {
+      "name": "Nabin Poudyal",
+      "affiliation": [
+        {
+          "name": "Wayne State University",
+          "ror": "01070mq45"
+        }
+      ],
+      "orcid": "0000-0003-4278-3464"
+    },
+    {
+      "name": "Alan Prosser",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0009-0001-4891-232X"
+    },
+    {
+      "name": "Ryan Rivera",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alessandro Rossi",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Perugia, Universita di Perugia",
+          "ror": "05478fx36"
+        }
+      ],
+      "orcid": "0000-0002-2031-2955"
+    },
+    {
+      "name": "Suvankar Roy Chowdhury",
+      "affiliation": [
+        {
+          "name": "Saha Institute of Nuclear Physics, HBNI",
+          "ror": "0491yz035"
+        }
+      ],
+      "orcid": "0000-0001-5742-5593"
+    },
+    {
+      "name": "Subir Sarkar",
+      "affiliation": [
+        {
+          "name": "Saha Institute of Nuclear Physics, HBNI",
+          "ror": "0491yz035"
+        }
+      ],
+      "orcid": "0000-0002-3542-858X"
+    },
+    {
+      "name": "Basil Schneider",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sarah Seif El Nasr",
+      "affiliation": [
+        {
+          "name": "University of Bristol",
+          "ror": "0524sp257"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jarne De Clercq",
+      "affiliation": [
+        {
+          "name": "Vrije Universiteit Brussel",
+          "ror": "006e5kg04"
+        }
+      ],
+      "orcid": "0000-0001-6770-3040"
+    },
+    {
+      "name": "Kirika Uchida",
+      "affiliation": [
+        {
+          "name": "Imperial College, London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": "0000-0003-0742-2276"
+    },
+    {
+      "name": "Lorenzo Uplegger",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0002-9202-803X"
+    },
+    {
+      "name": "Giovanni Zevi Della Porta",
+      "affiliation": [
+        {
+          "name": "University of California, San Diego",
+          "ror": "0168r3w48"
+        }
+      ],
+      "orcid": "0000-0003-0495-6061"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100034__NOTE2019_006.pdf"
+  ]
+}

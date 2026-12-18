@@ -1,9 +1,18 @@
 {
   "doi": null,
-  "title": "Properties of Quantum 2 x 2 Matrices ",
+  "title": "Properties of Quantum 2 x 2 Matrices",
   "publication_date": "1989-12",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy",
+      "grant_number": "DE-AC03-76SF0009S"
+    }
+  ],
   "authors": [
     {
       "name": "Julius Wess",

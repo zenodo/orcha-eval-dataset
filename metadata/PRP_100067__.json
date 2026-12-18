@@ -1,0 +1,555 @@
+{
+  "doi": "10.5194/egusphere-2025-2412",
+  "title": "Calibrating Interdependent Photochemistry, Nucleation, and Aerosol Microphysics in Chamber Experiments",
+  "publication_date": "2025-07-24",
+  "language": "English",
+  "abstract": "Laboratory experiments addressing complex phenomena such as atmospheric new-particle formation and growth typically involve numerous instruments measuring a range of key coupled variables. In addition to independent calibration, the combined dataset provides not just constraints on the parameters of interest but also on the critical instrument calibrations. Here we find good agreement between production and loss rates of sulfuric acid (H2SO4) in an experiment performed at the CERN CLOUD chamber involving oxidation of sulfur dioxide (SO2) in the presence of ammonia (NH3) at 58% relative humidity, driving new-particle formation and growth of particles by H2SO4 + NH3 nucleation initiated by O3 photolysis via several light sources. This closure requires consistency across numerous parameters, including: the particle number and size distribution; their condensation sink for H2SO4; the particle growth rates; the concentration of H2SO4; and the nucleation coefficients for both neutral and ion-induced pathways. Our study shows that accurate agreement can be achieved between production and loss of condensable vapors in laboratory chambers under atmospheric conditions, with accuracy ultimately tied to particle number measurement (i.e. a condensation particle counter). This, in turn implies parameters such as the H2SO4 concentration and particle size distributions can be determined to a comparable precision.",
+  "keywords": null,
+  "license": "CC BY 4.0 License",
+  "copyright": "Author(s) 2025",
+  "funding": [
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS1447056"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS1439551"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS1801574"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS1801897"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS2132089"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS2215489"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS2431817"
+    },
+    {
+      "funder_name": "NASA",
+      "grant_number": "80NSSC19K0949"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS1649147"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS1801280"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS2215522"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "AGS2027252"
+    },
+    {
+      "funder_name": "NASA",
+      "grant_number": "NNX16AP36H"
+    },
+    {
+      "funder_name": "NASA",
+      "grant_number": "80NSSC17K0369"
+    },
+    {
+      "funder_name": "ACCC Flagship funded by the Academy of Finland",
+      "grant_number": "337549"
+    },
+    {
+      "funder_name": "ACCC Flagship funded by the Academy of Finland",
+      "grant_number": "357902"
+    },
+    {
+      "funder_name": "Academy professorship funded by the Academy of Finland",
+      "grant_number": "302958"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "325656"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "311932"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "334792"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "316114"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "325647"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "325681"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "333397"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "328616"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "357902"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "345510"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "347782"
+    },
+    {
+      "funder_name": "Jane and Aatos Erkko Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Wihuri foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Research Council (ERC) project ATM-GTP",
+      "grant_number": "742206"
+    },
+    {
+      "funder_name": "European Union via Non-CO2 Forcers and their Climate, Weather, Air Quality and Health Impacts (FOCI)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Union via EMME-CARE",
+      "grant_number": "856612"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Neil McPherson Donahue",
+      "affiliation": [
+        {
+          "name": "Center for Atmospheric Particle Studies, Carnegie Mellon University",
+          "ror": "05x2bcf33"
+        }
+      ],
+      "orcid": "0000-0003-3054-2364"
+    },
+    {
+      "name": "Victoria Hofbauer",
+      "affiliation": [
+        {
+          "name": "Center for Atmospheric Particle Studies, Carnegie Mellon University",
+          "ror": "05x2bcf33"
+        }
+      ],
+      "orcid": "0000-0001-9036-4446"
+    },
+    {
+      "name": "Henning Finkenzeller",
+      "affiliation": [
+        {
+          "name": "University of Colorado Boulder",
+          "ror": "02ttsq026"
+        },
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0002-8349-3714"
+    },
+    {
+      "name": "Dominik Stolzenburg",
+      "affiliation": [
+        {
+          "name": "Faculty of Physics, University of Vienna",
+          "ror": "03prydq77"
+        },
+        {
+          "name": "Institute of Materials Chemistry, TU Wien",
+          "ror": "04d836q62"
+        }
+      ],
+      "orcid": "0000-0003-1014-1360"
+    },
+    {
+      "name": "Paulus S. Bauer",
+      "affiliation": [
+        {
+          "name": "Faculty of Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0000-0002-0014-3082"
+    },
+    {
+      "name": "Randall Chiu",
+      "affiliation": [
+        {
+          "name": "University of Colorado Boulder",
+          "ror": "02ttsq026"
+        }
+      ],
+      "orcid": "0000-0002-9892-2761"
+    },
+    {
+      "name": "Lubna Dada",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0003-1105-9043"
+    },
+    {
+      "name": "Jonathan Duplissy",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0001-8819-0264"
+    },
+    {
+      "name": "Xu-Cheng He",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        },
+        {
+          "name": "Yusuf Hamied Department of Chemistry, University of Cambridge",
+          "ror": "013meh722"
+        }
+      ],
+      "orcid": "0000-0002-7416-306X"
+    },
+    {
+      "name": "Martin Heinritzi",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0002-9171-8127"
+    },
+    {
+      "name": "Christopher Hoyle",
+      "affiliation": [
+        {
+          "name": "Center for Energy and Environmental Sciences, Paul Scherrer Institute",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0002-1369-9143"
+    },
+    {
+      "name": "Andreas Kürten",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0002-8955-4450"
+    },
+    {
+      "name": "Aleksandr Kvashnin",
+      "affiliation": [
+        {
+          "name": "P. N. Lebedev Physical Institute of the Russian Academy of Sciences",
+          "ror": "01jkd3546"
+        }
+      ],
+      "orcid": "0000-0002-0718-6691"
+    },
+    {
+      "name": "Katrianne Lehtipalo",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0002-1660-2706"
+    },
+    {
+      "name": "Naser Mahfouz",
+      "affiliation": [
+        {
+          "name": "Center for Atmospheric Particle Studies, Carnegie Mellon University",
+          "ror": "05x2bcf33"
+        }
+      ],
+      "orcid": "0000-0002-7097-1430"
+    },
+    {
+      "name": "Vladimir Makhmutov",
+      "affiliation": [
+        {
+          "name": "P. N. Lebedev Physical Institute of the Russian Academy of Sciences",
+          "ror": "01jkd3546"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology (National Research University)",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": "0000-0002-2242-1055"
+    },
+    {
+      "name": "Roy Mauldin",
+      "affiliation": [
+        {
+          "name": "Center for Atmospheric Particle Studies, Carnegie Mellon University",
+          "ror": "05x2bcf33"
+        },
+        {
+          "name": "University of Colorado Boulder",
+          "ror": "02ttsq026"
+        }
+      ],
+      "orcid": "0000-0002-8569-8561"
+    },
+    {
+      "name": "Ugo Molteni",
+      "affiliation": [
+        {
+          "name": "Center for Energy and Environmental Sciences, Paul Scherrer Institute",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0002-1623-1933"
+    },
+    {
+      "name": "Lauriane Quéléver",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0001-8970-3594"
+    },
+    {
+      "name": "Matti Rissanen",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        },
+        {
+          "name": "Tampere University, Physics Unit",
+          "ror": "033003e23"
+        }
+      ],
+      "orcid": "0000-0003-0463-8098"
+    },
+    {
+      "name": "Siegfried Schobesberger",
+      "affiliation": [
+        {
+          "name": "Department of Technical Physics, University of Eastern Finland",
+          "ror": "00cyydd11"
+        }
+      ],
+      "orcid": "0000-0002-5777-4897"
+    },
+    {
+      "name": "Mario Simon",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0002-4900-7460"
+    },
+    {
+      "name": "Andrea C. Wagner",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0003-3159-9434"
+    },
+    {
+      "name": "Mingyi Wang",
+      "affiliation": [
+        {
+          "name": "Center for Atmospheric Particle Studies, Carnegie Mellon University",
+          "ror": "05x2bcf33"
+        },
+        {
+          "name": "Department of the Geophysical Sciences, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0001-5782-2513"
+    },
+    {
+      "name": "Chao Yan",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Penglin Ye",
+      "affiliation": [
+        {
+          "name": "Aerodyne Inc",
+          "ror": "01nph4h53"
+        }
+      ],
+      "orcid": "0000-0002-6954-4028"
+    },
+    {
+      "name": "Ilona Riipinen",
+      "affiliation": [
+        {
+          "name": "Department of Environmental Science (ACES), Stockholm University",
+          "ror": "05f0yaq80"
+        }
+      ],
+      "orcid": "0000-0001-9085-2319"
+    },
+    {
+      "name": "Hamish Gordon",
+      "affiliation": [
+        {
+          "name": "Center for Atmospheric Particle Studies, Carnegie Mellon University",
+          "ror": "05x2bcf33"
+        }
+      ],
+      "orcid": "0000-0002-1822-3224"
+    },
+    {
+      "name": "Joachim Curtius",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0003-3153-4630"
+    },
+    {
+      "name": "Armin Hansel",
+      "affiliation": [
+        {
+          "name": "Ion Molecule Reactions Environmental Physics Group Institute of Ion Physics and Applied Physics Leopold-Franzens University, Innsbruck",
+          "ror": "054pv6659"
+        }
+      ],
+      "orcid": "0000-0002-1062-2394"
+    },
+    {
+      "name": "Imad El Haddad",
+      "affiliation": [
+        {
+          "name": "Center for Energy and Environmental Sciences, Paul Scherrer Institute",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0002-2461-7238"
+    },
+    {
+      "name": "Markku Kulmala",
+      "affiliation": [
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0003-3464-7825"
+    },
+    {
+      "name": "Douglas R. Worsnop",
+      "affiliation": [
+        {
+          "name": "Aerodyne Inc",
+          "ror": "01nph4h53"
+        },
+        {
+          "name": "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0002-8928-8017"
+    },
+    {
+      "name": "Rainer Volkamer",
+      "affiliation": [
+        {
+          "name": "University of Colorado Boulder",
+          "ror": "02ttsq026"
+        }
+      ],
+      "orcid": "0000-0002-0899-1369"
+    },
+    {
+      "name": "Paul Winkler",
+      "affiliation": [
+        {
+          "name": "Faculty of Physics, University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0000-0001-6861-6029"
+    },
+    {
+      "name": "Jasper Kirkby",
+      "affiliation": [
+        {
+          "name": "CERN, the European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Institute for Atmospheric and Environmental Sciences, Goethe University Frankfurt",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0003-2341-9069"
+    },
+    {
+      "name": "Richard Flagan",
+      "affiliation": [
+        {
+          "name": "Division of Chemistry and Chemical Engineering, California Institute of Technology",
+          "ror": "05dxps055"
+        }
+      ],
+      "orcid": "0000-0001-5690-770X"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100067__egusphere-2025-2412.pdf"
+  ]
+}

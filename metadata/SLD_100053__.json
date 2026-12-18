@@ -1,0 +1,47 @@
+{
+  "doi": null,
+  "title": "REAL-TIME ANOMALY DETECTION IN THE CMS LEVEL-1 TRIGGER WITH AXOL1TL",
+  "publication_date": "2024-09-03",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Finanziato dall'Unione europea",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sabrina Giorgetti",
+      "affiliation": [
+        {
+          "name": "Università Degli Studi di Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN sezione di Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7535-6082"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100053__axol1tl_fastml25.pdf"
+  ]
+}

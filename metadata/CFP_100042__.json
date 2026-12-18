@@ -1,0 +1,66 @@
+{
+  "doi": null,
+  "title": "Analiza napovedovanja porabe in izkoriščanje prožnosti flote električnih vozil v projektu OPENTUNITY",
+  "publication_date": null,
+  "language": "Slovenian",
+  "abstract": "Sektor mobilnosti doživlja preobrazbo, saj električna vozila (EV) postopoma nadomeščajo tradicionalne motorje z notranjim zgorevanjem. K temu prehodu močno prispevajo tudi ključne politike Evropske Unije, med njimi uvedba prepovedi prodaje novih avtomobilov s emisijami CO2 do leta 2035. V tem spreminjajočem se okolju je storitev souporabe električnih vozil, kot jo ponuja Avantcar, postala privlačna in trajnostna alternativa lastniškemu vozilu za več kot 50.000 uporabnikov. Kljub uspehu pa ostaja neizkoriščen celoten potencial njihove flote električnih vozil, zlasti na področju upravljanja energije za polnenje in posledično operativne učinkovitosti. Nova mobilnostna infrastruktura, ki vključuje vozila in polnilne postaje pa ponuja izjemen dodaten potencial na področju energetike. Z napovedovanja porabe in izkoriščanja prožnosti flote EV lahko upravljalec flote optimizira delovanje, hkrati pa pripomore k večji stabilnosti elektroenergetskega omrežja ter tako aktivno prispeva k zelenemu prehodu. V okviru projekta OPENTUNITY, ki je financiran s strani programa Obzorje Evrope (angl. Horizon Europe), je z uporabo inovativnih metodologij in napredne, interoperabilne programske opreme cilj podpreti energetske akterje, vključno z operaterji omrežij in aktivnimi odjemalci. Del projekta se osredotoča na izkoriščanje prožnosti iz različnih virov, kamor spada tudi flota EV. V sklopu le-tega smo izvedli integracijo polnilnih postaj na agregacijsko platformo in uporabili zbrane podatke za analizo, ki vključuje prepoznavo vzorcev porabe tako na ravni posamezne polnilne lokacije kot tudi flote. Temu je sledil postopek čiščenja in priprave podatkov ter njihova uporaba za učenje strojnih modelov za napovedovanje porabe. Na podlagi izvedene analize smo definirali algoritme za določanje prožnosti. V prispevku je predstavljena celovita analiza podatkov polnilnih postaj, ki obsega opis uporabljenih metodologij, od čiščenja in priprave podatkov do naprednih metod napovedovanja časovnih vrst ter predstavitve rezultatov uporabljenih napovednih modelov.",
+  "keywords": [
+    "flota električnih vozil",
+    "napovedovanje porabe",
+    "prožnost",
+    "strojno učenje"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Obzorje Evrope (angl. Horizon Europe)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Janez Gregor Golja",
+      "affiliation": [
+        {
+          "name": "Univerza v Ljubljani, Fakulteta za elektrotehniko, Laboratorij za energetske strategije",
+          "ror": "05njb9z20"
+        }
+      ],
+      "orcid": "0009-0007-9029-8320"
+    },
+    {
+      "name": "Klemen Peter Kosovinc",
+      "affiliation": [
+        {
+          "name": "Kolektor sETup",
+          "ror": "01tc1se08"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Miha Valentinčič",
+      "affiliation": [
+        {
+          "name": "Avantcar",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Tomi Medved",
+      "affiliation": [
+        {
+          "name": "Univerza v Ljubljani, Fakulteta za elektrotehniko, Laboratorij za energetske strategije",
+          "ror": "05njb9z20"
+        }
+      ],
+      "orcid": "0000-0002-4238-7085"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100042__SAEE_OPENTUNITY_članek_final.pdf"
+  ]
+}

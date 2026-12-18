@@ -1,0 +1,73 @@
+{
+  "doi": "10.1140/epjc/s10052-020-8303-1",
+  "issn": [
+    {
+      "value": "1434-6044",
+      "type": "print"
+    },
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "80",
+    "issue": "8",
+    "article_number": "716"
+  },
+  "title": "Can Lorentz invariance violation affect the sensitivity of deep underground neutrino experiment?",
+  "publication_date": "2020-08-09",
+  "language": "English",
+  "abstract": "We examine the impact of Lorentz Invariance Violation (LIV) in measuring the octant of θ23 and CP phases in the context of the Deep Underground Neutrino Experiment (DUNE). We consider the CPT-violating LIV parameters involvinge−μ (aeμ) ande−τ (aeτ ) ﬂavors, which induce an additional interference term in neutrino and antineutrino appearance probabilities. This new interference term depends on both the standard CP phase δ and the new dynamical CP phase ϕeμ/ϕeτ , giving rise to new degeneracies among (θ23, δ, ϕ). Taking one LIV parameter at-a-time and considering a small value of |aeμ|=| aeτ |= 5 × 10−24 GeV , we ﬁnd that the octant discovery potential of DUNE gets substantially deteriorated for unfavorable combinations ofδ and ϕ eμ/ϕeτ . The octant of θ23 can only be resolved at 3σ if the true value of sin2 θ23 ≲ 0.42 or≳ 0.62 for any choices ofδ and ϕ. Interestingly, we also observe that when both the LIV parameters aeμ and aeτ are present together, they cancel out the impact of each other to a signiﬁcant extent, allowing DUNE to largely regain its octant resolution capability. We also reconstruct the CP phases δ and ϕ eμ/ϕeτ . The typical 1σ uncertainty on δ is 10–15◦ and the same on ϕeμ/ϕeτ is 25–30◦ depending on the choices of their true values.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2020",
+  "funding": [
+    {
+      "funder_name": "DST/INSPIRE Research Grant from the Department of Science and Technology (DST), India",
+      "grant_number": "IFA-PH-12"
+    },
+    {
+      "funder_name": "Indian National Science Academy (INSA) Young Scientist Project",
+      "grant_number": "INSA/SP/YSP/144/2017/1578"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sanjib Kumar Agarwalla",
+      "affiliation": [
+        {
+          "name": "Institute of Physics, Sachivalaya Marg, Sainik School Post",
+          "ror": null
+        },
+        {
+          "name": "Homi Bhabha National Institute, Training School Complex",
+          "ror": "02bv3zr67"
+        },
+        {
+          "name": "International Centre for Theoretical Physics",
+          "ror": "009gyvm78"
+        }
+      ],
+      "orcid": "0000-0002-9714-8866"
+    },
+    {
+      "name": "Mehedi Masud",
+      "affiliation": [
+        {
+          "name": "Institute of Physics, Sachivalaya Marg, Sainik School Post",
+          "ror": null
+        },
+        {
+          "name": "Astroparticle and High Energy Physics Group, Instituto de Física Corpuscular (CSIC/Universitat de València)",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-7014-3520"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100075__s10052-020-8303-1.pdf"
+  ]
+}

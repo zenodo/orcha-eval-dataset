@@ -4,6 +4,55 @@
   "publication_date": "2024-02-20",
   "language": "English",
   "abstract": "In this manuscript, we explore the intersection of Quantum Machine Learning (QML) and Tensor Networks (TNs) in the context of the one-dimensional Axial Next-Nearest-Neighbour Ising (ANNNI) model with a transverse field. The study aims to concretely connect QML and TN by combining them in various stages of algorithm construction, focusing on phase diagram reconstruction for the ANNNI model, with supervised and unsupervised techniques. The model’s significance lies in its representation of quantum fluctuations and frustrated exchange interactions, making it a paradigm for studying magnetic ordering, frustration, and the presence of a floating phase. It concludes with discussions of the results, including insights from increased system sizes and considerations for future work, such as addressing limitations in Quantum Convolutional Neural Networks (QCNNs) and exploring more realistic implementations of Quantum Circuits (QCs).",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under Germany’s Excellence Strategy",
+      "grant_number": "EXC-2111–390814868"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) Research Unit FOR 5522",
+      "grant_number": "499180199"
+    },
+    {
+      "funder_name": "CERN through the CERN Quantum Technology Initiative",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MCIN/AEI/ 10.13039/501100011033 and by “ERDF A way of making Europe”",
+      "grant_number": "PID2021-126273NBI00"
+    },
+    {
+      "funder_name": "Basque Government",
+      "grant_number": "IT1470-22"
+    },
+    {
+      "funder_name": "Proyecto Sin´ergico CAM 2020 (NanoQuCoCM)",
+      "grant_number": "Y2020/TCS-6545"
+    },
+    {
+      "funder_name": "CSIC Research Platform on Quantum Technologies PTI-001",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MCIN/AEI/10.13039/501100011033/FEDER, UE",
+      "grant_number": "PID2021-127968NB-I00"
+    },
+    {
+      "funder_name": "MCIN/AEI/10.13039/501100011033",
+      "grant_number": "TED2021-130552B-C22"
+    },
+    {
+      "funder_name": "EU via QuantERA project T-NiSQ funded by MCIN/AEI/10.13039/501100011033 and by the European Union “NextGenerationEU”/PRTR",
+      "grant_number": "PCI2022-132984"
+    },
+    {
+      "funder_name": "Ministry of Economic Affairs and Digital Transformation of the Spanish Government through the QUANTUM ENIA project called – Quantum Spain project, and by the European Union through the Recovery, Transformation, and Resilience Plan – NextGenerationEU within the framework of the Digital Spain 2026 Agenda",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "María Cea Fernández",

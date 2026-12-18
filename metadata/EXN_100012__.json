@@ -1,0 +1,56 @@
+{
+  "doi": null,
+  "title": "Analytic Computation of a Ferro-Electric Fast Reactive Tuner",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "An analytic solution using the MapleÒ application [1] of a Ferroelectric Fast Reactive Tuner (FEFRT) is presented. The equations used are reproduced for convenience of the reader from a detailed analytical model of the tuner [2,3]. The program covers several configurations, allowing control of the frequency of superconducting and normal-conducting cavities in a variety of applications and frequencies. A Maple-text input file is provided to allow the interested reader to run the application.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Ilan Ben-Zvi",
+      "affiliation": [
+        {
+          "name": "Physics and Astronomy Department, Stony Brook University",
+          "ror": "05qghxh33"
+        }
+      ],
+      "orcid": "0000-0001-5583-0106"
+    },
+    {
+      "name": "Alick Macpherson",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0004-0958-6367"
+    },
+    {
+      "name": "Alex Castilla",
+      "affiliation": [
+        {
+          "name": "Jefferson Laboratory",
+          "ror": "02vwzrd76"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Nicholas Christopher Shipman",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-9626-2553"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100012__Analytic Computation of a Ferro Electric Fast Reactive Tuner.pdf"
+  ]
+}

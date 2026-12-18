@@ -1,0 +1,101 @@
+{
+  "doi": "10.1103/PhysRevApplied.19.044039",
+  "issn": [
+    {
+      "value": "2331-7019",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review Applied",
+    "volume": "19",
+    "issue": "4",
+    "article_number": "044039"
+  },
+  "title": "Gate-Based Spin Readout of Hole Quantum Dots with Site-Dependent g-Factors",
+  "publication_date": "2023-04-13",
+  "language": "English",
+  "abstract": "The rapid progress of hole spin qubits in group IV semiconductors has been driven by their potential for scalability. This is due to the compatibility with industrial manufacturing standards, as well as the ease of operation and addressability via all-electric drives. However, owing to a strong spin-orbit interaction, these systems present variability and anisotropy in key qubit control parameters such as the Landé g-factor, requiring careful characterization for reliable qubit operation. Here, we experimentally investigate a hole double quantum dot in silicon by carrying out spin readout with gate-based reflectometry. We show that characteristic features in the reflected phase signal arising from magnetospectroscopy convey information on site-dependent g-factors in the two dots. Using analytical modeling, we extract the physical parameters of our system and, through numerical calculations, we extend the results to point to the prospect of conveniently extracting information about the local g-factors from reflectometry measurements.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "UKRI Future Leaders Fellowship Scheme",
+      "grant_number": "MR/T041110/1"
+    },
+    {
+      "funder_name": "UKRI Future Leaders Fellowship Scheme",
+      "grant_number": "MR/V023284/1"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Angus Russell",
+      "affiliation": [
+        {
+          "name": "Department of Physics, SUPA, University of Strathclyde",
+          "ror": "00n3w3b69"
+        }
+      ],
+      "orcid": "0000-0002-8517-360X"
+    },
+    {
+      "name": "Alexander Zotov",
+      "affiliation": [
+        {
+          "name": "Department of Physics, SUPA, University of Strathclyde",
+          "ror": "00n3w3b69"
+        }
+      ],
+      "orcid": "0009-0007-6887-8070"
+    },
+    {
+      "name": "Ruichen Zhao",
+      "affiliation": [
+        {
+          "name": "School of Electrical Engineering and Telecommunications, University of New South Wales",
+          "ror": "03r8z3t63"
+        }
+      ],
+      "orcid": "0000-0001-9498-727X"
+    },
+    {
+      "name": "Andrew Dzurak",
+      "affiliation": [
+        {
+          "name": "School of Electrical Engineering and Telecommunications, University of New South Wales",
+          "ror": "03r8z3t63"
+        }
+      ],
+      "orcid": "0000-0003-1389-5096"
+    },
+    {
+      "name": "Miguel Fernando Gonzalez Zalba",
+      "affiliation": [
+        {
+          "name": "Quantum Motion Technologies, Nexus, Discovery Way",
+          "ror": "00jvxk918"
+        }
+      ],
+      "orcid": "0000-0001-6964-3758"
+    },
+    {
+      "name": "Alessandro Rossi",
+      "affiliation": [
+        {
+          "name": "Department of Physics, SUPA, University of Strathclyde",
+          "ror": "00n3w3b69"
+        },
+        {
+          "name": "National Physical Laboratory",
+          "ror": "015w2mp89"
+        }
+      ],
+      "orcid": "0000-0001-7935-7560"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100056__PhysRevApplied.19.044039.pdf"
+  ]
+}

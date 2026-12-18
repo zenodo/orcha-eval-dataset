@@ -4,6 +4,15 @@
   "publication_date": "2025-11-18",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Markus Holzer",
@@ -65,7 +74,7 @@
           "ror": "001d5wc61"
         }
       ],
-      "orcid": "Simone Balducci"
+      "orcid": "0009-0001-0186-755X"
     }
   ],
   "file_paths": [

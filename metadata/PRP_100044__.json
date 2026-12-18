@@ -1,0 +1,105 @@
+{
+  "doi": null,
+  "title": "Energy deposition studies in the LHCb insertion region: from the validation to a step into the Hilumi challenge",
+  "publication_date": "2022-06-01",
+  "language": "English",
+  "abstract": "The LHCb (Large Hadron Collider beauty) experiment at CERN aims at achieving a significantly higher luminosity than originally planned by means of two major upgrades: the Upgrade I that took place during the Long Shutdown 2 (LS2) and the Upgrade II foreseen for LS4. Such an increase in instantaneous and integrated luminosity with respect to the design values requires to reassess the radiation exposure of LHC magnets, cryogenics and electronic equipment placed in the Insertion Region 8 (IR8) around LHCb. Monte Carlo simulations are a powerful tool to understand and predict the interaction between particle showers and accelerator elements, especially in case of future scenarios. For this purpose, their validation through the comparison with available measurements is a relevant step. A detailed IR8 model, including the LHCb detector, has been implemented with the FLUKA code. The objective of this study is to evaluate radiation levels due to proton–proton collisions and benchmark the predicted dose values against Beam Loss Monitor (BLM) measurements performed in 2018. Finally, we comment on the upcoming LHC run (Run 3), featuring a first luminosity jump in LHCb.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "HL-LHC project",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Alessia Ciccotelli",
+      "affiliation": [
+        {
+          "name": "University of Manchester",
+          "ror": "027m9bs27"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7643-1195"
+    },
+    {
+      "name": "Robert B. Appleby",
+      "affiliation": [
+        {
+          "name": "University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0001-8033-1923"
+    },
+    {
+      "name": "Francesco Cerutti",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9236-6223"
+    },
+    {
+      "name": "Kacper Bilko",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0825-8255"
+    },
+    {
+      "name": "Luigi Salvatore Esposito",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8771-7690"
+    },
+    {
+      "name": "Ruben Garcia Alia",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8030-1804"
+    },
+    {
+      "name": "Anton Lechner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9798-2834"
+    },
+    {
+      "name": "Andrea Tsinganis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5926-1094"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100044__2205.15645.pdf"
+  ]
+}

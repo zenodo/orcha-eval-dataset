@@ -1,0 +1,26 @@
+{
+  "doi": "10.5117/9789048568987",
+  "title": "Introduction to Quantum Computing for Business",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons License CC-BY NC ND",
+  "copyright": "K. Groenland / Amsterdam University Press B.V., Amsterdam 2025",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Koen Groenland",
+      "affiliation": [
+        {
+          "name": "University of Amsterdam",
+          "ror": "04dkp9463"
+        }
+      ],
+      "orcid": "0000-0002-9474-2130"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100018__10.1515_9789048568994.pdf"
+  ]
+}

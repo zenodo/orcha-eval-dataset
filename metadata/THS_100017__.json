@@ -1,0 +1,44 @@
+{
+  "doi": null,
+  "title": "Correlations between harmonic flow and transverse momentum in pp and p+Pb collisions at the LHC with the ATLAS detector.",
+  "publication_date": "2024-12-20",
+  "language": "English",
+  "abstract": "The study of the correlation between harmonic flow vn and mean transverse momentum [pT] in proton-proton collisions at √s = 5.02 and 13 TeV and proton-lead at √s = 5.02 TeV with the ATLAS detector has been conducted. It is performed for charged particles with pseudorapidity range |η| < 2.5 and various transverse momentum ranges. The measured observable is a modified form of Pearson’s correlation coefficient (ρ(vn{2}², [pT])) between flow vn{2}² and pT. The results are presented for harmonics n = 2 and 3, and three arrangements of sub-events. The results for pp are compared with Pythia which does not contain modeling of QGP. It would allow us to study the non-flow contribution to the observed correlation. The effects of QCD color reconnection parameters in Pythia on measured correlation are found to be significant to reproduce flow-like pattern. The Pythia reproduces qualitatively the same trend as data but fails in describing it quantitatively, indicating a missing physics in this generator. Comparison with EPOS, which includes hydrodynamic simulation, is also studied. The results for p-Pb are compared to samples from HIJING in 1-subevent and IP-Glasma+MUSIC+UrQMD and 3+1D hydrodynamic with Glauber initial state.",
+  "keywords": [
+    "harmonic flow",
+    "quark-gluon plasma (QGP)",
+    "initial condition",
+    "modified Pearson correlation coefficient"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "National Science Centre of Poland",
+      "grant_number": "UMO-2020/37/B/ST2/01043"
+    },
+    {
+      "funder_name": "PL-GRID infrastructure",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Excellence initiative – research university” for the AGH University of Kraków",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Alexander Kevin Gilbert",
+      "affiliation": [
+        {
+          "name": "AGH University of Krakow",
+          "ror": "00bas1c41"
+        }
+      ],
+      "orcid": "0000-0002-8813-4446"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100017__CERN-THESIS-2024-284.pdf"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "doi": null,
+  "title": "Next Generation Triggers ML Optimization: Quantization Techniques for Scalable Inference",
+  "publication_date": "2025-08-12",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN openlab",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Najla Sadek",
+      "affiliation": [
+        {
+          "name": "American University of Beirut",
+          "ror": "04pznsd21"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100049__NajlaSadek-slides-LT.pdf"
+  ]
+}

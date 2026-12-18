@@ -4,6 +4,15 @@
   "publication_date": "2022-07-23",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-AC02-07CH11359"
+    }
+  ],
   "authors": [
     {
       "name": "Jennet Dickinson",

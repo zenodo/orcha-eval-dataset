@@ -1,0 +1,113 @@
+{
+  "doi": null,
+  "title": "Spacetime as a quantum circuit",
+  "publication_date": "2021-04-25",
+  "language": "English",
+  "abstract": "We propose that finite cutoff regions of holographic spacetimes represent quantum circuits that map between boundary states at different times and Wilsonian cutoffs, and that the complexity of those quantum circuits is given by the gravitational action. The optimal circuit minimizes the gravitational action. This is a generalization of both the “complexity equals volume” conjecture to unoptimized circuits, and path integral optimization to finite cutoffs. Using tools from holographic TT¯, we find that surfaces of constant scalar curvature play a special role in optimizing quantum circuits. We also find an interesting connection of our proposal to kinematic space, and discuss possible circuit representations and gate counting interpretations of the gravitational action.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Alexander von Humboldt Foundation and the Federal Ministry for Education and Research through the Sofja Kovalevskaja Award",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Stichting Nederlandse Wetenschappelijk Onderzoek Instituten (NWO-I)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Research Council under the European Unions Seventh Framework Programme (FP7/2007-2013)",
+      "grant_number": "ADG 834878"
+    },
+    {
+      "funder_name": "Polish National Science Centre (NCN)",
+      "grant_number": "2017/24/C/ST2/00469"
+    },
+    {
+      "funder_name": "MCIU/AEI/FEDER, UE",
+      "grant_number": "SEV-2016-0597"
+    },
+    {
+      "funder_name": "MCIU/AEI/FEDER, UE",
+      "grant_number": "PGC2018-095976-B-C21"
+    },
+    {
+      "funder_name": "Netherlands Organisation for Scientific Research (NWO-I)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Ramon Areces Foundation (Spain)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "A. Ramesh Chandra",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical Physics, University of Amsterdam",
+          "ror": "04dkp9463"
+        }
+      ],
+      "orcid": "0000-0003-0345-4238"
+    },
+    {
+      "name": "Jan de Boer",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical Physics, University of Amsterdam",
+          "ror": "04dkp9463"
+        }
+      ],
+      "orcid": "0000-0002-6084-4294"
+    },
+    {
+      "name": "Mario Flory",
+      "affiliation": [
+        {
+          "name": "Institute of Physics, Jagiellonian University",
+          "ror": "03bqmcz70"
+        },
+        {
+          "name": "Instituto de Física Téorica IFT-UAM/CSIC, Universidad Autonoma de Madrid",
+          "ror": "01cby8j38"
+        }
+      ],
+      "orcid": "0000-0002-7155-855X"
+    },
+    {
+      "name": "Michal P. Heller",
+      "affiliation": [
+        {
+          "name": "Max Planck Institute for Gravitational Physics (Albert Einstein Institute)",
+          "ror": "03sry2h30"
+        }
+      ],
+      "orcid": "0000-0001-9692-9495"
+    },
+    {
+      "name": "Sergio Hörtner",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical Physics, University of Amsterdam",
+          "ror": "04dkp9463"
+        }
+      ],
+      "orcid": "0000-0001-8929-4276"
+    },
+    {
+      "name": "Andrew Rolph",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical Physics, University of Amsterdam",
+          "ror": "04dkp9463"
+        }
+      ],
+      "orcid": "0000-0002-8014-9547"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100040__2101.01185v2.pdf"
+  ]
+}

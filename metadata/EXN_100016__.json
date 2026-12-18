@@ -1,0 +1,60 @@
+{
+  "doi": null,
+  "title": "Separation of hadronic W and Z decays in the CLIC_ILD and the CLICdet detector models at 1.4 and 3TeV",
+  "publication_date": "2017-12-21",
+  "language": "English",
+  "abstract": "A study of W and Z separation was performed for the CLIC_ILD and CLICdet detector models proposed for the Compact Linear Collider (CLIC). Comparisons were carried out using fully hadronic WW and ZZ events at collision energies of 1.4 and 3 TeV. Particle flow objects were reconstructed using a full simulation of the events, including relevant beam-induced background processes. Several particle collections with varying levels of background suppression were compared for each detector model, and optimal jet clustering parameters were identified to achieve the best separation of the W and Z mass peaks. The CLICdet detector model performs similarly to CLIC_ILD, achieving a jet mass separation of around 1.6σ at 1.4 TeV and 1.3σ at 3 TeV. For both detector models, better separation is achieved at 1.4 TeV when comparing dijet masses rather than large-R jet masses. At 3 TeV, jets with a radius of approximately R = 0.5 perform comparably well to dijets.",
+  "keywords": null,
+  "license": "CC-BY-4.0 license",
+  "copyright": "2017 CERN for the benefit of the CLICdp Collaboration",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Sascha Dreyer",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Heidelberg University",
+          "ror": "04rcqnp59"
+        }
+      ],
+      "orcid": "0000-0002-6295-100X"
+    },
+    {
+      "name": "Philipp Roloff",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7378-4350"
+    },
+    {
+      "name": "Rickard Ström",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4496-1626"
+    },
+    {
+      "name": "Matthias Weber",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0838-3643"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100016__CLICdp-Note-2017-007.pdf"
+  ]
+}

@@ -5,6 +5,19 @@
   "publication_date": "2024",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution–Non Commercial–No Derivatives 4.0 International licence (CC BY-NC-ND 4.0)",
+  "copyright": "The Editors and Contributors 2024",
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "101004462"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "777222"
+    }
+  ],
   "authors": [
     {
       "name": "Shantha Liyanage",

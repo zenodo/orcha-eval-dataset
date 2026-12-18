@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Angular Analysis of the B^0_s -> phi (K^+K^-)e^+e^- decay in the low dielectron mass region at LHCb",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Gaelle Khreich",
+      "affiliation": [
+        {
+          "name": "IJCLab, CNRS/IN2P3, Universite Paris-Saclay",
+          "ror": "03xjwb503"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6520-8203"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100028__Poster-2023-1124.pdf"
+  ]
+}

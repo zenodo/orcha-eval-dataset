@@ -20,6 +20,59 @@
   "publication_date": "2026",
   "language": "English",
   "abstract": "Enhanced surface runoff in urban environments reduces water availability and limits the evaporative cooling potential. We evaluate surface runoff in 18 urban land surface models (ULSM) in Urban‐PLUMBER for 6,570 rainfall events across 21 urban sites. Surface runoff occurs when rainfall exceeds the infiltration, saturation, or interception capacity. Ten models omit at least one of these processes, while seven fail to increase runoff with increasing imperviousness. Surprisingly, some models lack any runoff during intense (>50mmh 1) or prolonged (>20 mm) rainfall. Urban land surface models (ULSMs) turn 0%-86% rainfall into runoff. Most models produce runoff in agreement with an empirical comparison offered by the CN method, especially for high imperviousness. However, ULSM runoff exceeds CN runoff estimates for low impervious fraction, particularly by models with incomplete process description and for low-intensity rainfall. The large discrepancy between ULSMs calls for advancing the rban hydrology representation in ULSMs, which is essential for correct simulation of evaporative cooling in cities",
+  "keywords": null,
+  "license": "Creative Commons Attribution License",
+  "copyright": "2026. Crown copyright and The Author(s)",
+  "funding": [
+    {
+      "funder_name": "WIMEK PhD Grant 2020",
+      "grant_number": null
+    },
+    {
+      "funder_name": "AustralianResearch Council Centre of Excellence for the Weather of the 21st Century",
+      "grant_number": "CE230100012"
+    },
+    {
+      "funder_name": "Amsterdam Institute for Advanced Metropolitan Solutions",
+      "grant_number": "VIR16002"
+    },
+    {
+      "funder_name": "The Netherlands Organization for Scientific Research",
+      "grant_number": "864.14.007"
+    },
+    {
+      "funder_name": "High Tech for a Sustainable Future (HTSF) program of 4TU",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ERC Urbisphere",
+      "grant_number": "855055"
+    },
+    {
+      "funder_name": "EuropeanUnion's HORIZON Research and Innovation Actions",
+      "grant_number": "101137851"
+    },
+    {
+      "funder_name": "National Aeronautics and Space Administration (NASA)",
+      "grant_number": "80NSSC24K1056"
+    },
+    {
+      "funder_name": "National Aeronautics and Space Administration (NASA)",
+      "grant_number": "80NSSC24K0357"
+    },
+    {
+      "funder_name": "U.S. National Science Foundation (NSF)",
+      "grant_number": "OIA‐2327435"
+    },
+    {
+      "funder_name": "U.S. National Science Foundation (NSF)",
+      "grant_number": "CNS‐2301858"
+    },
+    {
+      "funder_name": "U.S. Geological Survey (USGS)",
+      "grant_number": "G24AC00475"
+    }
+  ],
   "authors": [
     {
       "name": "Harro Jongen",

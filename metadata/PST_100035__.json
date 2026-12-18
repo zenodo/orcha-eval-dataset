@@ -1,0 +1,45 @@
+{
+  "doi": null,
+  "title": "Optimized machine learning inference on heterogeneous architectures using SOFIE",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sanjiban Sengupta",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0009-0005-1281-505X"
+    },
+    {
+      "name": "Lorenzo Moneta",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0935-0862"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100035__iml_poster_sanjiban_sengupta.pdf"
+  ]
+}

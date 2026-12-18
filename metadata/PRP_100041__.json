@@ -1,0 +1,95 @@
+{
+  "doi": null,
+  "title": "Complexity Growth in Integrable and Chaotic Models",
+  "publication_date": "2021-04-27",
+  "language": "English",
+  "abstract": "We use the SYK family of models with N Majorana fermions to study the complexity of time evolution, formulated as the shortest geodesic length on the unitary group manifold between the identity and the time evolution operator, in free, integrable, and chaotic systems. Initially, the shortest geodesic follows the time evolution trajectory, and hence complexity grows linearly in time. We study how this linear growth is eventually truncated by the appearance and accumulation of conjugate points, which signal the presence of shorter geodesics intersecting the time evolution trajectory. By explicitly locating such “shortcuts” through analytical and numerical methods, we demonstrate that: (a) in the free theory, time evolution encounters conjugate points at a polynomial time; consequently complexity growth truncates at O( √ N), and we find an explicit operator which “fast-forwards” the free Nfermion time evolution with this complexity, (b) in a class of interacting integrable theories, the complexity is upper bounded by O(poly(N)), and (c) in chaotic theories, we argue that conjugate points do not occur until exponential times O(e N ), after which it becomes possible to find infinitesimally nearby geodesics which approximate the time evolution operator. Finally, we explore the notion of eigenstate complexity in free, integrable, and chaotic models.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Department of Energy",
+      "grant_number": "DE-SC0013528"
+    },
+    {
+      "funder_name": "Simons Foundation through the It From Qubit Collaboration",
+      "grant_number": "38559"
+    },
+    {
+      "funder_name": "Department of Energy QuantISED",
+      "grant_number": "DE-SC0020360"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "PHY-1607611"
+    },
+    {
+      "funder_name": "Simons Foundation through the It from Qubit Collaboration",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation Graduate Research Fellowship",
+      "grant_number": "DGE-1845298"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Vijay Balasubramanian",
+      "affiliation": [
+        {
+          "name": "David Rittenhouse Laboratory, University of Pennsylvania",
+          "ror": "00b30xv10"
+        },
+        {
+          "name": "Theoretische Natuurkunde, Vrije Universiteit Brussel (VUB), and International Solvay Institutes",
+          "ror": "006e5kg04"
+        }
+      ],
+      "orcid": "0000-0002-6497-3819"
+    },
+    {
+      "name": "Matthew DeCross",
+      "affiliation": [
+        {
+          "name": "David Rittenhouse Laboratory, University of Pennsylvania",
+          "ror": "00b30xv10"
+        }
+      ],
+      "orcid": "0000-0002-9459-8140"
+    },
+    {
+      "name": "Arjun Kar",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of British Columbia",
+          "ror": "03rmrcq20"
+        }
+      ],
+      "orcid": "0000-0003-1943-4346"
+    },
+    {
+      "name": "Yue (Cathy) Li",
+      "affiliation": [
+        {
+          "name": "David Rittenhouse Laboratory, University of Pennsylvania",
+          "ror": "00b30xv10"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Onkar Parrikar",
+      "affiliation": [
+        {
+          "name": "Varian Physics Lab, Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0003-0435-2217"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100041__2101.02209v2.pdf"
+  ]
+}

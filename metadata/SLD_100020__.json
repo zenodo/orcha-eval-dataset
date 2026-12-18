@@ -4,6 +4,15 @@
   "publication_date": "2024-10-15",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": "STFC/Ben Gilliland",
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Noah Zipper",

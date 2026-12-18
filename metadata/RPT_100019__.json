@@ -1,0 +1,169 @@
+{
+  "doi": "10.23731/CYRM-2025-005",
+  "title": "ECFA Higgs, electroweak, and top factory study",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2025",
+  "funding": [
+    {
+      "funder_name": "European Research Council",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 Research and Innovation programme",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Union’s NextGenerationEU programme",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CERN Strategic Programme on Technologies for Future Experiments (EP-R&D)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Australian Research Council",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Fonds de la Recherche Scientifique (FNRS)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Research Foundation Flanders (FWO)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Natural Sciences and Engineering Research Council of Canada",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Croatian Science Foundation (HRZZ)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNRS/IN2P3",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Helmholtz-Gemeinschaft Deutscher Forschungszentren (HGF, Helmholtz Association of German Research Centres)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Bundesministerium für Bildung und Forschung (BMBF, German Federal Ministry of Education and Research)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ISF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Italian Ministry of Universities and Research (MUR)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NWO",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Centre, Poland",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Spanish Ministry of Science, Innovation and Universities",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Generalitat Valenciana",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Severo Ochao excellence program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Comunidad Autónoma de Madrid",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Science Fund of the Republic of Serbia",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Carl Trygger Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Swiss National Science Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Science and Technology Facilities Council",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Leverhulme Trust",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Royal Society",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Department of Energy",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Aidan Robson",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Christos Leonidopoulos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7241-2114"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100019__265-274-PB.pdf"
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "doi": "10.1002/mp.17678",
+  "issn": [
+    {
+      "value": "0094-2405",
+      "type": "print"
+    },
+    {
+      "value": "2473-4209",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Medical Physics",
+    "volume": "52",
+    "issue": "5",
+    "article_number": "2707-2761"
+  },
+  "title": "Results of a Geant4 benchmarking study for bio-medical applications, performed with the G4-Med system",
+  "publication_date": "2024-12-27",
+  "language": "English",
+  "abstract": "Background: Geant4, a Monte Carlo Simulation Toolkit extensively used in biomedical physics, is in continuous evolution to include newest research findings to improve its accuracy and to respond to the evolving needs of a very diverse user community. In 2014, the G4-Med benchmarking system was born from the effort of the Geant4 Medical Simulation Benchmarking Group, to benchmark and monitor the evolution of Geant4 for medical physics applications. The G4- Med system was first described in our Medical Physics Special Report published in 2021. Results of the tests were reported for Geant4 10.5. Purpose: In this work, we describe the evolution of the G4-Med benchmarking system. Methods: The G4-Med benchmarking suite currently includes 23 tests, which benchmark Geant4 from the calculation of basic physical quantities to the simulation of more clinically relevant set-ups. New tests concern the benchmarking of Geant4-DNA physics and chemistry components for regression testing purposes, dosimetry for brachytherapy with a 125I source, dosimetry for external x-ray and electron FLASH radiotherapy, experimental microdosimetry for proton therapy, and in vivo PET for carbon and oxygen beams. Regression testing has been performed between Geant4 10.5 and 11.1. Finally, a simple Geant4 simulation has been developed and used to compare Geant4 EM physics constructors and physics lists in terms of execution times. Results: In summary, our EM tests show that the parameters of the multiple scattering in the Geant4 EM constructor G4EmStandardPhysics_option3 in Geant4 11.1, while improving the modeling of the electron backscattering in high atomic number targets, are not adequate for dosimetry for clinical x-ray and electron beams. Therefore, these parameters have been reverted back to those of Geant4 10.5 in Geant4 11.2.1. The x-ray radiotherapy test shows significant differences in the modeling of the bremsstrahlung process, especially between G4EmPenelopePhysics and the other constructors under study (G4EmLivermorePhysics, G4EmStandardPhysics_option3, and G4EmStandardPhysics_option4). These differences will be studied in an indepth investigation within our Group. Improvement in Geant4 11.1 has been observed for the modeling of the proton and carbon ion Bragg peak with energies of clinical interest, thanks to the adoption of ICRU90 to calculate the low energy proton stopping powers in water and of the Linhard–Sorensen ion model, available in Geant4 since version 11.0. Nuclear fragmentation tests of interest for carbon ion therapy show differences between Geant4 10.5 and 11.1 in terms of fragment yields.In particular, a higher production of boron fragments is observed with Geant4 11.1, leading to a better agreement with reference data for this fragment. Conclusions: Based on the overall results of our tests, we recommend to use G4EmStandardPhysics_option4 as EM constructor and QGSP_BIC_HP with G4EmStandardPhysics_option4, for hadrontherapy applications. The Geant4- DNA physics lists report differences in modeling electron interactions in water, however, the tests have a pure regression testing purpose so no recommendation can be formulated.",
+  "keywords": [
+    "benchmarking",
+    "bio-medical physics",
+    "Geant4"
+  ],
+  "license": "Creative Commons Attribution License",
+  "copyright": "2025 The Author(s)",
+  "funding": [
+    {
+      "funder_name": "Australian Research Council",
+      "grant_number": "DP230103091"
+    },
+    {
+      "funder_name": "National Health and Medical Research Council",
+      "grant_number": "ID2028435"
+    },
+    {
+      "funder_name": "MCINI/AEI",
+      "grant_number": "PID2021-123879OB-C21"
+    },
+    {
+      "funder_name": "China Scholarship Council",
+      "grant_number": "201906680103"
+    },
+    {
+      "funder_name": "National Plan for NRRP",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pedro Arce",
+      "affiliation": [
+        {
+          "name": "CIEMAT",
+          "ror": "05xx77y52"
+        }
+      ],
+      "orcid": "0000-0003-3009-0484"
+    },
+    {
+      "name": "Jay W. Archer",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": "0009-0008-5248-5739"
+    },
+    {
+      "name": "Lorenzo Arsini",
+      "affiliation": [
+        {
+          "name": "Sapienza, University of Rome",
+          "ror": "02be6w209"
+        },
+        {
+          "name": "INFN, Roma1 Section",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0002-3922-2052"
+    },
+    {
+      "name": "Alexander Bagulya",
+      "affiliation": [
+        {
+          "name": "Lebedev Physical Institute",
+          "ror": "01jkd3546"
+        }
+      ],
+      "orcid": "0000-0001-9246-1952"
+    },
+    {
+      "name": "David Bolst",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": "0000-0002-0257-1267"
+    },
+    {
+      "name": "Jeremy M. C. Brown",
+      "affiliation": [
+        {
+          "name": "Swinburne University of Technology",
+          "ror": "031rekg67"
+        }
+      ],
+      "orcid": "0000-0001-9508-6190"
+    },
+    {
+      "name": "Barbara Caccia",
+      "affiliation": [
+        {
+          "name": "Istituto Superiore di Sanità",
+          "ror": "02hssy432"
+        }
+      ],
+      "orcid": "0000-0002-8729-3533"
+    },
+    {
+      "name": "Andrew Chacon",
+      "affiliation": [
+        {
+          "name": "Australian Nuclear Science and Technology Organisation",
+          "ror": "05j7fep28"
+        }
+      ],
+      "orcid": "0000-0003-3939-0862"
+    },
+    {
+      "name": "Giuseppe Antonio Pablo Cirrone",
+      "affiliation": [
+        {
+          "name": "INFN LNS",
+          "ror": "02k1zhm92"
+        },
+        {
+          "name": "Centro Siciliano di Fisica Nucleare e Struttura della Materia",
+          "ror": "02wdzfm91"
+        }
+      ],
+      "orcid": "0000-0001-5733-9281"
+    },
+    {
+      "name": "Miguel Antonio Cortés-Giraldo",
+      "affiliation": [
+        {
+          "name": "Universidad de Sevilla",
+          "ror": "03yxnpp24"
+        }
+      ],
+      "orcid": "0000-0002-3646-1015"
+    },
+    {
+      "name": "Dean Cutajar",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": "0000-0002-4384-7856"
+    },
+    {
+      "name": "Giacomo Cuttone",
+      "affiliation": [
+        {
+          "name": "INFN LNS",
+          "ror": "02k1zhm92"
+        }
+      ],
+      "orcid": "0000-0002-9534-4855"
+    },
+    {
+      "name": "Paolo Dondero",
+      "affiliation": [
+        {
+          "name": "SWHARD srl",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-9185-9413"
+    },
+    {
+      "name": "Andrea Dotti",
+      "affiliation": [
+        {
+          "name": "SLAC National Accelerator Laboratory",
+          "ror": "05gzmn429"
+        }
+      ],
+      "orcid": "0000-0001-6697-608X"
+    },
+    {
+      "name": "Bruce Faddegon",
+      "affiliation": [
+        {
+          "name": "University of California, San Francisco",
+          "ror": "043mz5j54"
+        }
+      ],
+      "orcid": "0000-0002-4573-1582"
+    },
+    {
+      "name": "Serena Fattori",
+      "affiliation": [
+        {
+          "name": "INFN LNS",
+          "ror": "02k1zhm92"
+        }
+      ],
+      "orcid": "0000-0002-9381-7620"
+    },
+    {
+      "name": "Christian Fedon",
+      "affiliation": [
+        {
+          "name": "Nuclear Research and Consultancy Group (NRG)",
+          "ror": "034b4g685"
+        }
+      ],
+      "orcid": "0000-0002-5998-453X"
+    },
+    {
+      "name": "Susanna Guatelli",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": "0000-0002-9289-7956"
+    },
+    {
+      "name": "Akihiro Haga",
+      "affiliation": [
+        {
+          "name": "Tokushima University",
+          "ror": "044vy1d05"
+        }
+      ],
+      "orcid": "0000-0002-6717-2726"
+    },
+    {
+      "name": "Sebastien Incerti",
+      "affiliation": [
+        {
+          "name": "CNRS, Univ. Bordeaux, LP2I Bordeaux, UMR5797",
+          "ror": "034a4bk84"
+        }
+      ],
+      "orcid": "0000-0002-0619-2053"
+    },
+    {
+      "name": "Vladimir Ivanchenko",
+      "affiliation": [
+        {
+          "name": "Tomsk State Research University",
+          "ror": "02he2nc27"
+        }
+      ],
+      "orcid": "0000-0002-1844-5433"
+    },
+    {
+      "name": "Dmitri Konstantinov",
+      "affiliation": [
+        {
+          "name": "University of Virginia",
+          "ror": "0153tk833"
+        }
+      ],
+      "orcid": "0000-0001-6673-7273"
+    },
+    {
+      "name": "Ioanna Kyriakou",
+      "affiliation": [
+        {
+          "name": "Ioannina University",
+          "ror": "01qg3j183"
+        }
+      ],
+      "orcid": "0000-0003-2105-4078"
+    },
+    {
+      "name": "Albert Le",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Zhuxin Li",
+      "affiliation": [
+        {
+          "name": "CNRS, Univ. Bordeaux, LP2I Bordeaux, UMR5797",
+          "ror": "034a4bk84"
+        }
+      ],
+      "orcid": "0000-0001-9165-0372"
+    },
+    {
+      "name": "Michel Maire",
+      "affiliation": [
+        {
+          "name": "LAPP, IN2P3",
+          "ror": "049nhh297"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alessandra Malaroda",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        },
+        {
+          "name": "Medical Imaging Department, Nepean Blue Mountains LHD",
+          "ror": "03vb6df93"
+        }
+      ],
+      "orcid": "0000-0003-2127-146X"
+    },
+    {
+      "name": "Carlo Mancini-Terracciano",
+      "affiliation": [
+        {
+          "name": "Sapienza, University of Rome",
+          "ror": "02be6w209"
+        },
+        {
+          "name": "INFN, Roma1 Section",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0001-8849-0259"
+    },
+    {
+      "name": "Alfonso Mantero",
+      "affiliation": [
+        {
+          "name": "SWHARD srl",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-5741-3397"
+    },
+    {
+      "name": "Claire Michelet",
+      "affiliation": [
+        {
+          "name": "CNRS, Univ. Bordeaux, LP2I Bordeaux, UMR5797",
+          "ror": "034a4bk84"
+        }
+      ],
+      "orcid": "0000-0002-4947-5520"
+    },
+    {
+      "name": "Giuliana Milluzzo",
+      "affiliation": [
+        {
+          "name": "INFN Catania Division",
+          "ror": "02pq29p90"
+        }
+      ],
+      "orcid": "0000-0001-5110-0659"
+    },
+    {
+      "name": "Francesca Nicolanti",
+      "affiliation": [
+        {
+          "name": "Sapienza, University of Rome",
+          "ror": "02be6w209"
+        },
+        {
+          "name": "INFN, Roma1 Section",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0002-9614-3174"
+    },
+    {
+      "name": "Mihaly Novak",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-1970-2613"
+    },
+    {
+      "name": "Chihiro Omachi",
+      "affiliation": [
+        {
+          "name": "Nagoya Proton Therapy Center",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Luciano Pandola",
+      "affiliation": [
+        {
+          "name": "INFN LNS",
+          "ror": "02k1zhm92"
+        }
+      ],
+      "orcid": "0000-0003-2867-0121"
+    },
+    {
+      "name": "Jake Harold Pensavalle",
+      "affiliation": [
+        {
+          "name": "Azienda Ospedaliera Universitaria Pisa",
+          "ror": "05xrcj819"
+        }
+      ],
+      "orcid": "0000-0002-2972-6265"
+    },
+    {
+      "name": "Álvaro Perales",
+      "affiliation": [
+        {
+          "name": "Hospital Universitario Puerta de Hierro",
+          "ror": "01e57nb43"
+        }
+      ],
+      "orcid": "0000-0002-8035-2094"
+    },
+    {
+      "name": "Yann Perrot",
+      "affiliation": [
+        {
+          "name": "IRSN",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0001-9043-5857"
+    },
+    {
+      "name": "Giada Petringa",
+      "affiliation": [
+        {
+          "name": "INFN LNS",
+          "ror": "02k1zhm92"
+        }
+      ],
+      "orcid": "0000-0002-2854-8436"
+    },
+    {
+      "name": "Silvia Pozzi",
+      "affiliation": [
+        {
+          "name": "Istituto Superiore di Sanità",
+          "ror": "02hssy432"
+        }
+      ],
+      "orcid": "0000-0002-8405-2275"
+    },
+    {
+      "name": "José Manuel Quesada",
+      "affiliation": [
+        {
+          "name": "Universidad de Sevilla",
+          "ror": "03yxnpp24"
+        }
+      ],
+      "orcid": "0000-0002-2038-2814"
+    },
+    {
+      "name": "José Ramos-Méndez",
+      "affiliation": [
+        {
+          "name": "University of California, San Francisco",
+          "ror": "043mz5j54"
+        }
+      ],
+      "orcid": "0000-0002-8106-5142"
+    },
+    {
+      "name": "Francesco Romano",
+      "affiliation": [
+        {
+          "name": "INFN Catania Division",
+          "ror": "02pq29p90"
+        }
+      ],
+      "orcid": "0000-0002-1865-6396"
+    },
+    {
+      "name": "Anatoly B. Rosenfeld",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": "0000-0001-5116-6308"
+    },
+    {
+      "name": "Mitra Safavi-Naeini",
+      "affiliation": [
+        {
+          "name": "Australian Nuclear Science and Technology Organisation",
+          "ror": "05j7fep28"
+        }
+      ],
+      "orcid": "0000-0002-6975-9563"
+    },
+    {
+      "name": "Dousatsu Sakata",
+      "affiliation": [
+        {
+          "name": "Osaka University",
+          "ror": "035t8zc32"
+        }
+      ],
+      "orcid": "0000-0002-8398-3334"
+    },
+    {
+      "name": "Luis G. Sarmiento",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Lund University",
+          "ror": "012a77v79"
+        }
+      ],
+      "orcid": "0000-0001-7600-2772"
+    },
+    {
+      "name": "Takashi Sasaki",
+      "affiliation": [
+        {
+          "name": "KEK",
+          "ror": "01g5y5k24"
+        }
+      ],
+      "orcid": "0000-0003-1591-7252"
+    },
+    {
+      "name": "Yoshihide Sato",
+      "affiliation": [
+        {
+          "name": "Tokushima University",
+          "ror": "044vy1d05"
+        }
+      ],
+      "orcid": "0009-0007-1263-1941"
+    },
+    {
+      "name": "Alberto Sciuto",
+      "affiliation": [
+        {
+          "name": "INFN LNS",
+          "ror": "02k1zhm92"
+        }
+      ],
+      "orcid": "0000-0002-9176-9733"
+    },
+    {
+      "name": "Ioannis Sechopoulos",
+      "affiliation": [
+        {
+          "name": "Radboud University Medical Center",
+          "ror": "05wg1m734"
+        },
+        {
+          "name": "Dutch Expert Center for Screening (LRCB)",
+          "ror": "02braec51"
+        }
+      ],
+      "orcid": "0000-0001-9615-8205"
+    },
+    {
+      "name": "Edward C. Simpson",
+      "affiliation": [
+        {
+          "name": "Department of Nuclear Physics and Accelerator Applications, Research School of Physics, Australian National University",
+          "ror": "019wvm592"
+        }
+      ],
+      "orcid": "0000-0001-9364-0768"
+    },
+    {
+      "name": "Ronny Stanzani",
+      "affiliation": [
+        {
+          "name": "SWHARD srl",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alessandra Tomal",
+      "affiliation": [
+        {
+          "name": "Universdade Estadual de Campinas (UNICAMP)",
+          "ror": "04wffgt70"
+        }
+      ],
+      "orcid": "0000-0003-3744-074X"
+    },
+    {
+      "name": "Toshiyuki Toshito",
+      "affiliation": [
+        {
+          "name": "Nagoya Proton Therapy Center",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-6762-0015"
+    },
+    {
+      "name": "Hoang Ngoc Tran",
+      "affiliation": [
+        {
+          "name": "CNRS, Univ. Bordeaux, LP2I Bordeaux, UMR5797",
+          "ror": "034a4bk84"
+        }
+      ],
+      "orcid": "0000-0002-9243-6842"
+    },
+    {
+      "name": "Christopher White",
+      "affiliation": [
+        {
+          "name": "Centre for Medical Radiation Physics, University of Wollongong",
+          "ror": "00jtmb277"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Dennis H. Wright",
+      "affiliation": [
+        {
+          "name": "SLAC National Accelerator Laboratory",
+          "ror": "05gzmn429"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100033__Medical Physics - 2025 - Arce - Results of a Geant4 benchmarking study for bio‐medical applications  performed with the.pdf"
+  ]
+}

@@ -4,6 +4,15 @@
   "publication_date": "2025-11",
   "language": "Portuguese",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "FAPESP",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Jean Firmino Cardoso",
@@ -37,6 +46,6 @@
     }
   ],
   "file_paths": [
-    "files/Slides/SLD_100019__Jean_Firmino_Cardoso_Apresentação_PRH_48_1_Relatório_atividades_parciais_2025.pdf"
+    "files/Slides/SLD_100019__Jean_Firmino_Cardoso_Apresentação_PRH_48_1_Relatório_atividades_parciais_2025.pdf"
   ]
 }

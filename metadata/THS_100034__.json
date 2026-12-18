@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "A search for the Standard Model Higgs boson produced in association with a pair of top quarks and decaying to a pair of bottom quarks.",
+  "publication_date": "2016-06-13",
+  "language": "English",
+  "abstract": "A search for the Standard Model Higgs boson produced in association with a top-quark pair and decaying into a pair of b-quarks (tt̄H, H → bb̄) is presented. The analysis uses 20.3 fb⁻¹ of proton-proton collision data at a centre-of-mass energy of √s = 8 TeV collected with the ATLAS detector. This thesis focuses on the dilepton channel, in which the two leptons are either electrons or muons. A study compares different pairing methods for correctly identifying the two b-jets originating from the Higgs boson decay. The best alternative to the default Run I pairing method improves the matching efficiency by more than 25%. Separate neural networks are trained using variables based on each pairing method to distinguish signal from background. No significant improvement over the Run I neural network is achieved using alternative pairing methods. The neural network performance is also compared with boosted decision trees trained using the same input variables and pairing methods. Overall, the neural networks outperform the corresponding boosted decision trees. Additional input variables describing the event topology improve the boosted decision tree performance by about 5%, increasing its separation power from 0.1915 ± 0.003 (stat.) to 0.2012 ± 0.003 (stat.), while the best neural network improves from 0.1925 ± 0.002 (stat.) to 0.1946 ± 0.003 (stat.). The best boosted decision tree achieves a separation approximately 3.4% better than the best neural network. The thesis also presents a calibration of the MV1 b-tagging algorithm using 14.34 fb⁻¹ of 8 TeV ATLAS data. The calibration uses b-jets from tt̄ dilepton events and derives b-tagging scale factors separately for jets containing a muon and those without. No significant bias is observed between the two samples, although the measurement is not sensitive to biases smaller than approximately 8%.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Wychwood Machining",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Joshuha Thomas-Wilsker",
+      "affiliation": [
+        {
+          "name": "Department of Physics Royal Holloway, University of London",
+          "ror": "04g2vpn86"
+        }
+      ],
+      "orcid": "0000-0003-1293-4153"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100034__ThesisThomasWilsker.pdf"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "doi": null,
+  "title": "The EU Quantum Flagship’s Key Performance Indicators for Quantum Computing",
+  "publication_date": "2025-12-22",
+  "language": "English",
+  "abstract": "As quantum processors continue to scale in size and complexity, the need for well-defined, reproducible, and technology-agnostic performance metrics becomes increasingly critical. Here we present a suite of scalable quantum computing benchmarks developed as key performance indicators (KPIs) within the EU Quantum Flagship. These proposed benchmarks are designed to assess holistic system performance rather than isolated components, and to remain applicable across both noisy intermediate-scale quantum (NISQ) devices and future fault-tolerant architectures. We introduce four core benchmarks addressing complementary aspects of quantum computing capability: large multi-qubit circuit execution via a Clifford Volume benchmark, scalable multipartite entanglement generation through GHZ-state preparation, a benchmark based on the application of Shor’s period-finding subroutine to simple functions, and a protocol quantifying the benefit of quantum error correction using Bell states. Each benchmark is accompanied by clearly specified protocols, reporting standards, and scalable evaluation methods. Together, these KPIs provide a coherent framework for transparent and fair performance assessment across quantum hardware platforms and for tracking progress late-NISQ toward early fault-tolerant quantum computation.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Horizon Europe programme HORIZON-CL4-2022-QUANTUM-01-SGA via the project OpenSuperQPlus100",
+      "grant_number": "101113946"
+    },
+    {
+      "funder_name": "European Union’s Horizon Europe research and innovation programme via the project MILLENION",
+      "grant_number": "101114305"
+    },
+    {
+      "funder_name": "European Union’s Horizon Europe research and innovation programme via the project SPINUS",
+      "grant_number": "101135699"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Zoltan Zimboras",
+      "affiliation": [
+        {
+          "name": "HUN-REN Wigner Research Centre for Physics",
+          "ror": "035dsb084"
+        },
+        {
+          "name": "Department of Physics, University of Helsinki",
+          "ror": "040af2s02"
+        },
+        {
+          "name": "Algorithmiq Ltd.",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-2184-526X"
+    },
+    {
+      "name": "Attila Portik",
+      "affiliation": [
+        {
+          "name": "HUN-REN Wigner Research Centre for Physics",
+          "ror": "035dsb084"
+        },
+        {
+          "name": "Eotvos Lorand University",
+          "ror": "01jsq2704"
+        },
+        {
+          "name": "Qutility @ Faulhorn Labs",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-2880-3238"
+    },
+    {
+      "name": "David Aguirre Escarabajal",
+      "affiliation": [
+        {
+          "name": "Department of Physical Chemistry, University of the Basque Country",
+          "ror": "000xsnr85"
+        },
+        {
+          "name": "BCAM - Basque Center for Applied Mathematics",
+          "ror": "03b21sh32"
+        }
+      ],
+      "orcid": "0009-0001-3190-8156"
+    },
+    {
+      "name": "Ruben Pena Guzman",
+      "affiliation": [
+        {
+          "name": "BCAM - Basque Center for Applied Mathematics",
+          "ror": "03b21sh32"
+        }
+      ],
+      "orcid": "0000-0002-4828-0932"
+    },
+    {
+      "name": "Domonkos Svastits",
+      "affiliation": [
+        {
+          "name": "Department of Theoretical Physics, Institute of Physics, Budapest University of Technology and Economics",
+          "ror": "02w42ss30"
+        },
+        {
+          "name": "Qutility @ Faulhorn Labs",
+          "ror": null
+        }
+      ],
+      "orcid": "0009-0001-3335-7650"
+    },
+    {
+      "name": "Andras Palyi",
+      "affiliation": [
+        {
+          "name": "Department of Theoretical Physics, Institute of Physics, Budapest University of Technology and Economics",
+          "ror": "02w42ss30"
+        },
+        {
+          "name": "HUN-REN-BME-BCE Quantum Technology Research Group",
+          "ror": "02w42ss30"
+        }
+      ],
+      "orcid": "0009-0002-1894-0415"
+    },
+    {
+      "name": "Aron Marton",
+      "affiliation": [
+        {
+          "name": "Forschungszenctrum Julich GmbH",
+          "ror": "02nv7yv05"
+        },
+        {
+          "name": "RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Janos K. Asboth",
+      "affiliation": [
+        {
+          "name": "Department of Theoretical Physics, Institute of Physics, Budapest University of Technology and Economics",
+          "ror": "02w42ss30"
+        },
+        {
+          "name": "HUN-REN-BME-BCE Quantum Technology Research Group",
+          "ror": "02w42ss30"
+        },
+        {
+          "name": "HUN-REN Wigner Research Centre for Physics",
+          "ror": "035dsb084"
+        }
+      ],
+      "orcid": "0000-0003-0962-7523"
+    },
+    {
+      "name": "Anton Frisk Kockum",
+      "affiliation": [
+        {
+          "name": "Department of Microtechnology and Nanoscience, Chalmers University of Technology",
+          "ror": "040wg7k59"
+        }
+      ],
+      "orcid": "0000-0002-2534-3021"
+    },
+    {
+      "name": "Mikel Sanz",
+      "affiliation": [
+        {
+          "name": "Department of Physical Chemistry, University of the Basque Country",
+          "ror": "000xsnr85"
+        },
+        {
+          "name": "BCAM - Basque Center for Applied Mathematics",
+          "ror": "03b21sh32"
+        },
+        {
+          "name": "EHU Quantum Center, University of the Basque Country",
+          "ror": "000xsnr85"
+        },
+        {
+          "name": "IKERBASQUE, Basque Foundation for Science",
+          "ror": "01cc3fy72"
+        }
+      ],
+      "orcid": "0000-0003-1615-9035"
+    },
+    {
+      "name": "Orsolya Kalman",
+      "affiliation": [
+        {
+          "name": "HUN-REN Wigner Research Centre for Physics",
+          "ror": "035dsb084"
+        }
+      ],
+      "orcid": "0000-0002-6156-5641"
+    },
+    {
+      "name": "Thomas Monz",
+      "affiliation": [
+        {
+          "name": "University of Innsbruck, Institute of Experimental Physics",
+          "ror": "054pv6659"
+        },
+        {
+          "name": "Alpine Quantum Technologies GmbH",
+          "ror": "03xxp1119"
+        }
+      ],
+      "orcid": "0000-0001-7410-4804"
+    },
+    {
+      "name": "Frank Wilhelm",
+      "affiliation": [
+        {
+          "name": "Forschungszenctrum Julich GmbH",
+          "ror": "02nv7yv05"
+        },
+        {
+          "name": "Theoretical Physics, Universitat des Saarlandes",
+          "ror": "01jdpyv68"
+        }
+      ],
+      "orcid": "0000-0003-1034-8476"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100065__SPINUS 2512.19653v1.pdf"
+  ]
+}

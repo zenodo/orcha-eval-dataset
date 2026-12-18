@@ -1,0 +1,67 @@
+{
+  "doi": "10.13124/9788860461919",
+  "title": "Building Simulation Applications BSA 2022",
+  "subtitle": "5th IBPSA-Italy Conference Bozen-Bolzano, 29th June –1st July 2022",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution-ShareAlike 4.0 International License",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Giovanni Pernigotto",
+      "affiliation": [
+        {
+          "name": "Free University of Bozen-Bolzano",
+          "ror": "012ajp527"
+        }
+      ],
+      "orcid": "0000-0002-1027-7199"
+    },
+    {
+      "name": "Francesco Patuzzi",
+      "affiliation": [
+        {
+          "name": "Free University of Bozen-Bolzano",
+          "ror": "012ajp527"
+        }
+      ],
+      "orcid": "0000-0002-9573-6947"
+    },
+    {
+      "name": "Alessandro Prada",
+      "affiliation": [
+        {
+          "name": "Free University of Bozen-Bolzano",
+          "ror": "012ajp527"
+        }
+      ],
+      "orcid": "0000-0003-1967-5000"
+    },
+    {
+      "name": "Vincenzo Corrado",
+      "affiliation": [
+        {
+          "name": "Free University of Bozen-Bolzano",
+          "ror": "012ajp527"
+        }
+      ],
+      "orcid": "0000-0001-9391-5602"
+    },
+    {
+      "name": "Andrea Gasparella",
+      "affiliation": [
+        {
+          "name": "Free University of Bozen-Bolzano",
+          "ror": "012ajp527"
+        }
+      ],
+      "orcid": "0000-0001-8508-4693"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100023__9788860461919.pdf"
+  ]
+}

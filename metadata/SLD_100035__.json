@@ -4,6 +4,15 @@
   "publication_date": "2026-05-26",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Anastasiia Petrovych",

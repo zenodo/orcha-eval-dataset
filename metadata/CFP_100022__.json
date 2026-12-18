@@ -1,0 +1,76 @@
+{
+  "doi": "10.1088/1757-899X/1344/1/012058",
+  "issn": [
+    {
+      "value": "1757-8981",
+      "type": "print"
+    },
+    {
+      "value": "1757-899X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IOP Conference Series: Materials Science and Engineering",
+    "volume": "1344",
+    "issue": "1",
+    "article_number": "012058"
+  },
+  "title": "How digital twins can help with operator training, an example with ATLAS and CMS detector’s cryogenics at CERN",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "This paper presents the implementation of a cryogenic process simulator applied to A Toroidal LHC Apparatus (ATLAS) and the Compact Muon Solenoid (CMS) experiments at CERN (European Organisation for Nuclear Research). Building upon the development of a digital twin of the complex LHC accelerator cryogenic system, this work extends its application to the specific needs of the ATLAS and CMS experiments and their dedicated cryogenic systems. These particle large detectors rely on superconducting magnets, each weighting hundreds of tons, which must be maintained at 4.5 K. The cryogenic simulator replicates the helium refrigerators and the proximity system connected to the detectors reproducing real operational case scenarios, enabling cryogenic operator training for both routine and special operations. This digital twin is using identical features as the real infrastructure, integrating multiple layers forming the process control system: the simulation model, Programmable Logic Controllers (PLC), and Supervision Control And Data Acquisition (SCADA) system, that shares data in real time between them. The objectives of this digital twin are threefold: first, to provide a comprehensive off-line training tool for the operators, second to improve the knowledge on the installations and third, to simulate and evaluate the reactions of the cryogenic plants in new scenarios or configuration changes before implementation.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Lorenzo Jimenez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "A. Majorel",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "CEA GANIL",
+          "ror": "042dc0x18"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Benjamin Bradu",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2245-5028"
+    },
+    {
+      "name": "Vanessa Gahier",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100022__Jimenez_2026_IOP_Conf._Ser.__Mater._Sci._Eng._1344_012058.pdf"
+  ]
+}

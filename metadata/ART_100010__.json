@@ -15,6 +15,59 @@
   "publication_date": "2026-03-31",
   "language": "English",
   "abstract": "An effective, long-lasting, low-energy source of negatively charged ions was designed, constructed, and tested. The source uses electron dissociative attachment in electron-molecule collisions to form a set of anions inside a linear Paul trap. Iodine I2 molecules were used to obtain pure sets of I − anions. The system was tested providing about 105 ions produced in less than a minute, which can be stored in the trap and used in further experiments.",
+  "keywords": [
+    "Anions",
+    "Ion traps",
+    "Ion beams"
+  ],
+  "license": "CC BY license",
+  "copyright": "2026 The Authors",
+  "funding": [
+    {
+      "funder_name": "EPSRC",
+      "grant_number": "EP/X014851/1"
+    },
+    {
+      "funder_name": "Research Council of Norway",
+      "grant_number": "303337"
+    },
+    {
+      "funder_name": "NorCC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Priority Research Centre of High Energy Physics and Experimental Techniques",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Excellence Initiative – Research University at Jagiellonian University",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Polish National Science Centre",
+      "grant_number": "2022/45/B/ST2/02029"
+    },
+    {
+      "funder_name": "Polish National Science Centre",
+      "grant_number": "2023/50/E/ST2/00574"
+    },
+    {
+      "funder_name": "Polish Ministry of Education and Science",
+      "grant_number": "2022/WK/06"
+    },
+    {
+      "funder_name": "Wolfgang Gentner Programme of the German Federal Ministry of Education and Research",
+      "grant_number": "13E18CHA"
+    },
+    {
+      "funder_name": "European Social Fund",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Czech Technical University in Prague",
+      "grant_number": "CZ.1.07/2.3.00/30.0034"
+    }
+  ],
   "authors": [
     {
       "name": "Łukasz Kłosowski",
@@ -287,7 +340,7 @@
         },
         {
           "name": "Department of Aerospace Science and Technology, Politecnico di Milano",
-          "ror": "1nffqt88"
+          "ror": "01nffqt88"
         }
       ],
       "orcid": "0000-0003-3614-245X"

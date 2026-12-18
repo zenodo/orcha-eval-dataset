@@ -1,0 +1,64 @@
+{
+  "doi": null,
+  "title": "Quality Control of Silicon Pixel Wafers for the CMS Phase-1 Pixel Upgrade",
+  "publication_date": "2019-06-24",
+  "language": "English",
+  "abstract": "The CMS detector at the CERN Large Hadron Collider features as its innermost component a silicon pixel detector. The original pixel detector was completely replaced during the 2016-2017 winter technical stop. One of the goals of this Phase-1 Upgrade of the pixel detector was to replace the sensors in the original CMS forward pixel detector with new, unirradiated sensors. The new CMS forward pixel detector must survive an integrated luminosity of 300 fb−1 before being replaced again prior to the High-Luminosity LHC era. Just as in the original construction, the Phase-1 forward pixel sensors were made of n+-in-n Diffusion Oxygenated Float Zone silicon. This note documents the quality spot-checking of the new sensors, comparing our results with those provided by the vendor. In general there was good agreement between the results.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Kamuran Dilsiz",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Bingol University",
+          "ror": "03hx84x94"
+        },
+        {
+          "name": "Department of Physics and Astronomy, University of Iowa",
+          "ror": "036jqmy94"
+        }
+      ],
+      "orcid": "0000-0003-0138-3368"
+    },
+    {
+      "name": "Suleyman Durgut",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Iowa",
+          "ror": "036jqmy94"
+        }
+      ],
+      "orcid": "0000-0003-3002-8541"
+    },
+    {
+      "name": "Kai Yi",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Iowa",
+          "ror": "036jqmy94"
+        },
+        {
+          "name": "Nanjing Normal University",
+          "ror": "036trcv74"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Leonard Spiegel",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0001-9672-1328"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100032__NOTE2019_002.pdf"
+  ]
+}

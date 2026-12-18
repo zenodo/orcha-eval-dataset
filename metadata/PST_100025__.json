@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Using Hadronic Interactions to Assess the LHCb RF Box Deformation",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Marcus Jonathan Madurai",
+      "affiliation": [
+        {
+          "name": "University of Birmingham",
+          "ror": "03angcq70"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6503-0759"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100025__Poster-2023-1120.pdf"
+  ]
+}

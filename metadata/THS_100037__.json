@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Primary Vertex Finding, b-Tagging and Analysis of the Channel t¯tH0, H0→bb¯ in the ATLAS Experiment",
+  "publication_date": "2006-09",
+  "language": "English",
+  "abstract": "The discovery potential of the tt̄H, H → bb̄ channel for a light Standard Model Higgs boson in the ATLAS experiment has been re-evaluated for an integrated luminosity of 30 fb⁻¹. The study was performed using fully simulated and reconstructed Monte Carlo data sets. The significance S/√B was found to be 2.45 for the full simulation and 1.96 for the fast simulation. The improved performance of the full simulation is primarily due to more efficient b-tagging algorithms, which achieve a light-jet rejection factor of 225 compared with the default value of 100 in the fast simulation. The effects of the trigger event selection and high-luminosity operation (L = 10³⁴ cm⁻² s⁻¹), at which the LHC will operate, are estimated to reduce the significance by up to 20%. As preparation for this analysis, primary vertex finding and fitting algorithms, together with b-tagging algorithms, were implemented in the ATLAS Athena software framework. New C++ Event Data Models were designed for both and are now used as the default in the ATLAS offline reconstruction. The performance of the vertex fitters, the primary vertex finder, and the b-tagging algorithms was studied using various input samples, including pile-up events and displaced primary vertices. Both algorithms were applied to the analysis of the tt̄H channel.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Andreas Wildauer",
+      "affiliation": [
+        {
+          "name": "Universität Innsbruck",
+          "ror": "054pv6659"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100037__diss_aw.pdf"
+  ]
+}

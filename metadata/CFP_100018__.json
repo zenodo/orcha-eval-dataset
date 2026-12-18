@@ -1,0 +1,35 @@
+{
+  "doi": null,
+  "title": "Axion domain walls and thermal friction",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "The post-inflationary Peccei-Quinn symmetry-breaking scenario provides a rich theoretical framework to study axion dark matter production through the dynamics of topological defects. Accurate predictions for the axion abundance require a detailed understanding of the formation and evolution of cosmic strings and domain walls, which are inevitably produced in this scenario. Most existing studies rely on large-scale numerical simulations of the classical equations of motion, which are subject to significant systematic uncertainties. In this contribution, we briefly review the main features of the post-inflationary scenario and the current limitations in the literature, and present preliminary results from a new analytical framework for axion domain wall networks. Our approach is based on nonequilibrium quantum field theory. It employs the two-particle-irreducible effective action to derive effective Fokker-Planck equations for macroscopic quantities such as the average energy density and root-mean-square velocity of the network.We discuss the relevance of thermal, self-interactions, plasma-induced and quantum effects for cosmological axion abundance estimates, with applications to QCD axions and high-mass axion-like particles.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "COST (European Cooperation in Science and Technology)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Amedeo Maria Favitta",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica e Chimica—Emilio Segrè, Università degli Studi di Palermo",
+          "ror": "044k9ta02"
+        },
+        {
+          "name": "INFN, Laboratori Nazionali del Sud",
+          "ror": "02k1zhm92"
+        }
+      ],
+      "orcid": "0000-0003-2356-1356"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100018__COSMICWISPers2025_055.pdf"
+  ]
+}

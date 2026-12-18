@@ -4,13 +4,22 @@
   "publication_date": "2025-11-11",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Luca Ferragina",
       "affiliation": [
         {
           "name": "CERN",
-          "ror": "01ggx4157 "
+          "ror": "01ggx4157"
         },
         {
           "name": "University of Bologna",

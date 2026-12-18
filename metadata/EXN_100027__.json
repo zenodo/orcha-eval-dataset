@@ -1,0 +1,76 @@
+{
+  "doi": null,
+  "title": "Performance of the RASNIK Optical Alignment Monitoring System for the LHCb Outer Tracker Detector",
+  "publication_date": "2017-10-24",
+  "language": "English",
+  "abstract": "We present the results collected by an optical system for position control of the Outer Tracker detector stations in the LHCb experiment. This system has been constructed using RASNIK three-point alignment monitors. The measurements are based on data taken during Run 2 of the LHC.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Marek Szczekowski",
+      "affiliation": [
+        {
+          "name": "National Centre for Nuclear Physics",
+          "ror": "00nzsxq20"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Niels Tuning",
+      "affiliation": [
+        {
+          "name": "Nikhef National Institute for Subatomic Physics",
+          "ror": "00f9tz983"
+        }
+      ],
+      "orcid": "0000-0003-2611-7840"
+    },
+    {
+      "name": "Artur Ukleja",
+      "affiliation": [
+        {
+          "name": "National Centre for Nuclear Physics",
+          "ror": "00nzsxq20"
+        }
+      ],
+      "orcid": "0000-0003-0480-4850"
+    },
+    {
+      "name": "Robert Hart",
+      "affiliation": [
+        {
+          "name": "Nikhef National Institute for Subatomic Physics",
+          "ror": "00f9tz983"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Antonio Pellegrino",
+      "affiliation": [
+        {
+          "name": "Nikhef National Institute for Subatomic Physics",
+          "ror": "00f9tz983"
+        }
+      ],
+      "orcid": "0000-0002-7884-345X"
+    },
+    {
+      "name": "Krzysztof Syryczynski",
+      "affiliation": [
+        {
+          "name": "National Centre for Nuclear Physics",
+          "ror": "00nzsxq20"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100027__LHCb-PUB-2017-020.pdf"
+  ]
+}

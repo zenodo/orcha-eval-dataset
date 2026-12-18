@@ -1,0 +1,244 @@
+{
+  "doi": null,
+  "title": "A Long-Baseline Atom Interferometer at CERN: Conceptual Feasibility Study",
+  "publication_date": "2023-04-04",
+  "language": "English",
+  "abstract": "We present results from exploratory studies, supported by the Physics Beyond Colliders (PBC) Study Group, of the suitability of a CERN site and its infrastructure for hosting a vertical atom interferometer (AI) with a baseline of about 100 m. We first review the scientific motivations for such an experiment to search for ultralight dark matter and measure gravitational waves, and then outline the general technical requirements for such an atom interferometer, using the AION-100 project as an example. We present a possible CERN site in the PX46 access shaft to the Large Hadron Collider (LHC), including the motivations for this choice and a description of its infrastructure. We then assess its compliance with the technical requirements of such an experiment and what upgrades may be needed. We analyse issues related to the proximity of the LHC machine and its ancillary hardware and present a preliminary safety analysis and the required mitigation measures and infrastructure modifications. In conclusion, we identify primary cost drivers and describe constraints on the experimental installation and operation schedules arising from LHC operation. We find no technical obstacles: the CERN site is a very promising location for an AI experiment with a vertical baseline of about 100 m.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Gianluigi Arduini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5790-5156"
+    },
+    {
+      "name": "Leonardo Badurina",
+      "affiliation": [
+        {
+          "name": "King’s College London",
+          "ror": "0220mzb33"
+        }
+      ],
+      "orcid": "0000-0003-4575-5127"
+    },
+    {
+      "name": "Kincso Balazs",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Charles Baynham",
+      "affiliation": [
+        {
+          "name": "Imperial College London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": "0000-0003-4191-8486"
+    },
+    {
+      "name": "Oliver Buchmueller",
+      "affiliation": [
+        {
+          "name": "Imperial College London",
+          "ror": "041kmwe10"
+        },
+        {
+          "name": "University of Oxford",
+          "ror": "052gg0110"
+        }
+      ],
+      "orcid": "0000-0002-3293-3759"
+    },
+    {
+      "name": "Marco Buzio",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5752-1865"
+    },
+    {
+      "name": "Sergio Calatroni",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2769-8029"
+    },
+    {
+      "name": "Jean-Pierre Corso",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "John Ellis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "King’s College London",
+          "ror": "0220mzb33"
+        }
+      ],
+      "orcid": "0000-0002-7399-0813"
+    },
+    {
+      "name": "Christelle Gaignant",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Michael Guinchard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7818-6560"
+    },
+    {
+      "name": "Timo Hakulinen",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0009-4031-4534"
+    },
+    {
+      "name": "R. Hobson",
+      "affiliation": [
+        {
+          "name": "Imperial College London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Angelo Infantino",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7854-3502"
+    },
+    {
+      "name": "Damien Lafarge",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "R. Langlois",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Charline Marcel",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-5849-6585"
+    },
+    {
+      "name": "Jessica Sarah Mitchell",
+      "affiliation": [
+        {
+          "name": "University of Cambridge",
+          "ror": "013meh722"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Mario Parodi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0002-1303-371X"
+    },
+    {
+      "name": "Mariano Pentella",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0707-4569"
+    },
+    {
+      "name": "Daniel Valuch",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3317-6040"
+    },
+    {
+      "name": "Helmut Vincke",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4534-8989"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100017__2304.00614v1.pdf"
+  ]
+}

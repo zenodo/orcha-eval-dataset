@@ -1,0 +1,43 @@
+{
+  "doi": null,
+  "title": "Commissioning of the Upstream Tracker for the LHCb Upgrade I",
+  "publication_date": "2023-11-27",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "ERC",
+      "grant_number": "771642"
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sara Cesare",
+      "affiliation": [
+        {
+          "name": "Università degli Studi di Milano",
+          "ror": "00wjc7c48"
+        },
+        {
+          "name": "INFN Sezione di Milano",
+          "ror": "04w4m6z96"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0886-7111"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100026__Poster-2023-1121.pdf"
+  ]
+}

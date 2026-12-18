@@ -4,30 +4,30 @@
   "publication_date": "2016-11-17",
   "language": "English",
   "abstract": "We develop a nonlinear semi-parametric Gaussian process model to estimate periods of Miras with sparsely sampled light curves. The model uses a sinusoidal basis for the periodic variation and a Gaussian process for the stochastic changes. We use maximum likelihood to estimate the period and the parameters of the Gaussian process, while integrating out the effects of other nuisance parameters in the model with respect to a suitable prior distribution obtained from earlier studies. Since the likelihood is highly multimodal for period, we implement a hybrid method that applies the quasi-Newton algorithm for Gaussian process parameters and searches the period/frequency parameter space over a dense grid. A large-scale, high-fidelity simulation is conducted to mimic the sampling quality of Mira light curves obtained by the M33 Synoptic Stellar Survey. The simulated data set is publicly available and can serve as a testbed for future evaluation of different period estimation methods. The semi-parametric model outperforms an existing algorithm on this simulated test data set as measured by period recovery rate and quality of the resulting period–luminosity relations.",
- "keywords": [
-  "methods: statistical",
-  "stars: variables: Miras"
-],
+  "keywords": [
+    "methods: statistical",
+    "stars: variables: Miras"
+  ],
   "license": null,
   "copyright": null,
   "funding": [
-  {
-    "funder_name": "Texas A&M University-NSFC Joint Research Program",
-    "grant_number": null
-  },
-  {
-    "funder_name": "NSF",
-    "grant_number": "1211603"
-  },
-  {
-    "funder_name": "Mitchell Institute for Fundamental Physics and Astronomy at Texas A&M University",
-    "grant_number": null
-  },
-  {
-    "funder_name": "NSF",
-    "grant_number": "DMS-1208952"
-  }
-],
+    {
+      "funder_name": "Texas A&M University-NSFC Joint Research Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "1211603"
+    },
+    {
+      "funder_name": "Mitchell Institute for Fundamental Physics and Astronomy at Texas A&M University",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "DMS-1208952"
+    }
+  ],
   "authors": [
     {
       "name": "Shiyuan He",

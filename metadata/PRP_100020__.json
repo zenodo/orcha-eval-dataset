@@ -5,6 +5,24 @@
   "publication_date": "2026-06-29",
   "language": "English",
   "abstract": "Flood damage cost models are widely used to evaluate the benefits of climate adaptation investments, yet their predictive performance is seldom tested against observed losses. This paper presents the first empirical validation of the three official Danish flood damage models—Oversvømmelsesloven, SkadesØkonomi, and Serviceniveaubekendtgørelsen—using observed insurance payouts from major storm surge and cloudburst events affecting residential buildings between 2010 and 2017. Drawing on nationally comprehensive claims data from the Danish storm surge compensation scheme and private cloudburst insurance records, we assess model accuracy, bias, and explanatory power using a range of standard validation metrics. The results reveal substantial and systematic overestimation of flood damages across both hazard types: predicted losses typically exceed realized payouts by factors of two to five, none of the models outperforms a simple mean-based benchmark, and out-of-sample coefficients of determination are consistently negative. Increased model complexity does not translate into improved predictive performance. To place these findings in an international context, we review the empirical validation evidence for widely used flood damage models, including HAZUS-MH, BN-FLEMOps, the Rhine Atlas model, and the JRC global model. The Danish results mirror a broader pattern of limited predictive accuracy documented internationally, suggesting a systemic challenge in contemporary flood damage modelling rather than a country-specific shortcoming. These findings imply that cost–benefit analyses of flood protection investments may substantially overstate expected benefits when based on existing damage models. We therefore argue that routine empirical validation, transparent model documentation, and minimum performance standards should become integral components of climate adaptation appraisal.",
+  "keywords": [
+    "Flood damage modelling",
+    "Cost–benefit analysis",
+    "Climate adaptation",
+    "Model validation",
+    "Insurance loss data",
+    "Depth–damage functions",
+    "Empirical benchmarking",
+    "Denmark"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Danish Environmental Agency from the Research Reserve 2025 as part of the project: Udvikling af ensartede metodiske retningslinjer for opgørelse af skadesværdier",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Tenaw G. Abate",

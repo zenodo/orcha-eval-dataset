@@ -1,0 +1,108 @@
+{
+  "doi": null,
+  "title": "Multi-Partner Project: Key Enabling Technologies for Cognitive Computing Continuum - MYRTUS Project Perspective",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "Abstract—The MYRTUS Horizon Europe project embraces the principles of the EU CloudEdgeIoT Initiative, integrating edge, fog, and cloud in a continuum of computing resources. MYRTUS intends to deliver abstractions, cognitive orchestration mechanisms, and a whole design environment to build and operate collaborative, distributed, heterogeneous systems. The goal is to provide high performance and play a crucial role in enabling energy efficiency and trustworthiness in nowadays systems.",
+  "keywords": [
+    "Computer hardware and architecture",
+    "Design environment",
+    "dynamic orchestration",
+    "Computing continuum",
+    "Interoperability",
+    "AI"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Union",
+      "grant_number": "101135183"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Francesca Palumbo",
+      "affiliation": [
+        {
+          "name": "Universita degli Studi di Cagliari",
+          "ror": "003109y17"
+        }
+      ],
+      "orcid": "0000-0002-6155-1979"
+    },
+    {
+      "name": "Francesco Ratto",
+      "affiliation": [
+        {
+          "name": "Universita degli Studi di Cagliari",
+          "ror": "003109y17"
+        }
+      ],
+      "orcid": "0000-0001-5756-5879"
+    },
+    {
+      "name": "Claudio Rubattu",
+      "affiliation": [
+        {
+          "name": "Universita degli Studi di Sassari",
+          "ror": "01bnjbv91"
+        }
+      ],
+      "orcid": "0000-0002-1265-4816"
+    },
+    {
+      "name": "Maria Katiuscia Zedda",
+      "affiliation": [
+        {
+          "name": "Abinsula S.r.l.",
+          "ror": null
+        }
+      ],
+      "orcid": "0009-0003-1059-8261"
+    },
+    {
+      "name": "Tiziana Fanni",
+      "affiliation": [
+        {
+          "name": "Abinsula S.r.l.",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-4301-6497"
+    },
+    {
+      "name": "Veena Rao",
+      "affiliation": [
+        {
+          "name": "HIRO-MicroDataCenters B.V.",
+          "ror": null
+        }
+      ],
+      "orcid": "0009-0005-7377-5493"
+    },
+    {
+      "name": "Bart Driessen",
+      "affiliation": [
+        {
+          "name": "TNO",
+          "ror": "01bnjb948"
+        }
+      ],
+      "orcid": "0009-0002-8066-9216"
+    },
+    {
+      "name": "Jeronimo Castrillon",
+      "affiliation": [
+        {
+          "name": "Technische Universitat Dresden",
+          "ror": "042aqky30"
+        }
+      ],
+      "orcid": "0000-0002-5007-445X"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100035__MYRTUS_DATE2025.pdf"
+  ]
+}

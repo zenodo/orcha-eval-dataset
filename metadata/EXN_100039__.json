@@ -1,0 +1,119 @@
+{
+  "doi": null,
+  "title": "Study of ATLAS sensitivity to FCNC top decays",
+  "publication_date": "2007-09-13",
+  "language": "English",
+  "abstract": "The ATLAS experiment sensitivity to top quark Flavour Changing Neutral Current (FCNC) decays was studied at LHC using tt¯ events. While one of the top quarks is expected to follow the dominant Standard Model decay t → bW, the other decays through a FCNC channel, i.e. t → Zu(c), t → γu(c) or t → gu(c). Different types of analyses, applied to each FCNC decay mode, were compared. The FCNC branching ratio sensitivity (assuming a 5σ signal significance) and 95% confidence level limits on the branching ratios (in the hypothesis of signal absence) were obtained.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "FCT – Fundação para a Ciência e a Tecnologia",
+      "grant_number": "SFRH/BD/13936/2003"
+    },
+    {
+      "funder_name": "FCT – Fundação para a Ciência e a Tecnologia",
+      "grant_number": "SFRH/BD/18762/2004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Joao Carvalho",
+      "affiliation": [
+        {
+          "name": "LIP - Dep. Fısica, Universidade de Coimbra",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-3015-7821"
+    },
+    {
+      "name": "Nuno Castro",
+      "affiliation": [
+        {
+          "name": "LIP - Dep. Fısica, Universidade de Coimbra",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0001-8491-4376"
+    },
+    {
+      "name": "Leila Chikovani",
+      "affiliation": [
+        {
+          "name": "E.Andronikashvili Institute of Physics",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Tamar Djobava",
+      "affiliation": [
+        {
+          "name": "High Energy Physics Institute, Tbilisi",
+          "ror": "05fd1hd85"
+        }
+      ],
+      "orcid": "0000-0002-9414-8350"
+    },
+    {
+      "name": "Jeremy Dodd",
+      "affiliation": [
+        {
+          "name": "CU, Columbia University, Nevis Laboratories",
+          "ror": "00hj8s172"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "S. McGrath",
+      "affiliation": [
+        {
+          "name": "CU, Columbia University, Nevis Laboratories",
+          "ror": "00hj8s172"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Antonio Onofre",
+      "affiliation": [
+        {
+          "name": "LIP - Dep. Fısica, Universidade de Coimbra",
+          "ror": "01hys1667"
+        },
+        {
+          "name": "Universidade Católica Portuguesa",
+          "ror": "03b9snr86"
+        }
+      ],
+      "orcid": "0000-0003-3471-2703"
+    },
+    {
+      "name": "John Parsons",
+      "affiliation": [
+        {
+          "name": "CU, Columbia University, Nevis Laboratories",
+          "ror": "00hj8s172"
+        }
+      ],
+      "orcid": "0000-0002-9470-6017"
+    },
+    {
+      "name": "Filipe Veloso",
+      "affiliation": [
+        {
+          "name": "LIP - Dep. Fısica, Universidade de Coimbra",
+          "ror": "01hys1667"
+        }
+      ],
+      "orcid": "0000-0002-5956-4244"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100039__sn-atlas-2007-059.pdf"
+  ]
+}

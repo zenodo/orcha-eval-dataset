@@ -4,9 +4,13 @@
   "publication_date": "2023-12-12",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
-      "name": null,
+      "name": "CERN - European Organization for Nuclear Research",
       "affiliation": [
         {
           "name": "CERN - European Organization for Nuclear Research",

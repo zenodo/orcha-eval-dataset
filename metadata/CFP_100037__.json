@@ -1,0 +1,668 @@
+{
+  "doi": null,
+  "title": "The ENUBET narrow band neutrino beam",
+  "publication_date": "2018",
+  "language": "English",
+  "abstract": "ENUBET has been conceived to monitor positrons from Ke3 decays in conventional neutrino beam decay tunnels in order to provide a direct determination of the νe flux at the source, paving the way to a measurement of electron neutrino cross section with 1% precision. Since 2016 remarkable results on the prototyping and testing of the tunnel instrumentation for positron tagging have been achieved, as well as on the design and simulation of the proton extraction scheme, the focusing system and the meson transfer line. In particular the demonstration of the viability of a static focusing extend the potential of monitored neutrino beams beyond the original aim of ENUBET: the flux measurement at the 1% level also for νµ produced in the beam. Particular emphasys will be given on this topic and on the possibility to determine the neutrino energy without relying on final state particle reconstruction, thanks to the narrow momentum width of the selected mesons.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Fabio Pupilli",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-3132-7933"
+    },
+    {
+      "name": "Fabio Acerbi",
+      "affiliation": [
+        {
+          "name": "Fondazione Bruno Kessler (FBK) and INFN TIFPA",
+          "ror": "00nhs3j29"
+        }
+      ],
+      "orcid": "0000-0002-8213-5405"
+    },
+    {
+      "name": "Giovanni Ballerini",
+      "affiliation": [
+        {
+          "name": "Phys. Dep., Università degli studi dell’Insubria",
+          "ror": "00s409261"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0002-1477-4619"
+    },
+    {
+      "name": "Maurizio Bonesini",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0001-5119-1896"
+    },
+    {
+      "name": "Claudia Brizzolari",
+      "affiliation": [
+        {
+          "name": "Phys. Dep., Università degli studi dell’Insubria",
+          "ror": "00s409261"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0003-1552-7887"
+    },
+    {
+      "name": "Giulia Brunetti",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-1836-4908"
+    },
+    {
+      "name": "Marco Calviani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8213-8358"
+    },
+    {
+      "name": "Sara Maria Carturan",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Legnaro",
+          "ror": "025e3ct30"
+        }
+      ],
+      "orcid": "0000-0002-6702-2867"
+    },
+    {
+      "name": "Maria Gabriella Catanesi",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        }
+      ],
+      "orcid": "0000-0002-2987-7688"
+    },
+    {
+      "name": "Simone Cecchini",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Federico Cindolo",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0002-4255-7347"
+    },
+    {
+      "name": "Gianmaria Collazuol",
+      "affiliation": [
+        {
+          "name": "Phys. Dep. Università di Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-7876-6124"
+    },
+    {
+      "name": "Enrico Conti",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-4085-871X"
+    },
+    {
+      "name": "Flavio Dal Corso",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0001-5903-8634"
+    },
+    {
+      "name": "Gianfranca De Rosa",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Napoli",
+          "ror": "015kcdd40"
+        },
+        {
+          "name": "Phys. Dep. Università degli Studi di Napoli Federico II",
+          "ror": "05290cv24"
+        }
+      ],
+      "orcid": "0000-0002-2197-511X"
+    },
+    {
+      "name": "Claudia Caterina Delogu",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        },
+        {
+          "name": "Phys. Dep. Università di Milano-Bicocca",
+          "ror": "01ynf4891"
+        }
+      ],
+      "orcid": "0000-0001-9203-6470"
+    },
+    {
+      "name": "Andrea Falcone",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "Phys. Dep. Università di Padova",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0002-0347-4450"
+    },
+    {
+      "name": "Brennan Goddard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9902-2431"
+    },
+    {
+      "name": "Alberto Gola",
+      "affiliation": [
+        {
+          "name": "Fondazione Bruno Kessler (FBK) and INFN TIFPA",
+          "ror": "00nhs3j29"
+        }
+      ],
+      "orcid": "0000-0002-5278-5044"
+    },
+    {
+      "name": "Rosaria Annalisa Intonti",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        }
+      ],
+      "orcid": "0000-0002-2833-4980"
+    },
+    {
+      "name": "Cecile Jollet",
+      "affiliation": [
+        {
+          "name": "IPHC, Université de Strasbourg",
+          "ror": "01g3mb532"
+        }
+      ],
+      "orcid": "0000-0002-2107-6771"
+    },
+    {
+      "name": "Verena Kain",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3135-2004"
+    },
+    {
+      "name": "Budimir Kliček",
+      "affiliation": [
+        {
+          "name": "Center of Excellence for Advanced Materials and Sensing Devices, Ruder Boskovic Institute",
+          "ror": "02mw21745"
+        }
+      ],
+      "orcid": "0000-0002-5163-8085"
+    },
+    {
+      "name": "Yury Kudenko",
+      "affiliation": [
+        {
+          "name": "Institute of Nuclear Research of the Russian Academy of Science",
+          "ror": "01a1xfd09"
+        }
+      ],
+      "orcid": "0000-0003-3204-9426"
+    },
+    {
+      "name": "Marco Laveder",
+      "affiliation": [
+        {
+          "name": "Phys. Dep. Università di Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-1022-031X"
+    },
+    {
+      "name": "Andrea Longhin",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0001-9103-9936"
+    },
+    {
+      "name": "Pier Ferruccio Loverre",
+      "affiliation": [
+        {
+          "name": "Phys. Dep. Università La Sapienza",
+          "ror": "04dfrdm61"
+        },
+        {
+          "name": "INFN, Sezione di Roma 1",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0001-6304-1019"
+    },
+    {
+      "name": "Lucio Ludovici",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Roma 1",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0003-1970-9960"
+    },
+    {
+      "name": "Lorenzo Magaletti",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        }
+      ],
+      "orcid": "0000-0003-1648-8998"
+    },
+    {
+      "name": "Gianni Mandrioli",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Anselmo Margotti",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0003-2146-0391"
+    },
+    {
+      "name": "Valerio Mascagna",
+      "affiliation": [
+        {
+          "name": "Phys. Dep., Università degli studi dell’Insubria",
+          "ror": "00s409261"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0003-3612-1608"
+    },
+    {
+      "name": "Nicoletta Mauri",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0001-8196-1548"
+    },
+    {
+      "name": "Anselmo Meregaglia",
+      "affiliation": [
+        {
+          "name": "CENBG, Université de Bordeaux",
+          "ror": "057qpr032"
+        }
+      ],
+      "orcid": "0000-0003-2078-3535"
+    },
+    {
+      "name": "Mauro Mezzetto",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-4284-3340"
+    },
+    {
+      "name": "Marzio Nessi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7316-0118"
+    },
+    {
+      "name": "Alessandro Paoloni",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-4141-7799"
+    },
+    {
+      "name": "Michelangelo Pari",
+      "affiliation": [
+        {
+          "name": "Phys. Dep. Università di Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-1852-9549"
+    },
+    {
+      "name": "Elisabetta Giulia Parozzi",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        },
+        {
+          "name": "Phys. Dep. Università di Milano-Bicocca",
+          "ror": "01ynf4891"
+        }
+      ],
+      "orcid": "0000-0002-5088-6079"
+    },
+    {
+      "name": "Laura Pasqualini",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        },
+        {
+          "name": "Phys. Dep. Università di Bologna",
+          "ror": "01111rn36"
+        }
+      ],
+      "orcid": "0000-0002-6152-062X"
+    },
+    {
+      "name": "Giovanni Paternoster",
+      "affiliation": [
+        {
+          "name": "Fondazione Bruno Kessler (FBK) and INFN TIFPA",
+          "ror": "00nhs3j29"
+        }
+      ],
+      "orcid": "0000-0001-5163-7085"
+    },
+    {
+      "name": "Laura Patrizii",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0002-9712-977X"
+    },
+    {
+      "name": "Claudio Piemonte",
+      "affiliation": [
+        {
+          "name": "Fondazione Bruno Kessler (FBK) and INFN TIFPA",
+          "ror": "00nhs3j29"
+        }
+      ],
+      "orcid": "0000-0001-7689-1450"
+    },
+    {
+      "name": "Michele Pozzato",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0003-0279-5436"
+    },
+    {
+      "name": "Michela Prest",
+      "affiliation": [
+        {
+          "name": "Phys. Dep., Università degli studi dell’Insubria",
+          "ror": "00s409261"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0003-3161-4454"
+    },
+    {
+      "name": "Emilio Radicioni",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        }
+      ],
+      "orcid": "0000-0002-2231-1067"
+    },
+    {
+      "name": "Ciro Riccio",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Napoli",
+          "ror": "015kcdd40"
+        },
+        {
+          "name": "Phys. Dep. Università degli Studi di Napoli Federico II",
+          "ror": "05290cv24"
+        }
+      ],
+      "orcid": "0000-0001-5997-1635"
+    },
+    {
+      "name": "Alan C. Ruggeri",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Napoli",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0002-1556-2474"
+    },
+    {
+      "name": "GGabriele Sirri",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0003-2626-2853"
+    },
+    {
+      "name": "Mattia Soldani",
+      "affiliation": [
+        {
+          "name": "Phys. Dep., Università degli studi dell’Insubria",
+          "ror": "00s409261"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0003-4902-943X"
+    },
+    {
+      "name": "Mario Stipcevic",
+      "affiliation": [
+        {
+          "name": "Center of Excellence for Advanced Materials and Sensing Devices, Ruder Boskovic Institute",
+          "ror": "02mw21745"
+        }
+      ],
+      "orcid": "0000-0002-7978-3508"
+    },
+    {
+      "name": "Matteo Tenti",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        },
+        {
+          "name": "Phys. Dep. Università di Milano-Bicocca",
+          "ror": "01ynf4891"
+        }
+      ],
+      "orcid": "0000-0002-4254-5901"
+    },
+    {
+      "name": "Francesco Terranova",
+      "affiliation": [
+        {
+          "name": "Phys. Dep., Università degli studi dell’Insubria",
+          "ror": "00s409261"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0003-3044-7156"
+    },
+    {
+      "name": "Marta Torti",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        },
+        {
+          "name": "Phys. Dep. Università di Milano-Bicocca",
+          "ror": "01ynf4891"
+        }
+      ],
+      "orcid": "0000-0001-7897-4284"
+    },
+    {
+      "name": "Erik Silvio Vallazza",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Trieste",
+          "ror": "05j3snm48"
+        }
+      ],
+      "orcid": "0000-0002-7465-7430"
+    },
+    {
+      "name": "Francesco Maria Velotti",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7815-6011"
+    },
+    {
+      "name": "Michela Vesco",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Legnaro",
+          "ror": "025e3ct30"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Lucia Votano",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-1772-1328"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100037__NOW2018_030.pdf"
+  ]
+}

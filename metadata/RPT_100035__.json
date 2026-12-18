@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Search for Dark photon in reconstructed High Luminosity LHC Monte-Carlo simulated events",
+  "publication_date": "2023-11-29",
+  "language": "English",
+  "abstract": "The High Luminosity (HiLumi) upgrade of the LHC will observe a ten-fold increase in the integrated luminosity of the accelerator which in turn will significantly increase the pile-up and unwanted background events hindering our efforts in the search for new physics. In this project we tried to place cuts on simulated Monte-Carlo data with di-muon final state and analyse the dark photon selection efficiency and acceptance with respect to the given background. We have also tried to visualise the challenges faced in storing high volume data and verify the feasibility of storing data after cuts in high luminosity upgrade. Finally we use a neural network to place cuts in order to improve signal efficiency based on the data used in training and testing.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Nivedaa Dhandapani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-2240-6321"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100035__Nivedaa_CMS_summer_11_30.pdf"
+  ]
+}

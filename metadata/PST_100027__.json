@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Real-time alignment of the LHCb detector in Run 3",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Miguel Ruiz Díaz",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Heidelberg University",
+          "ror": "04rcqnp59"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100027__Poster-2023-1122.pdf"
+  ]
+}

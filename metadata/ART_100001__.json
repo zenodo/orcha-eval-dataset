@@ -14,6 +14,27 @@
   "publication_date": "2026-01-07",
   "language": "English",
   "abstract": "Simplified Template Cross Sections (STXS) have been adopted by the LHC experiments as a common framework for Higgs measurements. Their purpose is to reduce the theoretical uncertainties that are directly folded into the measurements as much as possible, while at the same time allowing for the combination of the measurements between different decay channels as well as between experiments. We report the complete, revised definition of the STXS kinematic bins (stage 1.1 and stage 1.2), which have been used for the measurements by the ATLAS and CMS experiments using the full LHC Run 2 datasets. The main focus is on the four dominant Higgs production processes, namely gluon fusion, vector-boson fusion, production in association with a vector boson, and in association with a t̄t pair. We also comment briefly on the treatment of other production modes.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "Copyright N. Berger et al.",
+  "funding": [
+    {
+      "funder_name": "French Agence Nationale de la Recherche",
+      "grant_number": "ANR-16-CE31-0016"
+    },
+    {
+      "funder_name": "US National Science Foundation",
+      "grant_number": "1806579"
+    },
+    {
+      "funder_name": "Imperial College London and the Science and Technology Facilities Council, UK",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG) under Germany’s Excellence Strategy – EXC 2121",
+      "grant_number": "“Quantum Universe” – 390833306"
+    }
+  ],
   "authors": [
     {
       "name": "Nicolas Berger",

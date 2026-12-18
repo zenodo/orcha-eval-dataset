@@ -1,0 +1,62 @@
+{
+  "doi": null,
+  "title": "Advanced Loss Map Analysis for Performance Assessment of the LHC Collimation System",
+  "publication_date": "2023-05-24",
+  "language": "English",
+  "abstract": "Due to the rapid progress of the LHC performance, it is essential to monitor the damage potential of the circulating beams. For this purpose, loss maps are done regularly during beam operation by intentionally inducing controlled beam losses. Loss map analysis is a fundamental tool to assess the performance of the LHC collimation system. Here, we further develop the available analysis tools by integrating new features in the existing framework, such as the possibility to normalize beam loss signals to the flux of lost particles or to the total power lost during the loss map. These methods were tested on measurements performed during Run 3 and used to evaluate and compare the performance between crystal and standard collimation, as well as to calibrate the BLM beam dump thresholds for a more efficient operation. We present a theoretical overview of the features, as well as some practical code examples.",
+  "keywords": [
+    "CERN LHC",
+    "loss maps",
+    "crystal collimation",
+    "BLM thresholds",
+    "data analysis"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Filippo Ziliotto",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0003-0466-2423"
+    },
+    {
+      "name": "Marco D'Andrea",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3844-8671"
+    },
+    {
+      "name": "Stefano Redaelli",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Frederik Florentinus Van der Veken",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0301-821X"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100014__CERN-ACC-NOTE-2023-0026.pdf"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "doi": null,
+  "title": "AQUANAVI: Navigating Grand Challenges and their Mitigation using Aquatic Experimental Ris",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "Abstract Water is vital for life on Earth, but aquatic environments worldwide are facing critical challenges that cause severe problems for biodiversity and human well-being. These challenges include, for example, water pollution, habitat degradation, escalating water and air temperatures, salinisation of freshwaters, ocean acidification and invasive species. Since these stressors interact in complex ways, developing predictions and mitigation measures is difficult. Mesocosm experiments, offering controlled, yet realistic settings, are crucial for understanding and mitigating the impact of various stressors and their combinations on aquatic ecosystems. Mesocom facilities are key Research Infrastructures (RI), as they bridge the gap between laboratory experiments and natural systems allowing studies of highly complex environments comparable to natural ecosystems, while still offering controlled and replicated settings not available in natural systems.",
+  "keywords": [
+    "aquatic mesocosm facilities",
+    "research infrastructures",
+    "metadata integration",
+    "data discoverability",
+    "data visualisation"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "OSCARS 1st Open Call for Open Science Projects and Services",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Tina Heger",
+      "affiliation": [
+        {
+          "name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries, Department of Evolutionary and Integrative Ecology",
+          "ror": "01nftxb06"
+        },
+        {
+          "name": "Freie Universität Berlin",
+          "ror": "046ak2485"
+        },
+        {
+          "name": "Technische Universität München",
+          "ror": "02kkvpp62"
+        }
+      ],
+      "orcid": "0000-0002-5522-5632"
+    },
+    {
+      "name": "Stella A. Berger",
+      "affiliation": [
+        {
+          "name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries, Department of Plankton and Microbial Ecology",
+          "ror": "01nftxb06"
+        }
+      ],
+      "orcid": "0000-0002-8835-545X"
+    },
+    {
+      "name": "Jonathan Jeschke",
+      "affiliation": [
+        {
+          "name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries, Department of Evolutionary and Integrative Ecology",
+          "ror": "01nftxb06"
+        },
+        {
+          "name": "Freie Universität Berlin",
+          "ror": "046ak2485"
+        }
+      ],
+      "orcid": "0000-0003-3328-4217"
+    },
+    {
+      "name": "Christopher Kittel",
+      "affiliation": [
+        {
+          "name": "Open Knowledge Maps, Vienna",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-1894-5040"
+    },
+    {
+      "name": "Peter Kraker",
+      "affiliation": [
+        {
+          "name": "Open Knowledge Maps, Vienna",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-5238-4195"
+    },
+    {
+      "name": "Katharina Makower",
+      "affiliation": [
+        {
+          "name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries, Department of Plankton and Microbial Ecology",
+          "ror": "01nftxb06"
+        }
+      ],
+      "orcid": "0009-0006-9797-2624"
+    },
+    {
+      "name": "Daniel Mietchen",
+      "affiliation": [
+        {
+          "name": "FIZ Karlsruhe — Leibniz Institute for Information Infrastructure",
+          "ror": "0387prb75"
+        },
+        {
+          "name": "Institute for Globally Distributed Open Research and Education (IGDORE)",
+          "ror": "01643wd06"
+        }
+      ],
+      "orcid": "0000-0001-9488-1870"
+    },
+    {
+      "name": "Jens Christian Nejstgaard",
+      "affiliation": [
+        {
+          "name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries, Department of Plankton and Microbial Ecology",
+          "ror": "01nftxb06"
+        }
+      ],
+      "orcid": "0000-0003-1236-0647"
+    },
+    {
+      "name": "Maxi Schramm",
+      "affiliation": [
+        {
+          "name": "Open Knowledge Maps, Vienna",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-1408-5394"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100058__Heger et al AQUANAVI pre-print version.pdf"
+  ]
+}

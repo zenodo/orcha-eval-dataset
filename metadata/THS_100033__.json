@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Study of the Underlying Event in pp collisions with the ALICE detector at the LHC",
+  "publication_date": "2012-01",
+  "language": "English",
+  "abstract": "Study of the Underlying Event in pp collisions with the ALICE detector at the LHC The bulk of particles produced in a high-energy hadronic collision originates from low-momentum-transfer processes, which are not amenable to a perturbative treatment and need to be modelled phenomenologically. In this thesis we present a measurement of the bulk event-activity or Underlying Event (UE) in pp collisions at √ s = 0.9 and 7 TeV at the LHC as a function of the hard scale. Different regions are defined with respect to the azimuthal direction of the leading (highest pT) track: Toward, Transverse and Away. The Toward and Away regions collect the fragmentation products of the hardest interaction. The Transverse region is most sensitive to the UE. The study is performed with charged particles above three different pT thresholds: 0.15, 0.5 and 1.0 GeV/c. We observe that for values of the leading-track pT above 3–4 GeV/c the bulk particle production becomes independent of the hard scale. In the Transverse region the multiplicity increases by a factor 2–3 between the lower and higher collision energies, depending on the pT threshold considered. Data are compared to PYTHIA 6.4, PYTHIA 8.1 and PHOJET. On average, all models underestimate the UE activity by about 10–30%.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Sara Vallero",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut University of Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0003-1264-9651"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100033__Thesis-2012-Vallero.pdf"
+  ]
+}

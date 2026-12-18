@@ -1,0 +1,143 @@
+{
+  "doi": "10.1038/s41467-018-06055-x",
+  "issn": [
+    {
+      "value": "2041-1723",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Nature Communications",
+    "volume": "9",
+    "issue": "1",
+    "article_number": "3672"
+  },
+  "title": "Entanglement and teleportation between polarization and wave-like encodings of an optical qubit",
+  "publication_date": "2018",
+  "language": "English",
+  "abstract": "Light is an irreplaceable means of communication among various quantum information processing and storage devices. Due to their different physical nature, some of these devices couple more strongly to discrete, and some to continuous degrees of freedom of a quantum optical wave. It is therefore desirable to develop a technological capability to interconvert quantum information encoded in these degrees of freedom. Here we generate and characterize an entangled state between a dual-rail (polarization-encoded) single-photon qubit and a qubit encoded as a superposition of opposite-amplitude coherent states. We furthermore demonstrate the application of this state as a resource for the interfacing of quantum information between these encodings. In particular, we show teleportation of a polarization qubit onto a freely propagating continuous-variable qubit.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2018",
+  "funding": [
+    {
+      "funder_name": "NSERC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CIFAR",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Demid Sychev",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Department of Theoretical Physics, Moscow State Pedagogical University",
+          "ror": "03a9mf398"
+        }
+      ],
+      "orcid": "0000-0001-9105-4693"
+    },
+    {
+      "name": "Alexander Ulanov",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": "0000-0003-2211-559X"
+    },
+    {
+      "name": "Egor S. Tiunov",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Anastasia Pushkina",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Institute for Quantum Science and Technology, University of Calgary",
+          "ror": "03yjb2x39"
+        }
+      ],
+      "orcid": "0000-0002-1273-4787"
+    },
+    {
+      "name": "Arsen Kuzhamuratov",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": "0000-0001-9277-3067"
+    },
+    {
+      "name": "Valery Novikov",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alexander Lvovsky",
+      "affiliation": [
+        {
+          "name": "Russian Quantum Center",
+          "ror": "03v8t4025"
+        },
+        {
+          "name": "Institute for Quantum Science and Technology, University of Calgary",
+          "ror": "03yjb2x39"
+        },
+        {
+          "name": "P. N. Lebedev Physics Institute",
+          "ror": "01jkd3546"
+        },
+        {
+          "name": "Clarendon Laboratory, University of Oxford",
+          "ror": "052gg0110"
+        }
+      ],
+      "orcid": "0000-0003-3165-6654"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100077__s41467-018-06055-x.pdf"
+  ]
+}

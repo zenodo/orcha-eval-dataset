@@ -1,0 +1,473 @@
+{
+  "doi": null,
+  "title": "The CMS Event-Builder System for LHC Run 3 (2021-23)",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "The data acquisition system (DAQ) of the CMS experiment at the CERN Large Hadron Collider (LHC) assembles events of 2 MB at a rate of 100 kHz. The event builder collects event fragments from about 750 sources and assembles them into complete events which are then handed to the highlevel trigger (HLT) processes running on O(1000) computers. The aging eventbuilding hardware will be replaced during the long shutdown 2 of the LHC taking place in 2019/20. The future data networks will be based on 100 Gb/s interconnects using Ethernet and Infiniband technologies. More powerful computers may allow to combine the currently separate functionality of the readout and builder units into a single I/O processor handling simultaneously 100 Gb/s of input and output traffic. It might be beneficial to preprocess data originating from specific detector parts or regions before handling it to generic HLT processors. Therefore, we will investigate how specialized coprocessors, e.g. GPUs, could be integrated into the event builder. We will present the envisioned changes to the event-builder compared to today’s system. Initial measurements of the performance of the data networks under the event-building traffic pattern will be shown. Implications of a folded network architecture for the event building and corresponding changes to the software implementation will be discussed.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of High Energy Physics",
+      "grant_number": "DE-AC02-07CH11359"
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF (USA)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Jean-Marc André",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ulf Behrens",
+      "affiliation": [
+        {
+          "name": "DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "James Branson",
+      "affiliation": [
+        {
+          "name": "University of California, San Diego",
+          "ror": "0168r3w48"
+        }
+      ],
+      "orcid": "0009-0009-5683-4614"
+    },
+    {
+      "name": "Philipp Brummer",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Karlsruhe Institute of Technology",
+          "ror": "04t3en479"
+        }
+      ],
+      "orcid": "0000-0002-3857-3504"
+    },
+    {
+      "name": "Sergio Cittolin",
+      "affiliation": [
+        {
+          "name": "University of California, San Diego",
+          "ror": "0168r3w48"
+        }
+      ],
+      "orcid": "0000-0002-0922-9587"
+    },
+    {
+      "name": "Diego Da Silva Gomes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Georgiana Lavinia Darlea",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0009-0002-0560-085X"
+    },
+    {
+      "name": "Christian Deldicque",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-3142-1552"
+    },
+    {
+      "name": "Zeynep Demiragli",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0001-8521-737X"
+    },
+    {
+      "name": "Marc Dobson",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-5021-3230"
+    },
+    {
+      "name": "Nicolas Doualot",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Samim Erhan",
+      "affiliation": [
+        {
+          "name": "University of California, Los Angeles",
+          "ror": "046rm7j60"
+        }
+      ],
+      "orcid": "0000-0002-5832-1013"
+    },
+    {
+      "name": "Jonathan Fulcher",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2801-520X"
+    },
+    {
+      "name": "Dominique Gigi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Maciej Gładki",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Frank Glege",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4526-2149"
+    },
+    {
+      "name": "Guillelmo Gomez-Ceballos",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0003-1683-9460"
+    },
+    {
+      "name": "Jeroen Hegeman",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2938-2263"
+    },
+    {
+      "name": "André Holzner",
+      "affiliation": [
+        {
+          "name": "University of California, San Diego",
+          "ror": "0168r3w48"
+        }
+      ],
+      "orcid": "0000-0003-0863-3825"
+    },
+    {
+      "name": "Michael Lettrich",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7239-6230"
+    },
+    {
+      "name": "Audrius Mecionis",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        },
+        {
+          "name": "Vilnius University",
+          "ror": "03nadee84"
+        }
+      ],
+      "orcid": "0000-0002-3759-1663"
+    },
+    {
+      "name": "Frans Meijers",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6530-3657"
+    },
+    {
+      "name": "Emilio Meschi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4502-6151"
+    },
+    {
+      "name": "Remigius Mommsen",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0002-2341-2222"
+    },
+    {
+      "name": "Srećko Morović",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0003-0956-4665"
+    },
+    {
+      "name": "Vivian O’Dell",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0003-0903-543X"
+    },
+    {
+      "name": "Luciano Orsini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0004-9564-4665"
+    },
+    {
+      "name": "Ioannis Papakrivopoulos",
+      "affiliation": [
+        {
+          "name": "Technical University of Athens",
+          "ror": "03cx6bg69"
+        }
+      ],
+      "orcid": "0000-0002-8440-0487"
+    },
+    {
+      "name": "Christoph M. E. Paus",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-6047-4211"
+    },
+    {
+      "name": "Andrea Petrucci",
+      "affiliation": [
+        {
+          "name": "Rice University",
+          "ror": "008zs3103"
+        }
+      ],
+      "orcid": "0000-0003-2524-8355"
+    },
+    {
+      "name": "Marco Pieri",
+      "affiliation": [
+        {
+          "name": "University of California, San Diego",
+          "ror": "0168r3w48"
+        }
+      ],
+      "orcid": "0000-0003-3303-6301"
+    },
+    {
+      "name": "Dinyar Rabady",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9239-0605"
+    },
+    {
+      "name": "Attila Rácz",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3453-2131"
+    },
+    {
+      "name": "Valdas Rapsevicius",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        },
+        {
+          "name": "Vilnius University",
+          "ror": "03nadee84"
+        }
+      ],
+      "orcid": "0000-0002-1080-8965"
+    },
+    {
+      "name": "Thomas Reis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3703-6624"
+    },
+    {
+      "name": "Hannes Sakulin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2181-7258"
+    },
+    {
+      "name": "Christoph Schwick",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5384-3712"
+    },
+    {
+      "name": "Dainius Simelevicius",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Vilnius University",
+          "ror": "03nadee84"
+        }
+      ],
+      "orcid": "0009-0009-3064-0467"
+    },
+    {
+      "name": "Mantas Stankevicius",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        },
+        {
+          "name": "Vilnius University",
+          "ror": "03nadee84"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Cristina Vazquez Velez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Christian Wernet",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7107-7000"
+    },
+    {
+      "name": "Petr Zejdl",
+      "affiliation": [
+        {
+          "name": "FNAL",
+          "ror": "020hgte69"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9554-7815"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100068__fermilab-conf-18-657-e.pdf"
+  ]
+}

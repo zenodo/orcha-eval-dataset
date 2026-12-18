@@ -5,6 +5,15 @@
   "publication_date": "2026",
   "language": "Polish",
   "abstract": null,
+  "keywords": null,
+  "license": "licencji CC BY 4.0",
+  "copyright": "Justyna Gorzkowicz, Aleksandra Łukaszewicz, Jarosław Solecki, Joanna Szczepanik oraz Polskie Towarzystwo Estetyczne, Kraków 2026",
+  "funding": [
+    {
+      "funder_name": "Unia Europejska w ramach programu Horyzont Europa",
+      "grant_number": "101086391"
+    }
+  ],
   "authors": [
     {
       "name": "Joanna Szczepanik",
@@ -40,6 +49,6 @@
     }
   ],
   "file_paths": [
-    "files/Book/BOK_100017__PĘKNIĘCIA SENSU_przeowdnik metodyczno-teoretyczny. PTE.pdf"
+    "files/Book/BOK_100017__PĘKNIĘCIA SENSU_przeowdnik metodyczno-teoretyczny. PTE.pdf"
   ]
 }

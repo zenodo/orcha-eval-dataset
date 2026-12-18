@@ -1,0 +1,75 @@
+{
+  "doi": null,
+  "title": "IMPACT OF AIR POLLUTION ON COV-19 CONTAMINATION IN SOFIA FOR THE PERIOD 2020-2022",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "In this paper we present the results of comparison between air pollution over Sofia city and numbers of new and active COV-19 cases. Air pollution measurements are on the base of Sentinel 5P data and 5 ground stations (AIS), based in Sofia city. Results show a good compliance between air pollution level and COV-19 cases",
+  "keywords": [
+    "Remote sensing",
+    "Air pollution",
+    "COV-19"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Фонд научни изследвания (ФНИ) към МОН по 6-та покана за проектни предложения на програмата SEA-EUROPE JFS",
+      "grant_number": "КП-06-Д002/8"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Maria Dimitrova",
+      "affiliation": [
+        {
+          "name": "Space Research and Technology Institute – Bulgarian Academy of Sciences",
+          "ror": "03wye8c03"
+        }
+      ],
+      "orcid": "0009-0006-0935-152X"
+    },
+    {
+      "name": "Plamen Trenchev",
+      "affiliation": [
+        {
+          "name": "Space Research and Technology Institute – Bulgarian Academy of Sciences",
+          "ror": "03wye8c03"
+        }
+      ],
+      "orcid": "0009-0003-5435-6889"
+    },
+    {
+      "name": "Deyan Gochev",
+      "affiliation": [
+        {
+          "name": "Space Research and Technology Institute – Bulgarian Academy of Sciences",
+          "ror": "03wye8c03"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Lachezar Filchev",
+      "affiliation": [
+        {
+          "name": "Space Research and Technology Institute – Bulgarian Academy of Sciences",
+          "ror": "03wye8c03"
+        }
+      ],
+      "orcid": "0000-0002-6248-0148"
+    },
+    {
+      "name": "Georgi Jelev",
+      "affiliation": [
+        {
+          "name": "Space Research and Technology Institute – Bulgarian Academy of Sciences",
+          "ror": "03wye8c03"
+        }
+      ],
+      "orcid": "0009-0006-5437-1060"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100017__9_Dimitrova.pdf"
+  ]
+}

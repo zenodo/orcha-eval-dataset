@@ -16,6 +16,23 @@
   "publication_date": "2026-04-14",
   "language": "English",
   "abstract": "LATRIC0 is a single-channel readout chip designed for the Outer Tracker (OTK) of the reference detector on the Circular Electron Positron Collider (CEPC). The OTK employs AC-coupled Low-Gain Avalanche Detector (AC-LGAD) microstrip sensors to achieve high-precision spatial (10 µm) and timing (50 ps) measurements. Fabricated using a 55 nm CMOS process, LATRIC0 integrates an analog front-end amplifier and an event-driven ring-oscillator-based Time-to-Digital Converter (TDC) in a compact architecture. Measurements show that the prototype achieves a Least Significant Bit (LSB) of approximately 30 ps from both Time-over-Threshold (TOT) and Time-of-Arrival (TOA). The TDC core consumes less than 1.0 mW, while the total power of the front-end and TDC together is below 7.0 mW. The measured Integral Nonlinearity (INL) and Differential Nonlinearity (DNL) are within 1 LSB. LATRIC0 not only validates the proposed timing architecture but also establishes a foundation for the development of a future fully functional version with 128 channels and 100-µm channel pitch.",
+  "keywords": [
+    "Analogue electronic circuits",
+    "Front-end electronics for detector readout",
+    "Timing detectors"
+  ],
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": "2026 The Author(s)",
+  "funding": [
+    {
+      "funder_name": "High Energy Physics Research Center, Henan Academy of Sciences",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Independent Deployment Project of the Institute of High Energy Physics, Chinese Academy of Sciences",
+      "grant_number": "2023000134"
+    }
+  ],
   "authors": [
     {
       "name": "Chuanye Wang",

@@ -1,0 +1,67 @@
+{
+  "doi": null,
+  "title": "Search for the decay B^+_(c) -> mu^+ ν_mu gamma",
+  "publication_date": "2023-11-27",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "erc",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Fabian Glaser",
+      "affiliation": [
+        {
+          "name": "Universität Heidelberg, Physikalisches Institut",
+          "ror": "038t36y30"
+        },
+        {
+          "name": "Université Paris-Saclay",
+          "ror": "03xjwb503"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8416-5416"
+    },
+    {
+      "name": "Martino Borsato",
+      "affiliation": [
+        {
+          "name": "Milano-Bicocca University, INFN Sezione di Milano",
+          "ror": "04w4m6z96"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5760-2924"
+    },
+    {
+      "name": "Marie-Hélène Schune",
+      "affiliation": [
+        {
+          "name": "Université Paris-Saclay",
+          "ror": "03xjwb503"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3648-0830"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100031__Poster-2023-1128.pdf"
+  ]
+}

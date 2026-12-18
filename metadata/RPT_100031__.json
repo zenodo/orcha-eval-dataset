@@ -1,0 +1,125 @@
+{
+  "doi": null,
+  "title": "Simulations and flavour-scheme studies for Higgs-boson production in association with charm quarks",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "We present a detailed NLO+PS study of Higgs-boson production in association with charm and bottom quarks, with particular focus on the modelling of the H + c final state. We systematically compare predictions in massive and massless flavour schemes, quantify scale and flavour-scheme uncertainties, and assess the impact of interference and loop-induced contributions. Special emphasis is placed on the Higgs production via charm Yukawa fusion, for which we compare NLO+PS predictions with a NNLO+PS calculation of ccH production in the four-flavour scheme at 13.6 TeV. Based on these results, we provide the first practical recommendations for the simulation of ccH production in LHC analyses.",
+  "keywords": null,
+  "license": null,
+  "copyright": "authors",
+  "funding": [
+    {
+      "funder_name": "Swiss National Science Foundation",
+      "grant_number": "200021-236405"
+    },
+    {
+      "funder_name": "Swiss National Science Foundation",
+      "grant_number": "10001706"
+    },
+    {
+      "funder_name": "Swiss National Science Foundation",
+      "grant_number": "PP00P2_150556"
+    },
+    {
+      "funder_name": "MUR (Italy)",
+      "grant_number": "2022EZ3S3F"
+    },
+    {
+      "funder_name": "European Union (NextGenerationEU)",
+      "grant_number": "2022EZ3S3F"
+    },
+    {
+      "funder_name": "Max Planck Computing and Data Facility (MPCDF)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Tiziano Bevilacqua",
+      "affiliation": [
+        {
+          "name": "Institute for Particle Physics and Astrophysics, ETH Zürich",
+          "ror": "01cgmpb23"
+        }
+      ],
+      "orcid": "0000-0001-9791-2353"
+    },
+    {
+      "name": "Christian Biello",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical Physics, ETH Zurich",
+          "ror": "025en1p25"
+        }
+      ],
+      "orcid": "0009-0007-8745-9410"
+    },
+    {
+      "name": "Lea Michela Caminada",
+      "affiliation": [
+        {
+          "name": "Physik-Institut, University of Zürich",
+          "ror": "02crff812"
+        },
+        {
+          "name": "PSI Center for Neutron and Muon Sciences",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0001-5677-6033"
+    },
+    {
+      "name": "Clemens Lange",
+      "affiliation": [
+        {
+          "name": "PSI Center for Neutron and Muon Sciences",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0002-3632-3157"
+    },
+    {
+      "name": "Marino Missiroli",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica e Astronomia G. Galilei, Università di Padova",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0002-1780-1344"
+    },
+    {
+      "name": "Davide Pagani",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0002-0553-1105"
+    },
+    {
+      "name": "Michele Selvaggi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5144-9655"
+    },
+    {
+      "name": "Marco Zaro",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Milano and Università degli Studi di Milano",
+          "ror": "04w4m6z96"
+        }
+      ],
+      "orcid": "0000-0002-3279-7355"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100031__LHCHWG-2026-007.pdf"
+  ]
+}

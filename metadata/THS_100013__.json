@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Measurement of the associated production of direct photons and jets with the Atlas experiment at LHC",
+  "publication_date": "2011-06",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Michele Cascella",
+      "affiliation": [
+        {
+          "name": "University of Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0003-2091-2501"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100013__CERN-THESIS-2011-347.pdf"
+  ]
+}

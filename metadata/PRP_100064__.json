@@ -1,0 +1,271 @@
+{
+  "doi": null,
+  "title": "Room-Temperature Quantum Simulation with Atomically Thin Nuclear Spin Layers in Diamond",
+  "publication_date": "2025-11-03",
+  "language": "English",
+  "abstract": "Quantum simulation aims to recreate complex many-body phenomena in controlled environments, offering insights into dynamics that are otherwise difficult to model. Existing platforms, however, are often complex and costly to scale, typically requiring ultra-pure vacuum or low temperatures. Here, we realize a room-temperature quantum simulator using a thin 13C nuclear spin layer in diamond. Nearby nitrogen-vacancy centers enable polarization, readout, and, combined with radio-frequency fields, coherent control of the nuclear spins. We demonstrate strong, tunable interactions among the nuclear spins and use the system to investigate discrete time-crystalline order. By combining ease of use with operation at ambient temperatures, our work opens new opportunities for investigating strongly correlated many-body effects.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "QuantERA II Programme (Mf-QDS) that has received funding from the European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "101017733"
+    },
+    {
+      "funder_name": "MICIU/AEI/10.13039/501100011033 and by the European Union NextGenerationEU/PRTR",
+      "grant_number": "TED2021-130578BI00"
+    },
+    {
+      "funder_name": "MICIU/AEI/10.13039/501100011033 and by the European Union NextGenerationEU/PRTR",
+      "grant_number": "PID2021-124965NB-C21"
+    },
+    {
+      "funder_name": "Quantum Flagship project ASPECTS",
+      "grant_number": "101080167"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) by future cluster QSENS",
+      "grant_number": "03ZK110AB"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project EXTRASENS",
+      "grant_number": "13N16935"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project DE-Brill",
+      "grant_number": "13N16207"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project SPINNING",
+      "grant_number": "13N16215"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project PhoQuant",
+      "grant_number": "13N16110"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project DIAQNOS",
+      "grant_number": "13N16463"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project quNV2.0",
+      "grant_number": "13N16707"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research (BMBF) project QR.N",
+      "grant_number": "16KIS2208"
+    },
+    {
+      "funder_name": "DLR via project QUASIMODO",
+      "grant_number": "50WM2170"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "386028944"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "387073854"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "445243414"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "491245864"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "499424854"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "532771161"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "546850640"
+    },
+    {
+      "funder_name": "joint DFG/JST ASPIRE program",
+      "grant_number": "554644981"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project QuMicro",
+      "grant_number": "101046911"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project SPINUS",
+      "grant_number": "101135699"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project C-QuENS",
+      "grant_number": "101135359"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project QCIRCLE",
+      "grant_number": "101059999"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project FLORIN",
+      "grant_number": "101086142"
+    },
+    {
+      "funder_name": "European Research Council (ERC) via Synergy grant HyperQ",
+      "grant_number": "856432"
+    },
+    {
+      "funder_name": "Carl-Zeiss-Stiftung",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Philipp J. Vetter",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        }
+      ],
+      "orcid": "0000-0003-2812-3996"
+    },
+    {
+      "name": "Christoph Findler",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        },
+        {
+          "name": "Diatope GmbH",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-2250-159X"
+    },
+    {
+      "name": "Antonio Verdu",
+      "affiliation": [
+        {
+          "name": "Departamento de Fısica, Universidad de Murcia",
+          "ror": "03p3aeb86"
+        }
+      ],
+      "orcid": "0009-0000-5996-3344"
+    },
+    {
+      "name": "Matthias Alexander Kost",
+      "affiliation": [
+        {
+          "name": "Institute of Theoretical Physics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        }
+      ],
+      "orcid": "0009-0008-6709-4132"
+    },
+    {
+      "name": "Rémi Blinder",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        }
+      ],
+      "orcid": "0000-0001-6655-0150"
+    },
+    {
+      "name": "Jens Fuhrmann",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        }
+      ],
+      "orcid": "0009-0005-1071-6234"
+    },
+    {
+      "name": "Christian Osterkamp",
+      "affiliation": [
+        {
+          "name": "Diatope GmbH",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-4893-027X"
+    },
+    {
+      "name": "Johannes Lang",
+      "affiliation": [
+        {
+          "name": "Diatope GmbH",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Martin B. Plenio",
+      "affiliation": [
+        {
+          "name": "Institute of Theoretical Physics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        }
+      ],
+      "orcid": "0000-0003-4238-8843"
+    },
+    {
+      "name": "Javier Prior",
+      "affiliation": [
+        {
+          "name": "Departamento de Fısica, Universidad de Murcia",
+          "ror": "03p3aeb86"
+        }
+      ],
+      "orcid": "0000-0002-0872-1465"
+    },
+    {
+      "name": "Fedor Jelezko",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        },
+        {
+          "name": "Center for Integrated Quantum Science and Technology (IQST)",
+          "ror": "01z25am55"
+        }
+      ],
+      "orcid": "0000-0001-5759-3917"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100064__SPINUS 2510.27374v1.pdf"
+  ]
+}

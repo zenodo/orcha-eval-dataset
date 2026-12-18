@@ -1,0 +1,147 @@
+{
+  "doi": null,
+  "title": "Design, development, and construction of the new beam stoppers for CERN’s injector complex",
+  "publication_date": "2024-08-05",
+  "language": "English",
+  "abstract": "Beam stoppers are installed in the transfer lines of the CERN accelerator complex; these components are used as part of the access safety system, which guarantees the safety of workers in the accelerators. They are designed to stop one or at most a few pulses of the beam, where “stop” means the partial or complete absorption of the primary beam in such a way that the remaining unabsorbed primary or secondary beam remains below a specified threshold, as defined by the needs of radiation protection. Prior to Long Shutdown 2 (LS2; 2018–2021), beam stoppers in the injector complex were dimensioned for beam-pulse energies between 9.0 and 30 kJ. The upgrade of the accelerator complex in the framework of the LHC Injectors Upgrade (LIU) project involves beam-pulse energies of up to 92.5 kJ, meaning that these beam stoppers are not able to fulfill the new functional specifications. To cope with the LIU beam parameters and fulfil requirements for safety, maintainability, efficiency, and reliability, a new generation of 28 beam stoppers has been designed, built, and installed. The aim of this paper is to demonstrate the requirements-driven design of these new beam stoppers, outlining the main requirements along with a description of the design and structural assessments. This document presents the implementation and integration of a standardized but adaptable design using a unique 564-mm-long stopper core with a CuCr1Zr absorber and an Inconel 718 diluter, taking into account radiological and infrastructure challenges. The installation process is also described, and the first operational feedback received since LS2 is presented.",
+  "keywords": [
+    "Accelerator complex",
+    "Proton Synchrotron complex",
+    "Beam stopper",
+    "Element Important for Safety",
+    "Mechanical design"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN’s Sources, Targets, and Interactions (STI) Group",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Dylan Baillard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-8257-329X"
+    },
+    {
+      "name": "Edouard Grenier-Boley",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Michael Dole",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Frederic Deslande",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Robert Froeschl",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2194-5869"
+    },
+    {
+      "name": "Tommaso Lorenzon",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0006-3898-0704"
+    },
+    {
+      "name": "Pierre Moyret",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0003-3763-9879"
+    },
+    {
+      "name": "R. Peron",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "A. Pilan Zanoni",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Calum Sharp",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0818-9667"
+    },
+    {
+      "name": "Marc Timmins",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4857-2281"
+    },
+    {
+      "name": "Marco Calviani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8213-8358"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100049__2408.01074.pdf"
+  ]
+}

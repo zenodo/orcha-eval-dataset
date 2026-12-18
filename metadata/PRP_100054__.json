@@ -1,0 +1,87 @@
+{
+  "doi": null,
+  "title": "Computational optimisation of slow cooling profiles for the cryopreservation of cells in suspension",
+  "publication_date": "2025-12-23",
+  "language": "English",
+  "abstract": "The cryopreservation of biological materials is a highly complex process, as it involves numerous factors such as the cooling and thawing procedures, the administration of cryoprotective agents (CPAs), as well as the type and composition of cells. While theoretical work has yielded a better understanding of the processes occurring during cryopreservation, the design of cryopreservation protocols and their parameters is currently predominantly based on heuristic optimization. Here, we propose a mathematical method to optimise the cooling dynamics in slow-cooling, to reduce the risk of injury. We derive our method from first principles and provide computational predictions. Moreover, we assess the predictions with data obtained from the literature, as well as novel experimental results. Overall, we provide a generic computational approach to generate improved slow-cooling profiles for the cryopreservation of cells in suspension.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Engineering and Physical Sciences Research Council of the UK",
+      "grant_number": "EP/S001433/1"
+    },
+    {
+      "funder_name": "Engineering and Physical Sciences Research Council of the UK",
+      "grant_number": "EP/S001433/2"
+    },
+    {
+      "funder_name": "Newcastle University’s School of Computing (Newcastle upon Tyne, UK)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CERN Knowledge Transfer office",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Jack Lee Jennings",
+      "affiliation": [
+        {
+          "name": "Interdisciplinary Computing and Complex Bio-Systems, School of Computing, Newcastle University",
+          "ror": "01kj2bm70"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sanja Bojic",
+      "affiliation": [
+        {
+          "name": "Stanford University School of Medicine",
+          "ror": "03mtd9a03"
+        }
+      ],
+      "orcid": "0000-0001-6853-3143"
+    },
+    {
+      "name": "Lukas Breitwieser",
+      "affiliation": [
+        {
+          "name": "IT Department, CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Department of Computer Science, ETH Zurich",
+          "ror": "05a28rw58"
+        }
+      ],
+      "orcid": "0000-0003-2265-8615"
+    },
+    {
+      "name": "Alex Sharpe",
+      "affiliation": [
+        {
+          "name": "Biosciences Institute, Faculty of Medical Sciences, Newcastle University",
+          "ror": "01kj2bm70"
+        }
+      ],
+      "orcid": "0000-0002-7688-1102"
+    },
+    {
+      "name": "Roman Bauer",
+      "affiliation": [
+        {
+          "name": "Nature Inspired Computing and Engineering (NICE) Research Group, Computer Science Research Centre, University of Surrey",
+          "ror": "00ks66431"
+        }
+      ],
+      "orcid": "0000-0002-7268-9359"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100054__2512.20805v1.pdf"
+  ]
+}

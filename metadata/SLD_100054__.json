@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "The Theory of Exotic Signatures at the HL-LHC",
+  "publication_date": "2025-07-04",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "David Curtin",
+      "affiliation": [
+        {
+          "name": "University of Toronto",
+          "ror": "03dbr7087"
+        }
+      ],
+      "orcid": "0000-0003-0263-6195"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100054__davidcurtin_CERN_theory_institute_exotic_HLLHC_NGT_2025.07.04_30m.pdf"
+  ]
+}

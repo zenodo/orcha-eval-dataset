@@ -1,0 +1,216 @@
+{
+  "doi": "10.18429/JACoW-IPAC2025-THPS029",
+  "title": "EXPERIENCE WITH THE CERN LINAC4 AND ITS PERFORMANCE DURING THE FIRST FOUR YEARS OF OPERATION",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "Since 2020 Linac4 provides protons for the entire CERN accelerator complex. It accelerates H- ions to a kinetic energy of 160 MeV and injects them into the Proton Synchrotron Booster (PSB) using a charge-exchange injection mechanism. The performance requirements have been successfully met since 2021. This paper presents the operational experience gained, together with availability and reliability statistics for Linac4, during its first four years of operation, and details the key performance indicators for beam quality and stability. It also discusses the main issues encountered and the implemented solutions that have allowed further improvements to be made. Recent developments on the Hion source have led to an increase of the beam current from the original 35 mA to 50 mA, opening the possibility to increase the intensity delivered to the PSB for the benefit of CERN’s experimental programmes. Beam energy modulation in Linac4 has also been developed to increase the PSB bunch intensity for which the results of beam tests are presented.",
+  "keywords": null,
+  "license": "CC BY 4.0 licence",
+  "copyright": "2025",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Piotr Skowronski",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4753-2237"
+    },
+    {
+      "name": "Simon Albright",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Foteini Asvesta",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3188-7893"
+    },
+    {
+      "name": "Abdelouahid Akroh",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Vincent Barbet",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Giulia Bellodi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6036-9702"
+    },
+    {
+      "name": "Bartosz Bielawski",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Chiara Bracco",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4698-5429"
+    },
+    {
+      "name": "Fabrice Chapuis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gian Piero Di Giovanni",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jean-Baptiste Lallement",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alessandra Lombardi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6448-8015"
+    },
+    {
+      "name": "M.F. Marcandella",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Lindsay DeMarchi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4587-2366"
+    },
+    {
+      "name": "Julien Parra-Lopez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Emmanuel Said",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jose-Luis Sanchez Alvarez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Edgar Sargsyan",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-8091-6581"
+    },
+    {
+      "name": "Rolf Wegner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3936-9302"
+    },
+    {
+      "name": "Yu Wu",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100047__THPS029.pdf"
+  ]
+}

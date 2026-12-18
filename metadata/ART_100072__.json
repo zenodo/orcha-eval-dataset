@@ -1,0 +1,132 @@
+{
+  "doi": "10.1140/epjc/s10052-008-0575-9",
+  "issn": [
+    {
+      "value": "1434-6044",
+      "type": "print"
+    },
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "54",
+    "issue": "4",
+    "pages": "691-697"
+  },
+  "title": "Analysis facility infrastructure (Tier-3) for ATLAS experiment",
+  "publication_date": "2008-03-18",
+  "language": "English",
+  "abstract": "In the ATLAS computing model the tiered hierarchy ranged from the Tier-0 (CERN) down to desktops or workstations (Tier-3). The focus on defining the roles of each tiered component has evolved with the initial emphasis on the Tier-0 and Tier-1 definition and roles. The various LHC (Large Hadron Collider) projects, including ATLAS, then evolved the tiered hierarchy to include Tier-2’s (Regional centers) as part of their projects. Tier-3 centres, on the other hand, have been defined as whatever an institution could construct to support their Physics goals using institutional and otherwise leveraged resources and therefore have not been considered to be part of the official ATLAS computing resources. However, Tier-3 centres are going to exist and will have implications on how the computing model should support ATLAS physicists. Tier-3 users will want to access LHC data and simulations and will want to enable their resources to support their analysis and simulation work. This document will define how IFIC (Instituto de Física Corpuscular de Valencia), after discussing with the ATLAS Tier-3 task force, should interact with the ATLAS computing model, detail the conditions under which Tier-3 centres can expect some level of support and set reasonable expectations for the scope and support of ATLAS Tier-3 sites.",
+  "keywords": null,
+  "license": null,
+  "copyright": "Springer-Verlag / Societ`a Italiana di Fisica 2008",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Santiago Gonzalez de la Hoz",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0001-5304-5390"
+    },
+    {
+      "name": "Luis March",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-0849-2244"
+    },
+    {
+      "name": "Eduardo Ros",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0003-2812-9554"
+    },
+    {
+      "name": "Javier Sanchez",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0001-9913-310X"
+    },
+    {
+      "name": "Gabriel Amoros",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0001-8685-4610"
+    },
+    {
+      "name": "Farida Fassi",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0002-6423-7213"
+    },
+    {
+      "name": "A. Álvarez Fernández",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Mohammed Kaci",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jose A. Lamas Valverde",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Salt Jose",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular de Valencia, Centro mixto Universitat de Valencia – CSIC, Edificio Institutos de Investigacion",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0003-4181-2788"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100072__s10052-008-0575-9.pdf"
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "doi": null,
+  "title": "EMMI Rapid Reaction Task Force",
+  "subtitle": "Nuclear Physics Confronts Relativistic Collisions Of Isobars",
+  "publication_date": "2025-07-02",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "ExtreMe Matter Institute EMMI at GSI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – SFB 1225 ISOQUANT",
+      "grant_number": "273811115"
+    },
+    {
+      "funder_name": "Germany's Excellence Strategy (the Heidelberg STRUCTURES Excellence Cluster)",
+      "grant_number": "EXC2181/1-390900948"
+    },
+    {
+      "funder_name": "U.S. Department of Energy",
+      "grant_number": "DE-SC0024602"
+    },
+    {
+      "funder_name": "Spanish MICIN",
+      "grant_number": "PID2021-127890NB-I00"
+    },
+    {
+      "funder_name": "European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme",
+      "grant_number": "101077147"
+    },
+    {
+      "funder_name": "VILLUM FONDEN",
+      "grant_number": "00025462"
+    },
+    {
+      "funder_name": "Danmarks Frie Forskningsfond (Independent Research Fund Denmark)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Conselho Nacional de Desenvolvimento Cientifico e Tecnologico (CNPq)",
+      "grant_number": "306762/2021-8"
+    },
+    {
+      "funder_name": "Fundacao de Amparo a Pesquisa do Estado de Sao Paulo",
+      "grant_number": "2020/15893-4"
+    },
+    {
+      "funder_name": "Fundacao de Amparo a Pesquisa do Estado de Sao Paulo",
+      "grant_number": "2021/01670-6"
+    },
+    {
+      "funder_name": "Fundacao de Amparo a Pesquisa do Estado de Sao Paulo",
+      "grant_number": "2022/11842-1"
+    },
+    {
+      "funder_name": "CNPq",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Fundacao de Amparo a Pesquisa do Estado de Sao Paulo (FAPESP)",
+      "grant_number": "2018/24720-6"
+    },
+    {
+      "funder_name": "project INCT-FNA",
+      "grant_number": "464898/2014-5"
+    },
+    {
+      "funder_name": "US-DOE Nuclear Science",
+      "grant_number": "DE-SC0023861"
+    },
+    {
+      "funder_name": "University of Illinois at Urbana-Champaign",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Research Council (ERC) under the European Union's Horizon 2020 research and innovation programme",
+      "grant_number": "101001561"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics",
+      "grant_number": "DE-SC0012704"
+    },
+    {
+      "funder_name": "US Department of Energy",
+      "grant_number": "DE-SC0021969"
+    },
+    {
+      "funder_name": "DOE Office of Science Early Career Award",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation (NSF)",
+      "grant_number": "ACI-2004571"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics",
+      "grant_number": "DE-SC0013037"
+    },
+    {
+      "funder_name": "Walloon Region",
+      "grant_number": "1117545"
+    },
+    {
+      "funder_name": "Fonds de la Recherche Scientifique de Belgique (F.R.S.-FNRS)",
+      "grant_number": "2.5020.11"
+    },
+    {
+      "funder_name": "Walloon Region",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "517518417"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12247107"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12075007"
+    },
+    {
+      "funder_name": "Sao Paulo Research Foundation (FAPESP)",
+      "grant_number": "2017/05685-2"
+    },
+    {
+      "funder_name": "Sao Paulo Research Foundation (FAPESP)",
+      "grant_number": "2018/24720-6"
+    },
+    {
+      "funder_name": "Sao Paulo Research Foundation (FAPESP)",
+      "grant_number": "2023/13749-1"
+    },
+    {
+      "funder_name": "project INCTFNA",
+      "grant_number": "464898/2014-5"
+    },
+    {
+      "funder_name": "CAPES",
+      "grant_number": "001"
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": "DE-SC0013365"
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": "DE-SC0024586"
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": "DE-SC0023175"
+    },
+    {
+      "funder_name": "National Key Research and Development Program of China",
+      "grant_number": "2024YFA1612600"
+    },
+    {
+      "funder_name": "National Key Research and Development Program of China",
+      "grant_number": "2022YFA1604900"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12025501"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12147101"
+    },
+    {
+      "funder_name": "Shanghai Pujiang Talents Program",
+      "grant_number": "24PJA009"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Giuliano Giacalone",
+      "affiliation": [
+        {
+          "name": "Institut fur Theoretische Physik, Universitat Heidelberg",
+          "ror": "038t36y30"
+        },
+        {
+          "name": "Theoretical Physics Department, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8776-1034"
+    },
+    {
+      "name": "Jiangyong Jia",
+      "affiliation": [
+        {
+          "name": "Department of Chemistry, Stony Brook University",
+          "ror": "05qghxh33"
+        },
+        {
+          "name": "Physics Department, Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        }
+      ],
+      "orcid": "0000-0002-5725-3397"
+    },
+    {
+      "name": "Vittorio Soma",
+      "affiliation": [
+        {
+          "name": "IRFU, CEA, Universite Paris-Saclay",
+          "ror": "05k705z76"
+        }
+      ],
+      "orcid": "0000-0001-9386-4104"
+    },
+    {
+      "name": "You Zhou",
+      "affiliation": [
+        {
+          "name": "Niels Bohr Institute, University of Copenhagen",
+          "ror": "035b05819"
+        }
+      ],
+      "orcid": "0000-0002-7868-6706"
+    },
+    {
+      "name": "Anatoli Afanasjev",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Mississippi State University",
+          "ror": "0432jq872"
+        }
+      ],
+      "orcid": "0000-0002-4220-2386"
+    },
+    {
+      "name": "Massimiliano Alvioli",
+      "affiliation": [
+        {
+          "name": "Istituto di Ricerca per la Protezione Idrogeologica, Consiglio Nazionale delle Ricerche",
+          "ror": "0040zx077"
+        },
+        {
+          "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Perugia",
+          "ror": "05478fx36"
+        }
+      ],
+      "orcid": "0000-0003-1543-4349"
+    },
+    {
+      "name": "Benjamin Bally",
+      "affiliation": [
+        {
+          "name": "ESNT, IRFU, CEA, Universite Paris-Saclay",
+          "ror": "05k705z76"
+        },
+        {
+          "name": "Technische Universitat Darmstadt, Department of Physics",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0002-1802-6802"
+    },
+    {
+      "name": "Federica Capellino",
+      "affiliation": [
+        {
+          "name": "GSI Helmholtzzentrum fur Schwerionenforschung",
+          "ror": "02k8cbn47"
+        },
+        {
+          "name": "Physikalisches Institut Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0001-8971-0540"
+    },
+    {
+      "name": "Jean-Paul Ebran",
+      "affiliation": [
+        {
+          "name": "CEA, DAM, DIF, 91297 Arpajon, France",
+          "ror": "01d5pah27"
+        },
+        {
+          "name": "Universite Paris-Saclay, CEA, Laboratoire Matiere en Conditions Extremes",
+          "ror": "03xjwb503"
+        }
+      ],
+      "orcid": "0000-0002-2386-654X"
+    },
+    {
+      "name": "Hannah Elfner",
+      "affiliation": [
+        {
+          "name": "GSI Helmholtzzentrum fur Schwerionenforschung",
+          "ror": "02k8cbn47"
+        },
+        {
+          "name": "Frankfurt Institute for Advanced Studies",
+          "ror": "04cvxnb49"
+        },
+        {
+          "name": "Helmholtz Research Academy Hesse for FAIR (HFHF), GSI Helmholtz Center",
+          "ror": "04a31e344"
+        }
+      ],
+      "orcid": "0000-0002-6213-3613"
+    },
+    {
+      "name": "Fernando G. Gardim",
+      "affiliation": [
+        {
+          "name": "Instituto de Ciencia e Tecnologia, Universidade Federal de Alfenas",
+          "ror": "034vpja60"
+        }
+      ],
+      "orcid": "0000-0002-4838-1469"
+    },
+    {
+      "name": "Andre Veiga Giannini",
+      "affiliation": [
+        {
+          "name": "Instituto de Ciencia e Tecnologia, Universidade Federal de Alfenas",
+          "ror": "034vpja60"
+        },
+        {
+          "name": "Faculdade de Ciencias Exatas e Tecnologia, Universidade Federal da Grande Dourados",
+          "ror": "03490as77"
+        },
+        {
+          "name": "Departamento de Fısica, Universidade do Estado de Santa Catarina",
+          "ror": "041akq887"
+        }
+      ],
+      "orcid": "0000-0003-0123-6472"
+    },
+    {
+      "name": "Frederique Grassi",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica, Universidade de Sao Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0003-0932-5998"
+    },
+    {
+      "name": "Eduardo Grossi",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica, Universita di Firenze and INFN Sezione di Firenze",
+          "ror": "04jr1s763"
+        }
+      ],
+      "orcid": "0000-0003-2799-7755"
+    },
+    {
+      "name": "Jan Hämmelmann",
+      "affiliation": [
+        {
+          "name": "Frankfurt Institute for Advanced Studies",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0002-3697-366X"
+    },
+    {
+      "name": "Andreas Kirchner",
+      "affiliation": [
+        {
+          "name": "Institut fur Theoretische Physik, Universitat Heidelberg",
+          "ror": "038t36y30"
+        },
+        {
+          "name": "Department of Physics, Duke University",
+          "ror": "00py81415"
+        }
+      ],
+      "orcid": "0000-0003-0441-7682"
+    },
+    {
+      "name": "Dean Lee",
+      "affiliation": [
+        {
+          "name": "Facility for Rare Isotope Beams and Department of Physics and Astronomy, Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": "0000-0002-3630-567X"
+    },
+    {
+      "name": "Matthew Luzum",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica, Universidade de Sao Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0002-0367-7055"
+    },
+    {
+      "name": "Hadi Mehrabpour",
+      "affiliation": [
+        {
+          "name": "Center for High Energy Physics and School of Physics, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0003-3791-1302"
+    },
+    {
+      "name": "Emil Gorm Dahlbæk Nielsen",
+      "affiliation": [
+        {
+          "name": "Niels Bohr Institute, University of Copenhagen",
+          "ror": "035b05819"
+        }
+      ],
+      "orcid": "0000-0002-9394-1066"
+    },
+    {
+      "name": "Govert Nijs",
+      "affiliation": [
+        {
+          "name": "Theoretical Physics Department, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5340-3378"
+    },
+    {
+      "name": "Tamara Nikšić",
+      "affiliation": [
+        {
+          "name": "Physics Department, Faculty of Science, University of Zagreb",
+          "ror": "00mv6sv71"
+        }
+      ],
+      "orcid": "0000-0003-2681-219X"
+    },
+    {
+      "name": "Jacquelyn Noronha-Hostler",
+      "affiliation": [
+        {
+          "name": "Illinois Center for Advanced Studies of the Universe, Department of Physics, University of Illinois at Urbana-Champaign",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0003-3229-4958"
+    },
+    {
+      "name": "Jean-Yves Ollitrault",
+      "affiliation": [
+        {
+          "name": "Universite Paris Saclay, CNRS, CEA, Institut de physique theorique",
+          "ror": "058rvd314"
+        }
+      ],
+      "orcid": "0000-0001-6037-7975"
+    },
+    {
+      "name": "Takaharu Otsuka",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Tokyo",
+          "ror": "057zh3y96"
+        },
+        {
+          "name": "RIKEN Nishina Center",
+          "ror": "05tqx4s13"
+        }
+      ],
+      "orcid": "0000-0002-1593-5322"
+    },
+    {
+      "name": "Kevin P. Pala",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica, Universidade de Sao Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0002-1677-3476"
+    },
+    {
+      "name": "Udeshika C. Perera",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Mississippi State University",
+          "ror": "0432jq872"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Luis Miguel Robledo",
+      "affiliation": [
+        {
+          "name": "Departamento de Fısica Teorica and CIAFF, Universidad Autonoma de Madrid",
+          "ror": "01cby8j38"
+        }
+      ],
+      "orcid": "0000-0002-6061-1319"
+    },
+    {
+      "name": "Tomás R. Rodríguez",
+      "affiliation": [
+        {
+          "name": "Departamento de Fısica Teorica and CIAFF, Universidad Autonoma de Madrid",
+          "ror": "01cby8j38"
+        },
+        {
+          "name": "Departamento de Estructura de la Materia, Fısica Termica y Electronica and IPARCOS, Universidad Complutense de Madrid",
+          "ror": "02p0gd045"
+        },
+        {
+          "name": "Departamento de Fısica Atomica, Molecular y Nuclear, Universidad de Sevilla",
+          "ror": "03yxnpp24"
+        }
+      ],
+      "orcid": "0000-0002-3516-8239"
+    },
+    {
+      "name": "Wouter Ryssens",
+      "affiliation": [
+        {
+          "name": "Institut d’Astronomie et d’Astrophysique, Universite Libre de Bruxelles",
+          "ror": "01r9htc13"
+        }
+      ],
+      "orcid": "0000-0002-4775-4403"
+    },
+    {
+      "name": "Nils Saß",
+      "affiliation": [
+        {
+          "name": "Frankfurt Institute for Advanced Studies",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Wilke van der Schee",
+      "affiliation": [
+        {
+          "name": "Theoretical Physics Department, CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Institute for Theoretical Physics, Utrecht University",
+          "ror": "04pp8hn57"
+        },
+        {
+          "name": "Nikhef",
+          "ror": "00f9tz983"
+        }
+      ],
+      "orcid": "0000-0003-2477-6623"
+    },
+    {
+      "name": "Bjoern Schenke",
+      "affiliation": [
+        {
+          "name": "Physics Department, Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        }
+      ],
+      "orcid": "0000-0001-7908-1322"
+    },
+    {
+      "name": "Willian M. Serenone",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Duke University",
+          "ror": "00py81415"
+        },
+        {
+          "name": "Instituto de Fisica Gleb Wataghin, Universidade Estadual de Campinas",
+          "ror": "04wffgt70"
+        }
+      ],
+      "orcid": "0000-0002-9873-9713"
+    },
+    {
+      "name": "Pragya Singh",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Jyvaskyla",
+          "ror": "05n3dz165"
+        },
+        {
+          "name": "Institute of Physics, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0002-6950-9513"
+    },
+    {
+      "name": "Chun Shen",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Wayne State University",
+          "ror": "01070mq45"
+        }
+      ],
+      "orcid": "0000-0002-6677-4784"
+    },
+    {
+      "name": "Noritaka Shimizu",
+      "affiliation": [
+        {
+          "name": "Center for Computational Sciences, University of Tsukuba",
+          "ror": "02956yf07"
+        }
+      ],
+      "orcid": "0000-0003-1638-1066"
+    },
+    {
+      "name": "Huichao Song",
+      "affiliation": [
+        {
+          "name": "School of Physics, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0002-2757-7219"
+    },
+    {
+      "name": "Seyed Farid Taghavi",
+      "affiliation": [
+        {
+          "name": "TUM School of Natural Sciences, Technische Universitat Munchen",
+          "ror": "02kkvpp62"
+        }
+      ],
+      "orcid": "0000-0003-2642-5720"
+    },
+    {
+      "name": "Derek Teaney",
+      "affiliation": [
+        {
+          "name": "Center for Nuclear Theory, Department of Physics and Astronomy, Stony Brook University",
+          "ror": "05qghxh33"
+        }
+      ],
+      "orcid": "0009-0005-0651-2490"
+    },
+    {
+      "name": "Yusuke Tsunoda",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Tokyo",
+          "ror": "057zh3y96"
+        }
+      ],
+      "orcid": "0000-0002-0398-1639"
+    },
+    {
+      "name": "Kathrin Wimmer",
+      "affiliation": [
+        {
+          "name": "GSI Helmholtzzentrum fur Schwerionenforschung",
+          "ror": "02k8cbn47"
+        }
+      ],
+      "orcid": "0000-0001-8178-0405"
+    },
+    {
+      "name": "Kota Yanase",
+      "affiliation": [
+        {
+          "name": "RIKEN Nishina Center",
+          "ror": "05tqx4s13"
+        }
+      ],
+      "orcid": "0000-0002-0207-0577"
+    },
+    {
+      "name": "Chunjian Zhang",
+      "affiliation": [
+        {
+          "name": "Key Laboratory of Nuclear Physics and Ion-beam Application (MOE), and Institute of Modern Physics, Fudan University",
+          "ror": "013q1eq08"
+        },
+        {
+          "name": "Shanghai Research Center for Theoretical Nuclear Physics, NSFC, and Fudan University",
+          "ror": "013q1eq08"
+        }
+      ],
+      "orcid": "0000-0002-5425-7130"
+    },
+    {
+      "name": "Shujun Zhao",
+      "affiliation": [
+        {
+          "name": "School of Physics, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0003-1628-4768"
+    },
+    {
+      "name": "Wenbin Zhao",
+      "affiliation": [
+        {
+          "name": "Nuclear Science Division, Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        },
+        {
+          "name": "Physics Department, University of California, Berkeley",
+          "ror": "01an7q238"
+        }
+      ],
+      "orcid": "0000-0001-8324-6134"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100052__2507.01454.pdf"
+  ]
+}

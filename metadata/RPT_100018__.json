@@ -1,0 +1,134 @@
+{
+  "doi": null,
+  "title": "A Long-Baseline Atom Interferometer at CERN LHC Point 4: Implementation Study",
+  "publication_date": "2025-08-14",
+  "language": "English",
+  "abstract": "Building on the feasibility study in [1], this report supported by the Physics Beyond Colliders (PBC) Study Group describes the technical implementation of modifications to the PX46 shaft at LHC Point 4 during LS3 (June 2026 – June 2030) that would enable it to accommodate the installation and operation of a vertical long-baseline Atom Interferometer during Run 4 without affecting LHC operations. We specify in detail the necessary civil-engineering work, installation of bespoke radiation shielding, deployment of access-control systems and safety alarms, and design of a mobile elevator platform. Our comprehensive technical assessment identifies no fundamental obstacles or showstoppers to implementation. Refined cost estimates and a critical-path schedule confirm that, from formal approval, all interventions can be completed within a 1.5-year window. These preparations would ensure seamless, concurrent operation of the Atom Interferometer experiment and the HL-LHC, with all technical challenges successfully addressed through established engineering solutions.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Gianluigi Arduini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5790-5156"
+    },
+    {
+      "name": "Oliver Buchmueller",
+      "affiliation": [
+        {
+          "name": "Imperial College London",
+          "ror": "041kmwe10"
+        },
+        {
+          "name": "University of Oxford",
+          "ror": "052gg0110"
+        }
+      ],
+      "orcid": "0000-0002-3293-3759"
+    },
+    {
+      "name": "Tamara Alice Bud",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sergio Calatroni",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2769-8029"
+    },
+    {
+      "name": "Olivier Crespo-Lopez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7320-9428"
+    },
+    {
+      "name": "Arnaud Devienne",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0002-4837-3810"
+    },
+    {
+      "name": "John Ellis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "King’s College London",
+          "ror": "0220mzb33"
+        }
+      ],
+      "orcid": "0000-0002-7399-0813"
+    },
+    {
+      "name": "Timo Hakulinen",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0009-4031-4534"
+    },
+    {
+      "name": "Angelo Infantino",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7854-3502"
+    },
+    {
+      "name": "Damien Lafarge",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alexandre Pierre Marion",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100018__2508.09694.pdf"
+  ]
+}

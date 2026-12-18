@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Modelling GPU Parallelism in ROOT RDataFrame Histograms",
+  "publication_date": "2024-07-22",
+  "language": "English",
+  "abstract": "Context. CERN, housing to the Large Hadron Collider (LHC), generates petabytes of collision event data for particle physicists to analyse. ROOT, the standard framework for high-energy physics (HEP) data analyses, offers a declarative interface through RDataFrame, where histogramming is a core operation. Goal. We aim to predict the runtime performance benefits of offloading computations to the GPU, using histogramming in RDataFrame as a case study. Method. We propose an analytical modelling approach to predict the runtime of CPU and GPU implementations, employing a systematic strategy that includes microbenchmarking and code analysis. We validate our models using benchmarked runtimes on an AMD EPYC 7402P CPU and NVIDIA A4000 GPU. Results. Our findings indicate that the models accurately predict trends and performance rankings, although the CPU model tends to overestimate runtime, while the GPU model underestimates it. Consequently, our models are overly optimistic in speedup predictions. Nonetheless, the process of designing and using the model enhances our understanding of the performance bottlenecks. Conclusions. Designing an accurate performance model for runtime predictions entails a trade-off between accuracy and effort. Despite suboptimal accuracies, the modelling process facilitates a deeper understanding of performance characteristics.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Jolly Chen",
+      "affiliation": [
+        {
+          "name": "Vrije Universiteit Amsterdam",
+          "ror": "008xxew50"
+        },
+        {
+          "name": "University of Amsterdam",
+          "ror": "04dkp9463"
+        }
+      ],
+      "orcid": "0000-0003-1110-1256"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100029__MSc_Thesis_Jolly_Chen.pdf"
+  ]
+}

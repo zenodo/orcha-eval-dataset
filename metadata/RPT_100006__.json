@@ -4,6 +4,15 @@
   "publication_date": "2018",
   "language": "German",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": "2018 – Alle Rechte vorbehalten",
+  "funding": [
+    {
+      "funder_name": "Bundesministerium für Bildung und Forschung",
+      "grant_number": "01IS15016A-F"
+    }
+  ],
   "authors": [
     {
       "name": "Prof. Dr. Stefan Selke",

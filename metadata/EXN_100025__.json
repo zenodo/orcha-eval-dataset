@@ -1,0 +1,66 @@
+{
+  "doi": null,
+  "title": "First experiences with a parallel architecture testbed in the LHCb trigger system",
+  "publication_date": "2017-07-19",
+  "language": "English",
+  "abstract": "In this note, we discuss the application of new technologies, such as GPU cards, in the current LHCb trigger system. During Run 2, a node equipped with a GPU was integrated into the LHCb online monitoring system. During normal data taking, real events were sent to the node and processed by both GPU-based and CPU-based tracking algorithms. This provided a unique opportunity to test the new hardware and algorithms in the experiment's real-time environment. The note describes the algorithm developed for parallel architectures, the testbed setup, and the results compared with the official LHCb reconstruction.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Stefano Gallorini",
+      "affiliation": [
+        {
+          "name": "INFN and University of Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-0591-3023"
+    },
+    {
+      "name": "Donatella Lucchesi",
+      "affiliation": [
+        {
+          "name": "INFN and University of Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-4937-7637"
+    },
+    {
+      "name": "Alessio Gianelle",
+      "affiliation": [
+        {
+          "name": "INFN and University of Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-3586-0046"
+    },
+    {
+      "name": "Silvia Amerio",
+      "affiliation": [
+        {
+          "name": "INFN and University of Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-1220-3668"
+    },
+    {
+      "name": "Marco Corvo",
+      "affiliation": [
+        {
+          "name": "INFN and University of Ferrara",
+          "ror": "00zs3y046"
+        }
+      ],
+      "orcid": "0000-0002-2702-0699"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100025__LHCb-PUB-2017-015.pdf"
+  ]
+}

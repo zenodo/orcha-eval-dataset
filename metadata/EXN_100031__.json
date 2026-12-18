@@ -1,0 +1,70 @@
+{
+  "doi": null,
+  "title": "SLOW EXTRACTION WITH OCTUPOLES AT CERN PROTON SYNCHROTRON TO IMPROVE EXTRACTION EFFICIENCY",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "The extraction inefficiency of the slow extraction process induces radioactivity in the area surrounding the electrostatic septum. Studies at the CERN Proton Synchrotron (PS) are investigating beam loss reduction techniques to improve the efficiency of the beams provided to the experiments of the East Area. Powering octupoles distorts the transverse phase-space of the extracted beam which can be exploited to maximize the number of particles in the field region of the septum with respect to the number lost on the septum. The effect of octupoles on the separatrices near the third-order resonance is simulated with MADX-PTC tools to observe phase space folding and to predict the multipole parameters needed to minimize beam loss. Experimental studies are performed to confirm the validity of the simulation models and to quantify the net benefit of using octupoles to improve the extraction efficiency.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Rebecca Taylor",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Imperial College London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": "0009-0002-8785-4318"
+    },
+    {
+      "name": "Elena Benedetto",
+      "affiliation": [
+        {
+          "name": "SEEIIST Association",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-0510-6085"
+    },
+    {
+      "name": "Pablo Arrutia",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Matthew Fraser",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Eliott Johnson",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100031__NIMMS-Note-020_Final.pdf"
+  ]
+}

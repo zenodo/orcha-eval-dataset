@@ -1,0 +1,35 @@
+{
+  "doi": null,
+  "title": "Photon Detection at the LHCb RICH Upgrade I",
+  "publication_date": "2027-11-27",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Federica Borgato",
+      "affiliation": [
+        {
+          "name": "University and INFN Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3149-6710"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100023__Poster-2023-1118.pdf"
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "doi": null,
+  "title": "FPGA-based tracking for the CMS Level-1 trigger using the tracklet algorithm",
+  "publication_date": "2019-10-22",
+  "language": "English",
+  "abstract": "A new CMS tracker detector will be installed for operation at the High Luminosity LHC (HL-LHC). This detector comprises modules with two closely spaced parallel sensor plates and front-end ASICs capable of transmitting tracking information to the CMS Level-1 (L1) trigger at the 40 MHz beam crossing rate. The inclusion of tracking information in the L1 trigger decision will be essential for selecting events of interest efficiently at the HL-LHC. The CMS Binary Chip (CBC) has been designed to read out and correlate hits from pairs of tracker sensors, forming so-called track stubs. For the first time, a prototype irradiated module and a full-sized module, both equipped with the version 2 of the CBC, have been operated in test beam facilities. The efficiency of the stub finding logic of the modules for various angles of incidence has been studied. The ability of the modules to reject tracks with transverse momentum less than 2 GeV has been demonstrated. For modules built with irradiated sensors, no significant drop in the stub finding performance has been observed. Results from the beam tests are described in this paper.",
+  "keywords": [
+    "Trigger algorithms",
+    "Trigger concepts and systems (hardware and software)",
+    "Digital electronic circuits",
+    "Digital signal processing (DSP)",
+    "Particle tracking detectors",
+    "Pattern recognition, cluster finding, calibration and fitting methods"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. National Science Foundation",
+      "grant_number": "NSF-PHY-1607096"
+    },
+    {
+      "funder_name": "U.S. National Science Foundation",
+      "grant_number": "NSF PHY-1312842"
+    },
+    {
+      "funder_name": "U.S. National Science Foundation",
+      "grant_number": "NSF-PHY-1307256"
+    },
+    {
+      "funder_name": "U.S. National Science Foundation",
+      "grant_number": "NSF-PHY-1120138"
+    },
+    {
+      "funder_name": "U.S. Department of Energy Office of Science",
+      "grant_number": "DE-SC0011726"
+    },
+    {
+      "funder_name": "U.S. Department of Energy Office of Science",
+      "grant_number": "DE-SC0015973"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Edward Bartz",
+      "affiliation": [
+        {
+          "name": "Rutgers University",
+          "ror": "05vt9qd57"
+        }
+      ],
+      "orcid": "0000-0001-8062-3192"
+    },
+    {
+      "name": "Yuri Gershtein",
+      "affiliation": [
+        {
+          "name": "Rutgers University",
+          "ror": "05vt9qd57"
+        }
+      ],
+      "orcid": "0000-0002-4871-5449"
+    },
+    {
+      "name": "Eva Halkiadakis",
+      "affiliation": [
+        {
+          "name": "Rutgers University",
+          "ror": "05vt9qd57"
+        }
+      ],
+      "orcid": "0000-0002-3584-7856"
+    },
+    {
+      "name": "Savvas Kyriacou",
+      "affiliation": [
+        {
+          "name": "Rutgers University",
+          "ror": "05vt9qd57"
+        }
+      ],
+      "orcid": "0000-0002-9254-4368"
+    },
+    {
+      "name": "Robert Stone",
+      "affiliation": [
+        {
+          "name": "Rutgers University",
+          "ror": "05vt9qd57"
+        }
+      ],
+      "orcid": "0000-0001-6229-695X"
+    },
+    {
+      "name": "Gaelle Boudoul",
+      "affiliation": [
+        {
+          "name": "Universite de Lyon, Universite Claude Bernard Lyon 1, CNRS/IN2P3",
+          "ror": "029brtt94"
+        }
+      ],
+      "orcid": "0009-0002-9897-8439"
+    },
+    {
+      "name": "Sebastien Viret",
+      "affiliation": [
+        {
+          "name": "Universite de Lyon, Universite Claude Bernard Lyon 1, CNRS/IN2P3",
+          "ror": "029brtt94"
+        }
+      ],
+      "orcid": "0000-0002-1935-623X"
+    },
+    {
+      "name": "Rachael Elizabeth Bucci",
+      "affiliation": [
+        {
+          "name": "University of Notre Dame",
+          "ror": "04mwhg379"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Michael Hildreth",
+      "affiliation": [
+        {
+          "name": "University of Notre Dame",
+          "ror": "04mwhg379"
+        }
+      ],
+      "orcid": "0000-0002-4454-3934"
+    },
+    {
+      "name": "Kevin Lannon",
+      "affiliation": [
+        {
+          "name": "University of Notre Dame",
+          "ror": "04mwhg379"
+        }
+      ],
+      "orcid": "0000-0002-9706-0098"
+    },
+    {
+      "name": "Kaitlin Salyer",
+      "affiliation": [
+        {
+          "name": "University of Notre Dame",
+          "ror": "04mwhg379"
+        }
+      ],
+      "orcid": "0000-0002-6957-1077"
+    },
+    {
+      "name": "Patrick Shields",
+      "affiliation": [
+        {
+          "name": "University of Notre Dame",
+          "ror": "04mwhg379"
+        }
+      ],
+      "orcid": "0009-0008-6604-6948"
+    },
+    {
+      "name": "Emyr Clement",
+      "affiliation": [
+        {
+          "name": "University of Bristol",
+          "ror": "0524sp257"
+        }
+      ],
+      "orcid": "0000-0003-3412-4004"
+    },
+    {
+      "name": "Jorge Chaves",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0002-0220-9014"
+    },
+    {
+      "name": "Derek Cranshaw",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0002-7498-2129"
+    },
+    {
+      "name": "Anders Ryd",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0001-5849-1912"
+    },
+    {
+      "name": "Charles Strohman",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0009-0001-2856-1040"
+    },
+    {
+      "name": "Zhengcheng Tao",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0003-0362-8795"
+    },
+    {
+      "name": "Peter Wittich",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0002-7401-2181"
+    },
+    {
+      "name": "Margaret Zientek",
+      "affiliation": [
+        {
+          "name": "Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0002-3809-049X"
+    },
+    {
+      "name": "Shubham Dutta",
+      "affiliation": [
+        {
+          "name": "Saha Institute of Nuclear Physics",
+          "ror": "0491yz035"
+        }
+      ],
+      "orcid": "0000-0001-9650-8121"
+    },
+    {
+      "name": "Robert Glein",
+      "affiliation": [
+        {
+          "name": "University of Colorado",
+          "ror": "054spjc55"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Emily MacDonald",
+      "affiliation": [
+        {
+          "name": "University of Colorado",
+          "ror": "054spjc55"
+        }
+      ],
+      "orcid": "0000-0002-3339-1023"
+    },
+    {
+      "name": "Kevin Stenson",
+      "affiliation": [
+        {
+          "name": "University of Colorado",
+          "ror": "054spjc55"
+        }
+      ],
+      "orcid": "0000-0003-4888-205X"
+    },
+    {
+      "name": "Keith Ulmer",
+      "affiliation": [
+        {
+          "name": "University of Colorado",
+          "ror": "054spjc55"
+        }
+      ],
+      "orcid": "0000-0001-6875-9177"
+    },
+    {
+      "name": "Kristan Allan Hahn",
+      "affiliation": [
+        {
+          "name": "Northwestern University",
+          "ror": "000e0be47"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Y. Liu",
+      "affiliation": [
+        {
+          "name": "Northwestern University",
+          "ror": "000e0be47"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Kevin Sung",
+      "affiliation": [
+        {
+          "name": "Northwestern University",
+          "ror": "000e0be47"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marco Trovato",
+      "affiliation": [
+        {
+          "name": "Northwestern University",
+          "ror": "000e0be47"
+        }
+      ],
+      "orcid": "0000-0002-4099-5968"
+    },
+    {
+      "name": "Anthony Lefeld",
+      "affiliation": [
+        {
+          "name": "The Ohio State University",
+          "ror": "00rs6vg23"
+        }
+      ],
+      "orcid": "0000-0002-5814-482X"
+    },
+    {
+      "name": "Brian Winer",
+      "affiliation": [
+        {
+          "name": "The Ohio State University",
+          "ror": "00rs6vg23"
+        }
+      ],
+      "orcid": "0000-0001-9980-4698"
+    },
+    {
+      "name": "Brent Yates",
+      "affiliation": [
+        {
+          "name": "The Ohio State University",
+          "ror": "00rs6vg23"
+        }
+      ],
+      "orcid": "0000-0001-7366-1318"
+    },
+    {
+      "name": "Nicola Pozzobon",
+      "affiliation": [
+        {
+          "name": "Universita degli Studi di Padova and INFN Sezione di Padova",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0002-9674-0809"
+    },
+    {
+      "name": "Louise Skinnari",
+      "affiliation": [
+        {
+          "name": "Northeastern University",
+          "ror": "04t5xt781"
+        }
+      ],
+      "orcid": "0000-0002-2019-6755"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100033__NOTE2019_005.pdf"
+  ]
+}

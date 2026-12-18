@@ -1,0 +1,176 @@
+{
+  "doi": null,
+  "title": "Post-irradiation examination of a prototype tantalum-clad target for the Beam Dump Facility at CERN",
+  "publication_date": "2024-10-04",
+  "language": "English",
+  "abstract": "The Beam Dump Facility (BDF) is a planned new fixed-target installation in CERN’s North Area that is expected to start operating by the end of the decade. A high-energy proton beam of 400 GeV/c will be delivered in 1-s pulses of 4 × 1013 protons every 7.2 s, amounting to 4 × 1019 protons on target (PoT) per year and a resulting average thermal power deposition of 305 kW. The experiment requires high-Z and high-density target materials and involves challenging thermomechanical conditions; hence, a core made of refractory metals is proposed in conjunction with a water-cooling circuit. Since direct contact of water with the target materials—tungsten and a molybdenum-based alloy, TZM—would induce erosion and corrosion, the target blocks are clad with a tantalum alloy by means of hot isostatic pressing. To verify the reliability of the design and manufacturing process of the BDF target, a reduced-scale prototype target was manufactured and irradiated with an accumulated 2.4 × 1016 PoT in 2018. This paper presents the results and conclusions of the post-irradiation examination (PIE) conducted on this prototype BDF target 2.5 years after its operation. The PIE consisted of nondestructive and destructive testing activities, including film imaging, microscopy, metrology, ultrasonic testing, microstructural analysis, and mechanical and thermal characterization. No effects of irradiation resulting from thermally induced stresses, such as geometrical changes or cracks in the cladding material, were observed, and it was determined that the diffusion bonding between the core and cladding materials was robust. Moreover, no changes were detected in the microstructures of the bulk materials or in the mechanical properties of the core materials. In conclusion, the robustness of the target baseline design and manufacturing process was confirmed, validating its suitability for operating under the desired beam conditions. Nonetheless, observations regarding the brittleness of sintered tungsten indicate a potential area for improvement to enhance the lifetime of the BDF target. Overall, the examinations provided valuable insights into the performance of the prototype BDF target and indicated potential refinements for the future BDF target complex.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Tina Griesemer",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4945-2396"
+    },
+    {
+      "name": "Rui Franqueira Ximenes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6228-0066"
+    },
+    {
+      "name": "Gonzalo Arnau Izquierdo",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1428-0712"
+    },
+    {
+      "name": "Ignacio Aviles Santillana",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3768-8377"
+    },
+    {
+      "name": "Thomas Brehm",
+      "affiliation": [
+        {
+          "name": "Framatome",
+          "ror": "01hfye903"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Adrià Gallifa Terricabras",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8640-2673"
+    },
+    {
+      "name": "Stefan Hoell",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0003-5111-7356"
+    },
+    {
+      "name": "Richard Jacobsson",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4971-7160"
+    },
+    {
+      "name": "Marco Kaiser",
+      "affiliation": [
+        {
+          "name": "Framatome",
+          "ror": "01hfye903"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Roman Kuchar",
+      "affiliation": [
+        {
+          "name": "Framatome",
+          "ror": "01hfye903"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ana Teresa Perez Fontenla",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3440-1609"
+    },
+    {
+      "name": "Alexey Rempel",
+      "affiliation": [
+        {
+          "name": "Framatome",
+          "ror": "01hfye903"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Oscar Sacristan De Frutos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6104-0730"
+    },
+    {
+      "name": "Marcel Schienbein",
+      "affiliation": [
+        {
+          "name": "Framatome",
+          "ror": "01hfye903"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Stefano Sgobba",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4473-6058"
+    },
+    {
+      "name": "Marco Calviani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8213-8358"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100050__2410.01964.pdf"
+  ]
+}

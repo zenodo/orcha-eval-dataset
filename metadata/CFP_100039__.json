@@ -1,0 +1,116 @@
+{
+  "doi": null,
+  "title": "Performance Evaluation of Scheduling Scheme in O-RAN 5G Network using NS-3",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "The integration of Open Radio Access Network (O-RAN) principles into 5G networks introduces a paradigm shift in how radio resources are managed and optimized. O-RAN's open architecture enables the deployment of intelligent applications (xApps) that can dynamically adapt to varying network conditions and user demands. In this paper, we present radio resource scheduling schemes and show how a possible O-RAN-compliant xApp can be designed. This xApp facilitates the implementation of customized scheduling strategies tailored to meet the diverse Quality-of-Service (QoS) requirements of emerging 5G use cases, such as enhanced mobile broadband (eMBB), massive machine-type communications (mMTC), and ultra-reliable low-latency communications (URLLC). We tested the implemented scheduling schemes within an ns-3 simulation environment integrated with the O-RAN framework. The evaluation includes the implementation of the Max-Throughput (MT) scheduling policy, which prioritizes resource allocation based on optimal channel conditions, and the Proportional-Fair (PF) scheduling policy, which balances fairness with throughput, and compares them with the default Round Robin (RR) scheduler. In addition, the implemented scheduling schemes support dynamic Time Division Duplex (TDD), allowing flexible configuration of downlink (DL) and uplink (UL) switching for bidirectional transmissions, ensuring efficient resource utilization across various scenarios. The results demonstrate the effectiveness of resource allocation under the MT and PF scheduling policies. To assess the efficiency of this resource allocation, we analyzed the Modulation and Coding Scheme (MCS), the number of symbols, and the Transmission Time Intervals (TTIs) allocated per user, and compared them with the achieved throughput. The analysis revealed a consistent relationship between these factors and the observed throughput.",
+  "keywords": [
+    "5G Network",
+    "ns3-O-RAN",
+    "PF",
+    "MT",
+    "RR",
+    "resource allocation",
+    "scheduling",
+    "MCS"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "TTDF SMARTRIC6G: Smart Drift-Handling Enabler for RAN Intelligent Controllers in 6G Networks",
+      "grant_number": "TTDF/6G/422"
+    },
+    {
+      "funder_name": "European Union through SNS Joint Undertaken SEASON project",
+      "grant_number": "101096120"
+    },
+    {
+      "funder_name": "European Union - NextGenerationEU under the Italian Ministry of University and Research (MUR) National Innovation Ecosystem",
+      "grant_number": "ECS00000041 - VITALITY - CUP E13C22001060006"
+    },
+    {
+      "funder_name": "European Union under the Italian National Recovery and Resilience Plan (NRRP) of NextGenerationEU, partnership on “Telecommunications of the Future”",
+      "grant_number": "PE00000001 - program “RESTART”"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Ashit Kumar Subudhi",
+      "affiliation": [
+        {
+          "name": "Indian Institute of Technology Dharwad",
+          "ror": "0509djg30"
+        }
+      ],
+      "orcid": "0009-0001-8817-0877"
+    },
+    {
+      "name": "Alex Piccioni",
+      "affiliation": [
+        {
+          "name": "Universita Degli Studi Dell’Aquila",
+          "ror": "01j9p1r26"
+        }
+      ],
+      "orcid": "0000-0001-7202-0340"
+    },
+    {
+      "name": "Venkateswarlu Gudepu",
+      "affiliation": [
+        {
+          "name": "Indian Institute of Technology Dharwad",
+          "ror": "0509djg30"
+        }
+      ],
+      "orcid": "0000-0002-1530-8644"
+    },
+    {
+      "name": "Andrea Marotta",
+      "affiliation": [
+        {
+          "name": "Universita Degli Studi Dell’Aquila",
+          "ror": "01j9p1r26"
+        },
+        {
+          "name": "WEST Aquila S.r.l.",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-3629-5720"
+    },
+    {
+      "name": "Fabio Graziosi",
+      "affiliation": [
+        {
+          "name": "Universita Degli Studi Dell’Aquila",
+          "ror": "01j9p1r26"
+        }
+      ],
+      "orcid": "0000-0001-7808-0707"
+    },
+    {
+      "name": "R.M. Hegde",
+      "affiliation": [
+        {
+          "name": "Indian Institute of Technology Kanpur",
+          "ror": "05pjsgx75"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Koteswararao Kondepu",
+      "affiliation": [
+        {
+          "name": "Indian Institute of Technology Dharwad",
+          "ror": "0509djg30"
+        }
+      ],
+      "orcid": "0000-0003-0184-1218"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100039__Performance_Evaluation_of_Scheduling_Scheme_in_O_RAN_5G_Network_using_NS_3.pdf"
+  ]
+}

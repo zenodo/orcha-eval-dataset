@@ -4,6 +4,15 @@
   "publication_date": "2025",
   "language": "English",
   "abstract": "An SoA stores each field in its own contiguous array, in contrast to the Array of Structures (AoS) layout, where object fields are interleaved. While object-oriented designs are conceptually affine to High Energy Physics, they often map to AoS and become inefficient. Especially for heterogeneous computing, which is widely used in CMSSW, SoA layouts provide better cache locality, and coalesced GPU accesses. To support more flexible and efficient workflows, we deliver a user-friendly, portable SoA that preserves an object-oriented syntax while achieving data-oriented design efficiency",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Leonardo Beltrame",

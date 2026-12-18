@@ -1,0 +1,102 @@
+{
+  "doi": "10.1016/j.physletb.2020.135543",
+  "issn": [
+    {
+      "value": "0370-2693",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Physics Letters B",
+    "volume": "807",
+    "article_number": "135543"
+  },
+  "title": "The four-loop cusp anomalous dimension from the N=4 Sudakov form factor",
+  "publication_date": "2020-06-08",
+  "language": "Latvian",
+  "abstract": "We present an analytic derivation of the full four-loop cusp anomalous dimension of N =4 supersymmetric Yang-Mills theory from the Sudakov form factor. To extract the cusp anomalous dimension, we calculate the ϵ−2 pole of the form factor using parametric integrations of ﬁnite integrals. We provide uniformly transcendental results for the master integrals through to weight six and conﬁrm a very recent independent analytic result for the full four-loop cusp anomalous dimension of the N =4model.",
+  "keywords": null,
+  "license": "CC BY license",
+  "copyright": "2020 The Authors",
+  "funding": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)",
+      "grant_number": "396021762 - TRR 257"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "1719863"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "11822508"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "11847612"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "11935013"
+    },
+    {
+      "funder_name": "Key Research Program of Frontier Sciences of Chinese Academy of Sciences",
+      "grant_number": "QYZDB-SSW-SYS014"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Tobias Huber",
+      "affiliation": [
+        {
+          "name": "Naturwissenschaftlich-Technische Fakultät, Universität Siegen",
+          "ror": "02azyry73"
+        }
+      ],
+      "orcid": "0000-0002-3851-0116"
+    },
+    {
+      "name": "Andreas von Manteuffel",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": "0000-0003-2207-7132"
+    },
+    {
+      "name": "Erik Panzer",
+      "affiliation": [
+        {
+          "name": "All Souls College, University of Oxford",
+          "ror": "052gg0110"
+        }
+      ],
+      "orcid": "0000-0002-9897-5812"
+    },
+    {
+      "name": "Robert Schabinger",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": "0000-0001-7664-6818"
+    },
+    {
+      "name": "Gang Yang",
+      "affiliation": [
+        {
+          "name": "CAS Key Laboratory of Theoretical Physics, Institute of Theoretical Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        }
+      ],
+      "orcid": "0000-0002-5698-805X"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100037__1-s2.0-S0370269320303476-main.pdf"
+  ]
+}

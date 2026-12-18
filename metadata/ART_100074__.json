@@ -1,0 +1,103 @@
+{
+  "doi": "10.1140/epjc/s10052-018-5823-z",
+  "issn": [
+    {
+      "value": "1434-6044",
+      "type": "print"
+    },
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "78",
+    "issue": "4",
+    "article_number": "349"
+  },
+  "title": "Deflection of light by black holes and massless wormholes in massive gravity",
+  "publication_date": "2018-04-28",
+  "language": "English",
+  "abstract": "Weak gravitational lensing by black holes and wormholes in the context of massive gravity (Bebronne and Tinyakov, JHEP 0904:100, 2009) theory is studied. The particular solution examined is characterized by two integration constants, the mass M and an extra parameter S namely ‘scalar charge’. These black hole reduce to the standard Schwarzschild black hole solutions when the scalar charge is zero and the mass is positive. In addition, a parameter λ in the metric characterizes so-called ‘hair’. The geodesic equations are used to examine the behavior of the deflection angle in four relevant cases of the parameter λ. Then, by introducing a simple coordinate transformation rλ = S + v2 into the black hole metric, we were able to find a massless wormhole solution of Einstein–Rosen (ER) (Einstein and Rosen, Phys Rev 43:73, 1935) type with scalar charge S. The programme is then repeated in terms of the Gauss–Bonnet theorem in the weak field limit after a method is established to deal with the angle of deflection using different domains of integration depending on the parameter λ. In particular, we have found new analytical results corresponding to four special cases which generalize the well known deflection angles reported in the literature. Finally, we have established the time delay problem in the spacetime of black holes and wormholes, respectively.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2018",
+  "funding": [
+    {
+      "funder_name": "DST-SERB",
+      "grant_number": "EMR/2016/000193"
+    },
+    {
+      "funder_name": "CSIR",
+      "grant_number": "09/096(0863)/2016-EMR-I"
+    },
+    {
+      "funder_name": "University of KwaZulu-Natal (ACRU)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Kimet Jusufi",
+      "affiliation": [
+        {
+          "name": "Physics Department, State University of Tetovo",
+          "ror": "01e4kx996"
+        },
+        {
+          "name": "Institute of Physics, Faculty of Natural Sciences and Mathematics, Ss. Cyril and Methodius University",
+          "ror": "02wk2vx54"
+        }
+      ],
+      "orcid": "0000-0003-0527-4177"
+    },
+    {
+      "name": "Nayan Sarkar",
+      "affiliation": [
+        {
+          "name": "Department of Mathematics, Jadavpur University",
+          "ror": "02af4h012"
+        }
+      ],
+      "orcid": "0000-0002-3489-6509"
+    },
+    {
+      "name": "Farook Rahaman",
+      "affiliation": [
+        {
+          "name": "Department of Mathematics, Jadavpur University",
+          "ror": "02af4h012"
+        }
+      ],
+      "orcid": "0000-0003-4923-7079"
+    },
+    {
+      "name": "Ayan Banerjee",
+      "affiliation": [
+        {
+          "name": "Department of Mathematics, Jadavpur University",
+          "ror": "02af4h012"
+        },
+        {
+          "name": "Astrophysics and Cosmology Research Unit, University of KwaZulu Natal",
+          "ror": "04qzfn040"
+        }
+      ],
+      "orcid": "0000-0003-3422-8233"
+    },
+    {
+      "name": "Sudan Hansraj",
+      "affiliation": [
+        {
+          "name": "Astrophysics and Cosmology Research Unit, University of KwaZulu Natal",
+          "ror": "04qzfn040"
+        }
+      ],
+      "orcid": "0000-0002-8305-7015"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100074__s10052-018-5823-z.pdf"
+  ]
+}

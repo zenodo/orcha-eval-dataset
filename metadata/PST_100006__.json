@@ -16,6 +16,15 @@
   "publication_date": null,
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Gobierno de España – Ministerio de Ciencia e Innovación",
+      "grant_number": "PID2020-11035208-100"
+    }
+  ],
   "authors": [
     {
       "name": "Elvira Bernad",

@@ -1,0 +1,47 @@
+{
+  "doi": null,
+  "title": "TDPAC measurements in Bismuth Ferrite",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "Over the past decades, multiferroic materials have attracted increasing attention due to their potential for various practical applications in technology. Multiferroic materials demonstrate more than one of the main properties of ferrous in one phase, which include ferromagnetism, ferroelectricity and ferroelasticity. In the group of materials that demonstrate these characteristics, BiFeO3 (BFO) is currently the most interesting and most studied, as both its Néel and Curie temperatures are well above room temperature (TN ≈ 370 o C and TC ≈ 820 o C).[1,2] That is why in this report we present a study local magnetoelectric effect at Bi site in multiferroic bismuth ferrite (BiFeO3 or BFO) by using time differential perturbed angular correlation (TDPAC) spectroscopy. The main approach is to use the 111mCd (111Cd) probe as a tracer ion for the investigation of the Bi site. The TDPAC measurements were carried out at various temperatures (15 – 500o C) after thermal treatment at 800o C in air for 20 minutes. The resulting TDPAC spectra show the absence of magnetoelectric coupling at the site of the bismuth ion in antiferromagnetic BFO below the Néel temperature. This key investigation experimentally confirms the anti-parallel alignment of iron-spins in BFO in anti-ferromagnetic (AF) phase. The experimental results agree well with calculations based on TDPAC theory. The substitutional Bi site location of the 111mCd (111Cd) probe is confirmed using ab-initio DFT simulations.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Federal Ministry of Education and Research (BMBF)",
+      "grant_number": "05K16PGA"
+    },
+    {
+      "funder_name": "Federal Ministry of Education and Research (BMBF)",
+      "grant_number": "05K22PGA"
+    },
+    {
+      "funder_name": "Federal Ministry of Education and Research (BMBF)",
+      "grant_number": "05K22PGB"
+    },
+    {
+      "funder_name": "European Union’s Horizon Europe Framework research and innovation programme",
+      "grant_number": "101057511"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Danylo Kviatkovskyi",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Taras Shevchenko National University of Kyiv",
+          "ror": "02aaqv166"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100028__Kviatkovskyi Danylo CERN report 2023.pdf"
+  ]
+}

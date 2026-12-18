@@ -1,0 +1,27 @@
+{
+  "doi": null,
+  "title": "Study of Expected Sensitivities for ttH¯ , tbH+ and Leptoquark Production with Run-3 and HL-LHC in the 2lSS1tau Channel",
+  "subtitle": "Summer Student Project",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "Higher luminosity data at the LHC can significantly enhance the sensitivity of already discovered particles and also have the potential for discovering new particles or interactions. This study evaluates the expected sensitivity at higher luminosities for the production measurement of ttH¯, tbH+ and Leptoquarks decaying into two same-sign light leptons and one hadronically decaying tau. This analysis uses the statistical and systematic uncertainties from several analyses and scales the values to obtain expected uncertainty values for higher luminosity data. An additional study is also performed to validate the applied scaling formula.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Yaphet Weldegebriel",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0009-8518-3849"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100041__Yaphet_CERN_public_report_final.pdf"
+  ]
+}

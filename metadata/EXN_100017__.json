@@ -1,0 +1,66 @@
+{
+  "doi": null,
+  "title": "The Hyperloop Train System",
+  "publication_date": "2023-09-21",
+  "language": "English",
+  "abstract": "Hyperloop is the analysis train system for ALICE Run 3 and 4, replacing the LEGO Train System used in Run 1 and 2. It has been fully integrated with the O2 analysis framework to enable analysis on the exceptionally large data samples recorded in Run 3 and 4. While O2 allows distributed and efficient processing of the data, Hyperloop was designed to optimize the analysis process. The new train system allows task configuration integrated within the user interface and analysis shared between analysis group members. It enables fast and demanding analysis workflows to run on the Grid and on the ALICE Analysis Facilities. It also provides full archival of past configurations, changelogs and comparison tools. Hyperloop was developed using Java, JavaScript and a modern versatile framework, React, for optimizing the user experience. This document discusses the requirements, design and actual implementation of the tool, providing details on the concepts used. Hyperloop’s structure and components are presented, outlining the collection of features provided and distinctions from the LEGO Train System. An overview of the current status of the analysis in Run 3 is also presented.",
+  "keywords": null,
+  "license": null,
+  "copyright": "2023 CERN for the benefit of the ALICE Collaboration",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Armenuhi Abramyan",
+      "affiliation": [
+        {
+          "name": "A.I. Alikhanyan National Science Laboratory",
+          "ror": "00ad27c73"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Raluca Cruceru",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Costin Grigoras",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0006-9035-556X"
+    },
+    {
+      "name": "Jan Fiete Grosse-Oetringhaus",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8372-5135"
+    },
+    {
+      "name": "Raquel Quishpe",
+      "affiliation": [
+        {
+          "name": "University of Houston",
+          "ror": "048sx0r50"
+        }
+      ],
+      "orcid": "0000-0001-6862-1709"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100017__HyperloopPublicNote.pdf"
+  ]
+}

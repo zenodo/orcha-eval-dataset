@@ -1,0 +1,56 @@
+{
+  "doi": null,
+  "title": "A setup to perform X-ray irradiation tests on scintillating fibres for the SciFi project",
+  "publication_date": "2017-02-23",
+  "language": "English",
+  "abstract": "An X-ray setup has been installed at CERN. The setup serves quality assurance purposes related to the acceptance of 110,000 km of scintillating plastic fibres for the LHCb SciFi detector. It is intended to monitor the relative radiation response of different fibre batches. The dose rate absorbed by the fibre under test can be adjusted by varying the X-ray tube settings and by adding aluminium filters of different thicknesses. When operating the X-ray tube without filters at a high voltage of 40 kV and an anode current of 30 mA, the dose rate is about 23 Gy/min. The maximum dose of approximately 35 kGy expected in the SciFi Tracker can therefore be reached in about one day.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Laura Gavardi",
+      "affiliation": [
+        {
+          "name": "Fakultat Physik, Technische Universitat Dortmund",
+          "ror": "01k97gp34"
+        }
+      ],
+      "orcid": "0000-0003-1137-9688"
+    },
+    {
+      "name": "Ana Barbara Cavalcante",
+      "affiliation": [
+        {
+          "name": "Centro Brasileiro de Pesquisas Fısicas (CBPF)",
+          "ror": "02wnmk332"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Christian Joram",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6018-6001"
+    },
+    {
+      "name": "Robert Kristic",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100023__LHCb-PUB-2017-008.pdf"
+  ]
+}

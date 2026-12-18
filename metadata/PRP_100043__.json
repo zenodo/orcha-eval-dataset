@@ -1,0 +1,226 @@
+{
+  "doi": null,
+  "title": "The CLIC project",
+  "publication_date": "2022-04-19",
+  "language": "English",
+  "abstract": "The Compact Linear Collider (CLIC) is a multi-TeV high-luminosity linear e+e − collider under development by the CLIC accelerator collaboration, hosted by CERN. The CLIC accelerator has been optimised for three energy stages at centre-of-mass energies 380 GeV, 1.5 TeV and 3 TeV [1]. CLIC uses a novel two-beam acceleration technique, with normal-conducting accelerating structures operating in the range of 70 MV/m to 100 MV/m. The report describes recent achievements in accelerator design, technology development, system tests and beam tests. Large-scale CLIC-specific beam tests have taken place, for example, at the CLIC Test Facility CTF3 at CERN [2], at the Accelerator Test Facility ATF2 at KEK [3, 4], at the FACET facility at SLAC [5] and at the FERMI facility in Trieste [6]. Crucial experience also emanates from the expanding field of Free Electron Laser (FEL) linacs and recent-generation light sources. Together, they demonstrate that all implications of the CLIC design parameters are well understood and reproducible in beam tests and prove that the CLIC performance goals are realistic. An alternative CLIC scenario for the first stage, where the accelerating structures are powered by X-band klystrons, is also under study. The implementation of CLIC near CERN has been investigated. Focusing on a staged approach starting at 380 GeV, this includes civil engineering aspects, electrical networks, cooling and ventilation, installation scheduling, transport, and safety aspects. All CLIC studies have put emphasis on optimising cost and energy efficiency, and the resulting power and cost estimates are reported. The report follows very closely the accelerator project description in the CLIC Summary Report for the European Particle Physics Strategy update 2018-19 [7]. Detailed studies of the physics potential and detector for CLIC, and R&D on detector technologies, have been carried out by the CLIC detector and physics (CLICdp) collaboration. CLIC provides excellent sensitivity to Beyond Standard Model physics, through direct searches and via a broad set of precision measurements of Standard Model processes, particularly in the Higgs and top-quark sectors. The physics potential at the three energy stages has been explored in detail [8, 9, 10, 11] and presented in submissions to the European Strategy Update process.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Olivier Brunner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Philip Burrows",
+      "affiliation": [
+        {
+          "name": "John Adams Institute, University of Oxford",
+          "ror": "00wgpgb78"
+        }
+      ],
+      "orcid": "0000-0002-4518-526X"
+    },
+    {
+      "name": "Sergio Calatroni",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2769-8029"
+    },
+    {
+      "name": "Nuria Catalan Lasheras",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7089-8854"
+    },
+    {
+      "name": "Roberto Corsini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0934-8199"
+    },
+    {
+      "name": "Gerardo D'Auria",
+      "affiliation": [
+        {
+          "name": "Elettra Sincrotrone Trieste",
+          "ror": "01c3rrh15"
+        }
+      ],
+      "orcid": "0000-0003-0946-2298"
+    },
+    {
+      "name": "Steffen Doebert",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8053-2466"
+    },
+    {
+      "name": "Angeles Faus-Golfe",
+      "affiliation": [
+        {
+          "name": "IJCLab, Orsay",
+          "ror": "03gc1p724"
+        }
+      ],
+      "orcid": "0000-0003-1033-6969"
+    },
+    {
+      "name": "Alexej Grudiev",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9759-2572"
+    },
+    {
+      "name": "Andrea Latina",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0256-418X"
+    },
+    {
+      "name": "Thibault Lefevre",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gerard Mcmonagle",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4893-4043"
+    },
+    {
+      "name": "John Andrew Osborne",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Yannis Papaphilippou",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2649-6708"
+    },
+    {
+      "name": "Aidan Robson",
+      "affiliation": [
+        {
+          "name": "University of Glasgow",
+          "ror": "00vtgdb53"
+        }
+      ],
+      "orcid": "0000-0002-1659-8284"
+    },
+    {
+      "name": "Cristian Rossi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5716-1401"
+    },
+    {
+      "name": "Roger Ruber",
+      "affiliation": [
+        {
+          "name": "Uppsala University",
+          "ror": "048a87296"
+        }
+      ],
+      "orcid": "0000-0002-0674-5543"
+    },
+    {
+      "name": "Daniel Schulte",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5114-9759"
+    },
+    {
+      "name": "Steinar Stapnes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0254-8198"
+    },
+    {
+      "name": "Igor Syratchev",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7938-8607"
+    },
+    {
+      "name": "Walter Wuensch",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7378-5345"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100043__2203.09186.pdf"
+  ]
+}

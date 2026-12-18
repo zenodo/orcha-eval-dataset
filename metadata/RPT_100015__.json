@@ -1,0 +1,420 @@
+{
+  "doi": "10.23731/CYRM-2025-003",
+  "title": "Status and challenges of Nb3Sn accelerator magnets at CERN: Lessons learned from ITER to HL-LHC",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "The High-Luminosity Large Hadron Collider (HL-LHC) project at CERN has offered the opportunity to promote and develop various types of enabling accelerator technologies, such as MgB2 superconducting links for cold powering and Nb3Sn accelerator magnets for the interaction regions where the two high-luminosity experimental areas of the machine are located. A prototype superconducting link system has been successfully tested in the second quarter of 2024 and series production is now ongoing. The Nb3Sn magnet development has encountered some difficulties characterized by performance limitation or degradation, which have now been overcome. We report on the status and challenges of HL-LHC Nb3Sn accelerator magnets at CERN, with a primary focus on the root-cause analyses and recovery actions implemented for the 11 T dipole magnet program and for the final-focusing quadrupole magnet program. The symptoms have similarities with those encountered over a decade ago on the Nb3Sn Cable-in-Conduit conductors for the magnets of the International Thermonuclear Experimental Reactor (ITER), and the methodology to address them was inspired by that developed to resolve the ITER crisis. Thanks to the successful efforts of ITER and HL-LHC, Nb3Sn has been demonstrated to be a viable technology for fusion and accelerator magnet applications and is now reaching maturity.",
+  "keywords": [
+    "Low temperature superconductors",
+    "Nb3Sn",
+    "accelerator magnets",
+    "fusion magnets",
+    "ITER",
+    "LHC",
+    "HL-LHC",
+    "electrical design criterion at cryogenic temperature",
+    "post-mortem analysis",
+    "metallography",
+    "finite element simulation"
+  ],
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2025",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Arnaud Devred",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5753-1580"
+    },
+    {
+      "name": "Carmen Abad Cabrera",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "IMI plc",
+          "ror": null
+        }
+      ],
+      "orcid": "0009-0007-4565-8796"
+    },
+    {
+      "name": "Ignacio Aviles Santillana",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3768-8377"
+    },
+    {
+      "name": "Jerome Axensalva",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0289-8112"
+    },
+    {
+      "name": "Hugo Bajas",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "GSI Helmholtz Centre for Heavy Ion Research",
+          "ror": "02k8cbn47"
+        }
+      ],
+      "orcid": "0000-0003-4871-4750"
+    },
+    {
+      "name": "Mateusz Bednarek",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9551-7720"
+    },
+    {
+      "name": "Alessandro Bertarelli",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3953-220X"
+    },
+    {
+      "name": "Nicolas Bourcey",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9103-1264"
+    },
+    {
+      "name": "Mickaël Crouvizier",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0113-6757"
+    },
+    {
+      "name": "Délio Ramos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2774-4160"
+    },
+    {
+      "name": "Jose Ferradas Troitino",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7874-9722"
+    },
+    {
+      "name": "Lucio Fiscarelli",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9845-7820"
+    },
+    {
+      "name": "Jerome Fleiter",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2659-6351"
+    },
+    {
+      "name": "Cedric Garion",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3147-9128"
+    },
+    {
+      "name": "Emma Gautheron",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5973-2925"
+    },
+    {
+      "name": "Simon C Hopkins",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0245-8627"
+    },
+    {
+      "name": "Jose Miguel Jimenez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3613-4724"
+    },
+    {
+      "name": "David Larbalestier",
+      "affiliation": [
+        {
+          "name": "National High Magnetic Field Laboratory",
+          "ror": "03s53g630"
+        }
+      ],
+      "orcid": "0000-0001-7098-7208"
+    },
+    {
+      "name": "Jong-Phil Lee",
+      "affiliation": [
+        {
+          "name": "National High Magnetic Field Laboratory",
+          "ror": "03s53g630"
+        }
+      ],
+      "orcid": "0000-0003-2668-3009"
+    },
+    {
+      "name": "Nicholas Lusa",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9710-6220"
+    },
+    {
+      "name": "Franco Mangiarotti",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8299-0711"
+    },
+    {
+      "name": "Alice Moros",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Maria Concetta Morrone",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Diego Perini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0000-5893-3688"
+    },
+    {
+      "name": "Roland Piccin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-0151-835X"
+    },
+    {
+      "name": "Herve Prin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0002-6001-7755"
+    },
+    {
+      "name": "Rosario Principe",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5558-3616"
+    },
+    {
+      "name": "Felix Rodriguez Mateos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Piotr Rogacki",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2040-593X"
+    },
+    {
+      "name": "José Luis Rudeiros Fernández",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0003-3725-5325"
+    },
+    {
+      "name": "Stephan Russenschuck",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3370-7419"
+    },
+    {
+      "name": "Frederic Savary",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7703-6840"
+    },
+    {
+      "name": "Christian Scheuerlein",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8512-7187"
+    },
+    {
+      "name": "Stefano Sgobba",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4473-6058"
+    },
+    {
+      "name": "Giancarlo Spigo",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4183-2594"
+    },
+    {
+      "name": "E. Takala",
+      "affiliation": [
+        {
+          "name": "IQM",
+          "ror": "0203dhb90"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gianluca Vernassa",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1662-2472"
+    },
+    {
+      "name": "Gerard Willering",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0514-7488"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100015__181-191-PB.pdf"
+  ]
+}

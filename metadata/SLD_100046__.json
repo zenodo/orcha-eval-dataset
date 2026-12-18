@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Data parallelism in MadGraph: hardware acceleration with GPUs and SIMD CPUs",
+  "publication_date": "2025-06-06",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Daniele Massaro",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1013-3953"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100046__Massaro_TALK_Durham_HPC_Days_2025.pdf"
+  ]
+}

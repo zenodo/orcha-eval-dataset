@@ -1,0 +1,109 @@
+{
+  "doi": "10.1103/PhysRevD.111.063045",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "111",
+    "issue": "6",
+    "article_number": "063045"
+  },
+  "title": "Uncertainties in tellurium-based dark matter searches stemming from nuclear structure uncertainties",
+  "publication_date": "2025-03-17",
+  "language": "English",
+  "abstract": "Using tellurium dioxide as a target, we calculate uncertainties on 90% upper confidence limits of Galilean effective field theory (Galilean EFT) couplings to a weakly interacting massive particle (WIMP) dark matter candidate due to uncertainties in nuclear shell models. We find that these uncertainties in naturally occurring tellurium isotopes are comparable across the different Galilean EFT couplings to uncertainties in xenon, with some reaching over 100%. We also consider the effect these nuclear uncertainties have on estimates of the annual modulation of dark matter from these searches, finding that the uncertainties in the modulation amplitude are proportional to the nonmodulating upper confidence limit uncertainties. We also show that the determination of the modulation phase is insensitive to changes in the nuclear model for a given isotope.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S.Department of Energy, Office of Science, Office of High Energy Physics",
+      "grant_number": "DE-SC0019465"
+    },
+    {
+      "funder_name": "NSF Award",
+      "grant_number": "PHY-2411495"
+    },
+    {
+      "funder_name": "Packard Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Johns Hopkins University",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Daniel Heimsoth",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Wisconsin-Madison",
+          "ror": "01y2jtd41"
+        }
+      ],
+      "orcid": "0000-0002-5110-1704"
+    },
+    {
+      "name": "Rebecca Kowalski",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The Johns Hopkins University",
+          "ror": "00za53h95"
+        }
+      ],
+      "orcid": "0000-0001-6551-3948"
+    },
+    {
+      "name": "Danielle H. Speller",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The Johns Hopkins University",
+          "ror": "00za53h95"
+        }
+      ],
+      "orcid": "0000-0002-5745-2820"
+    },
+    {
+      "name": "Calvin Johnson",
+      "affiliation": [
+        {
+          "name": "Department of Physics, San Diego State University",
+          "ror": "0264fdx42"
+        }
+      ],
+      "orcid": "0000-0003-1059-7384"
+    },
+    {
+      "name": "A.B. Balantekin",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Wisconsin-Madison",
+          "ror": "01y2jtd41"
+        }
+      ],
+      "orcid": "0000-0002-2999-0111"
+    },
+    {
+      "name": "Susan Coppersmith",
+      "affiliation": [
+        {
+          "name": "School of Physics, The University of New South Wales, Sydney",
+          "ror": "03r8z3t63"
+        }
+      ],
+      "orcid": "0000-0002-5630-4893"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100059__PhysRevD.111.063045.pdf"
+  ]
+}

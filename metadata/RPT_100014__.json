@@ -1,9 +1,66 @@
 {
-  "doi": " 10.5281/zenodo.21074847",
+  "doi": "10.5281/zenodo.21074847",
   "title": "The Sustainable and TrAnsparent Research data (STAR) study: Final report",
   "publication_date": "2026-07-01",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "University of Bristol",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Kings College London",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Keele University",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Leeds",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Leicester",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Manchester",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Oxford Brookes University",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Portsmouth",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Reading",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Sheffield",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Southampton",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Sussex",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University College London",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Jessica R. Wheeler",

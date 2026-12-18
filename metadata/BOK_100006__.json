@@ -4,6 +4,10 @@
   "publication_date": "1970",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": "non-commercial use",
+  "copyright": "CERN",
+  "funding": null,
   "authors": [
     {
       "name": "Hartmut Grote",

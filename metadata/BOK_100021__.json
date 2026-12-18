@@ -1,0 +1,42 @@
+{
+  "doi": "10.1007/978-3-032-00022-4",
+  "issn": [
+    {
+      "value": "2191-5423",
+      "type": "print"
+    },
+    {
+      "value": "2191-5431",
+      "type": "electronic"
+    }
+  ],
+  "title": "Lectures on Generalized Global Symmetries",
+  "subtitle": "Principles and Applications",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Editor(s) (if applicable) and The Author(s) 2025",
+  "funding": [
+    {
+      "funder_name": "UK Research and Innovation",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Nabil Iqbal",
+      "affiliation": [
+        {
+          "name": "Department of Mathematical Sciences Durham University",
+          "ror": "01v29qb04"
+        }
+      ],
+      "orcid": "0000-0003-2343-2554"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100021__978-3-032-00022-4.pdf"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "doi": null,
+  "title": "The Lattice-Continuum Correspondence in the Ising Model",
+  "publication_date": "2020-02-02",
+  "language": "English",
+  "abstract": "Starting from the operator algebra of the (1+1)D Ising model on a spatial lattice, this paper explicitly constructs a subalgebra of smooth operators that are natural candidates for continuum ﬁelds in the scaling limit. At the critical value of the transverse ﬁeld, these smooth operators are analytically shown to reproduce the operator product expansions found in the Ising conformal ﬁeld theory.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Simons Foundation through It from Qubit: Simons Collaboration on Quantum Fields, Gravity, and Information",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Department of Energy Office of High-Energy Physics",
+      "grant_number": "DE-SC0009987"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Djordje Radicevic",
+      "affiliation": [
+        {
+          "name": "Martin Fisher School of Physics, Brandeis University",
+          "ror": "05abbep66"
+        }
+      ],
+      "orcid": "0000-0002-9321-5347"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100032__1912.13462v2.pdf"
+  ]
+}

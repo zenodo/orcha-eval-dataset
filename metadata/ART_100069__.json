@@ -1,0 +1,113 @@
+{
+  "doi": "10.1103/b7hv-3h2p",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "112",
+    "issue": "8",
+    "article_number": "L081309"
+  },
+  "title": "Cosmological signatures of neutrino seesaw mechanism",
+  "publication_date": "2025-10-31",
+  "language": "English",
+  "abstract": "The tiny neutrino masses are most naturally explained by seesaw mechanism through singlet righthanded neutrinos, which can further explain the matter-antimatter asymmetry in the Universe. In this work, we propose a new approach to study cosmological signatures of neutrino seesaw through the interaction between inflaton and right-handed neutrinos, which respects the shift symmetry. In our framework, after inflation the inflaton predominantly decays into right-handed neutrinos and its decay rate is modulated by the fluctuations of the Higgs field, which act as the source of curvature perturbations. This gives a new realization of Higgs modulated reheating, and it produces primordial non-Gaussian signatures that can be measured by the forthcoming large-scale structure surveys. We demonstrate, for the first time, that the measurements of non-Gaussianity by these surveys can probe the neutrino seesaw scale and have the potential to constrain a large portion of the seesaw parameter space, opening up a new window for directly testing the high-scale seesaw mechanism.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12175136"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12435005"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "11835005"
+    },
+    {
+      "funder_name": "Shenzhen Science and Technology Program",
+      "grant_number": "JCYJ20240813150911015"
+    },
+    {
+      "funder_name": "Sun Yat-Sen University Science Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Fundamental Research Funds for the Central Universities at Sun Yat-sen University",
+      "grant_number": "24qnpy117"
+    },
+    {
+      "funder_name": "National Key R&D Program of China",
+      "grant_number": "2023YFA1606100"
+    },
+    {
+      "funder_name": "Key Laboratory of Particle Astrophysics and Cosmology (MOE) of Shanghai Jiao Tong University",
+      "grant_number": null
+    },
+    {
+      "funder_name": "State Key Laboratory of Dark Matter Physics at Shanghai Jiao Tong University",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Chengcheng Han",
+      "affiliation": [
+        {
+          "name": "School of Physics, Sun Yat-Sen University and Asia Pacific Center for Theoretical Physics",
+          "ror": "0064kty71"
+        }
+      ],
+      "orcid": "0000-0001-5362-7702"
+    },
+    {
+      "name": "Hong-Jian He",
+      "affiliation": [
+        {
+          "name": "Tsung-Dao Lee Institute and School of Physics and Astronomy, Key Laboratory for Particle Astrophysics and Cosmology, Shanghai Key Laboratory for Particle Physics and Cosmology, Shanghai Jiao Tong University",
+          "ror": "0220qvk04"
+        },
+        {
+          "name": "Department of Physics, Tsinghua University: Center for High Energy Physics, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0002-8960-3638"
+    },
+    {
+      "name": "Linghao Song",
+      "affiliation": [
+        {
+          "name": "Tsung-Dao Lee Institute and School of Physics and Astronomy, Key Laboratory for Particle Astrophysics and Cosmology, Shanghai Key Laboratory for Particle Physics and Cosmology, Shanghai Jiao Tong University",
+          "ror": "0220qvk04"
+        }
+      ],
+      "orcid": "0009-0003-2275-8867"
+    },
+    {
+      "name": "Jingtao You",
+      "affiliation": [
+        {
+          "name": "Tsung-Dao Lee Institute and School of Physics and Astronomy, Key Laboratory for Particle Astrophysics and Cosmology, Shanghai Key Laboratory for Particle Physics and Cosmology, Shanghai Jiao Tong University",
+          "ror": "0220qvk04"
+        }
+      ],
+      "orcid": "0000-0001-7800-937X"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100069__b7hv-3h2p.pdf"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "doi": "10.1103/PhysRevD.101.095029",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "101",
+    "issue": "9",
+    "article_number": "095029"
+  },
+  "title": "Neutrino nonstandard interactions via light scalars in the Earth, Sun, supernovae, and the early Universe",
+  "publication_date": "2020-05-21",
+  "language": "English",
+  "abstract": "Nonstandard interactions (NSI) of neutrinos with matter mediated by a scalar field would induce medium-dependent neutrino masses which can modify oscillation probabilities. Generating observable effects requires an ultralight scalar mediator. We derive general expressions for the scalar NSI using techniques of quantum field theory at finite density and temperature, including the long-range force effects, and discuss various limiting cases applicable to the neutrino propagation in different media, such as the Earth, Sun, supernovae and early Universe. We also analyze various terrestrial and space-based experimental constraints, as well as astrophysical and cosmological constraints on these NSI parameters, applicable to either Dirac or Majorana neutrinos. By combining all these constraints, we show that observable scalar NSI effects, although precluded in terrestrial experiments, are still possible in future solar and supernovae neutrino data, and in cosmological observations such as cosmic microwave background and big bang nucleosynthesis data.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy Grants",
+      "grant_number": "DE-SC 0016013"
+    },
+    {
+      "funder_name": "U.S. Department of Energy Grants",
+      "grant_number": "DESC0017987"
+    },
+    {
+      "funder_name": "Neutrino Theory Network Program",
+      "grant_number": "DE-AC02-07CH11359"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Kaladi Babu",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Oklahoma State University",
+          "ror": "01g9vbr38"
+        }
+      ],
+      "orcid": "0000-0001-6147-5155"
+    },
+    {
+      "name": "Garv Chauhan",
+      "affiliation": [
+        {
+          "name": "Department of Physics and McDonnell Center for the Space Sciences, Washington University",
+          "ror": "01yc7t268"
+        },
+        {
+          "name": "Department of Physics, Oklahoma State University",
+          "ror": "01g9vbr38"
+        }
+      ],
+      "orcid": "0000-0002-8129-8034"
+    },
+    {
+      "name": "Bhupal Dev",
+      "affiliation": [
+        {
+          "name": "Department of Physics and McDonnell Center for the Space Sciences, Washington University",
+          "ror": "01g9vbr38"
+        }
+      ],
+      "orcid": "0000-0003-4655-2866"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100058__PhysRevD.101.095029.pdf"
+  ]
+}

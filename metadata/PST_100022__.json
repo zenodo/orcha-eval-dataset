@@ -1,0 +1,39 @@
+{
+  "doi": null,
+  "title": "Charged Hadron Identification at LHCb: Early Performance with Run 3 Data",
+  "publication_date": "2023-11-27",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shinichi Okamura",
+      "affiliation": [
+        {
+          "name": "INFN Ferrara",
+          "ror": "00zs3y046"
+        },
+        {
+          "name": "University of Ferrara",
+          "ror": "041zkgm14"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1229-3093"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100022__Poster-2023-1117.pdf"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "doi": "10.1140/epjc/s10052-009-1040-0",
+  "issn": [
+    {
+      "value": "1434-6044",
+      "type": "print"
+    },
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "62",
+    "issue": "2",
+    "pages": "281-292"
+  },
+  "title": "Trigger and reconstruction for heavy long-lived charged particles with the ATLAS detector",
+  "publication_date": "2009-05-14",
+  "language": "English",
+  "abstract": "Long lived charged particles are predicted by many models of physics beyond the standard model (SM). The common signature of such models is a heavy long-lived charged particle with velocity smaller than the speed of light, β < 1. This unique signature makes the search for it model independent. This paper presents methods we developed as part of the ATLAS trigger and reconstruction chain for identifying slow particles and measuring their mass. The efficacy of these methods is demonstrated using two models that are different in every aspect except for the existence of long lived charged particles; a GMSB model that includes sleptons with a mass of 100 GeV, and R-Hadrons with a mass of 300 GeV produced in a split SUSY model.",
+  "keywords": null,
+  "license": null,
+  "copyright": "Springer-Verlag / Società Italiana di Fisica 2009",
+  "funding": [
+    {
+      "funder_name": "Israel Science Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "German-Israel Foundation for Scientific Research & Development",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shlomit Tarem",
+      "affiliation": [
+        {
+          "name": "Faculty of Physics, Technion, Israel Institute of Technology",
+          "ror": "03qryx823"
+        }
+      ],
+      "orcid": "0000-0002-9296-7272"
+    },
+    {
+      "name": "Shikma Bressler",
+      "affiliation": [
+        {
+          "name": "Faculty of Physics, Technion, Israel Institute of Technology",
+          "ror": "03qryx823"
+        }
+      ],
+      "orcid": "0000-0003-4194-2734"
+    },
+    {
+      "name": "Hiroshi Nomoto",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Tokyo",
+          "ror": "057zh3y96"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alessandro Di Mattia",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": "0000-0002-9964-015X"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100073__s10052-009-1040-0.pdf"
+  ]
+}

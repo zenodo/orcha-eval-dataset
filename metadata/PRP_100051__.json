@@ -1,0 +1,106 @@
+{
+  "doi": null,
+  "title": "QUANTUM DIFFUSION MODEL FOR QUARK AND GLUON JET GENERATION",
+  "publication_date": "2024-12-31",
+  "language": "English",
+  "abstract": "Diffusion models have demonstrated remarkable success in image generation, but they are computationally intensive and time-consuming to train. In this paper, we introduce a novel diffusion model that benefits from quantum computing techniques in order to mitigate computational challenges and enhance generative performance within high energy physics data. The fully quantum diffusion model replaces Gaussian noise with random unitary matrices in the forward process and incorporates a variational quantum circuit within the U-Net in the denoising architecture. We run evaluations on the structurally complex quark and gluon jets dataset from the Large Hadron Collider. The results demonstrate that the fully quantum and hybrid models are competitive with a similar classical model for jet generation, highlighting the potential of using quantum techniques for machine learning problems.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Mariia Baidachna",
+      "affiliation": [
+        {
+          "name": "University of Glasgow",
+          "ror": "00vtgdb53"
+        }
+      ],
+      "orcid": "0009-0005-7705-8520"
+    },
+    {
+      "name": "Rey Guadarrama",
+      "affiliation": [
+        {
+          "name": "Benemérita Universidad Autónoma de Puebla",
+          "ror": "03p2z7827"
+        }
+      ],
+      "orcid": "0009-0003-8670-506X"
+    },
+    {
+      "name": "Gopal Ramesh Dahale",
+      "affiliation": [
+        {
+          "name": "EPFL",
+          "ror": "02s376052"
+        }
+      ],
+      "orcid": "0009-0005-8116-1950"
+    },
+    {
+      "name": "Tom Magorsch",
+      "affiliation": [
+        {
+          "name": "Technische Universität Dortmund",
+          "ror": "01k97gp34"
+        }
+      ],
+      "orcid": "0000-0003-3890-0066"
+    },
+    {
+      "name": "Maria Isabel Pedraza Morales",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2669-4659"
+    },
+    {
+      "name": "Konstantin Matchev",
+      "affiliation": [
+        {
+          "name": "University of Florida",
+          "ror": "02y3ad647"
+        }
+      ],
+      "orcid": "0000-0003-4182-9096"
+    },
+    {
+      "name": "Katia Matcheva",
+      "affiliation": [
+        {
+          "name": "University of Florida",
+          "ror": "02y3ad647"
+        }
+      ],
+      "orcid": "0000-0003-3074-998X"
+    },
+    {
+      "name": "Kyoungchul Kong",
+      "affiliation": [
+        {
+          "name": "University of Kansas",
+          "ror": "001tmjg57"
+        }
+      ],
+      "orcid": "0000-0003-4515-7303"
+    },
+    {
+      "name": "Sergei Gleyzer",
+      "affiliation": [
+        {
+          "name": "University of Alabama",
+          "ror": "03xrrjk67"
+        }
+      ],
+      "orcid": "0000-0002-6222-8102"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100051__2412.21082v1.pdf"
+  ]
+}

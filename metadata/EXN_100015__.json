@@ -1,0 +1,116 @@
+{
+  "doi": null,
+  "title": "Conceptual design study for a dedicated low-energy diagnostics line at Linac3",
+  "publication_date": "2023-12-18",
+  "language": "English",
+  "abstract": "A low-energy diagnostics upgrade of Linac3 has been studied in the last couple of years to allow a more precise characterization of the beam properties at extraction from the source, currently impeded by a complete lack of measuring devices in the first ~6 m of the accelerator layout. Due to space tightness constraints, the solution explored consists of a dedicated beam diagnostics line, branching off the main lattice through a 90o spectrometer magnet. Through a choice of pulse-to-pulse functionality, this solution would also allow permanent logging in operation and the implementation of feedback loops that could help achieve better source performance stability. This note details the design and beam dynamics performance of this line, and it provides a preliminary assessment on feasibility and costing.",
+  "keywords": [
+    "ions",
+    "diagnostics",
+    "Linac3",
+    "low-energy"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Conacyt",
+      "grant_number": "CF-2019/2042"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Giulia Bellodi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6036-9702"
+    },
+    {
+      "name": "Dominique Bodart",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jean-Marc Cravero",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2173-4279"
+    },
+    {
+      "name": "Jone Etxebarria Erdoiza",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0002-3817-210X"
+    },
+    {
+      "name": "Detlef Küchler",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1067-4602"
+    },
+    {
+      "name": "Edgar Mahner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7547-7810"
+    },
+    {
+      "name": "Federico Roncarolo",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-6313-073X"
+    },
+    {
+      "name": "Richard Scrivens",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Cristhian Alfonso Valerio Lizarraga",
+      "affiliation": [
+        {
+          "name": "Universidad Autonoma de Sinaloa",
+          "ror": "05g1mh260"
+        }
+      ],
+      "orcid": "0000-0002-1316-3576"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100015__CERN-ACC-Note-2023-0023.pdf"
+  ]
+}

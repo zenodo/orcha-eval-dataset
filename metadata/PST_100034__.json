@@ -1,0 +1,62 @@
+{
+  "doi": null,
+  "title": "Enhancing the L0 Muon Trigger: project goals and needs",
+  "subtitle": "SMARTHEP Edge Machine Learning school (23-27 Sept 2024, CERN)",
+  "publication_date": "2024",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers project",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Oliver Kortner",
+      "affiliation": [
+        {
+          "name": "MPI",
+          "ror": "0079jjr10"
+        }
+      ],
+      "orcid": "0000-0003-0352-3096"
+    },
+    {
+      "name": "Verena Ingrid Martinez Outschoorn",
+      "affiliation": [
+        {
+          "name": "UMass Amherst",
+          "ror": "0072zz521"
+        }
+      ],
+      "orcid": "0000-0001-7102-6388"
+    },
+    {
+      "name": "Maria Carnesale",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3570-7332"
+    },
+    {
+      "name": "Rimsky Rojas",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6888-9462"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100034__SMARTHEP_poster.pdf"
+  ]
+}

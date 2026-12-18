@@ -1,16 +1,21 @@
 {
   "doi": "10.5281/zenodo.14848459",
-  "titles": [
-    {
-      "japanese_title": "江蘇・安徽兩省における親族稱謂形式の地理的分布と古稱謂體系の再構(修訂版)"
-    },
-    {
-      "english_title": "The Geographical Distribution of Kinship terms in Jiangsu (江蘇) and Anhui(安徽) Provinces－a Reconstruction of the Proto Kinship Terms System (Revised edition )"
-    }
-  ],
+  "title": "江蘇・安徽兩省における親族稱謂形式の地理的分布と古稱謂體系の再構(修訂版)",
+  "title_english": "The Geographical Distribution of Kinship terms in Jiangsu (江蘇) and Anhui(安徽) Provinces－a Reconstruction of the Proto Kinship Terms System (Revised edition )",
   "publication_date": "1988",
   "language": "Japanese",
   "abstract": null,
+  "keywords": [
+    "親屬稱謂系統的類型",
+    "“江淮型”",
+    "歷時演變",
+    "所指轉移",
+    "詞源",
+    "方言接觸"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Ray Iwata",

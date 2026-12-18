@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Development of a real-time tracking device for the LHCb Upgrade 1b",
+  "publication_date": "2017-12-13",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Federico Lazzari",
+      "affiliation": [
+        {
+          "name": "Università di Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0002-3151-3453"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100014__CERN-THESIS-2017-442.pdf"
+  ]
+}

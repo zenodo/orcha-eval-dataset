@@ -1,0 +1,289 @@
+{
+  "doi": "10.1140/epjc/s10052-026-15654-8",
+  "issn": [
+    {
+      "value": "1434-6052",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "The European Physical Journal C",
+    "volume": "86",
+    "issue": "5",
+    "article_number": "554"
+  },
+  "title": "Music: a multi-purpose detector concept for physics at the 10 TeV muon collider",
+  "publication_date": "2026-05-20",
+  "language": "English",
+  "abstract": "This work presents a proof of concept for MUSIC, a multi-purpose detector conceived for high-precision and ultra-high-energy physics studies in the challenging environment of √s = 10 TeV muon–antimuon collisions. The detector features a central tracking system, electromagnetic and hadronic calorimeters, and dedicated muon detectors. This paper outlines the main design elements of each subdetector, with an emphasis on the effects of machine-induced backgrounds and the reconstruction strategies employed for key physics objects. Performance results for electrons, photons, muons, and jets are reported, and studies of jet flavour identification are discussed.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": "The Author(s) 2026",
+  "funding": [
+    {
+      "funder_name": "Italian National Institute for Nuclear Physics (INFN)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Padua",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Organization for Nuclear Research (CERN)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Marie Skłodowska-Curie RISE Grant",
+      "grant_number": "101006726"
+    },
+    {
+      "funder_name": "Research Infrastructures INFRADEV",
+      "grant_number": "101094300"
+    },
+    {
+      "funder_name": "EXCELLENT SCIENCE-Research Infrastructures Research Innovation Grant",
+      "grant_number": "101004761"
+    },
+    {
+      "funder_name": "EXCELLENT SCIENCE-Research Infrastructures Research Innovation Grant",
+      "grant_number": "101004730"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Paolo Andreetto",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0002-4996-1393"
+    },
+    {
+      "name": "Nazar Bartosik",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Torino",
+          "ror": "01vj6ck58"
+        },
+        {
+          "name": "Università del Piemonte Orientale",
+          "ror": "04387x656"
+        }
+      ],
+      "orcid": "0000-0002-7196-2237"
+    },
+    {
+      "name": "Andrea Bersani",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Genova",
+          "ror": "02v89pq06"
+        }
+      ],
+      "orcid": "0000-0003-3276-5713"
+    },
+    {
+      "name": "Daniele Calzolari",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9058-8412"
+    },
+    {
+      "name": "Massimo Casarsa",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Trieste",
+          "ror": "05j3snm48"
+        }
+      ],
+      "orcid": "0000-0002-1353-8964"
+    },
+    {
+      "name": "Vittoria Ludovica Ciccarella",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        },
+        {
+          "name": "Sapienza Università di Roma",
+          "ror": "02be6w209"
+        }
+      ],
+      "orcid": "0009-0004-2082-8590"
+    },
+    {
+      "name": "Elisa Di Meco",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0003-1236-551X"
+    },
+    {
+      "name": "Ruben Gargiulo",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Roma 1",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0001-7202-881X"
+    },
+    {
+      "name": "Alessio Gianelle",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-3586-0046"
+    },
+    {
+      "name": "Carlo Giraldin",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Trieste",
+          "ror": "01vj6ck58"
+        },
+        {
+          "name": "Università di Trieste",
+          "ror": "02n742c10"
+        }
+      ],
+      "orcid": "0009-0000-3564-2319"
+    },
+    {
+      "name": "Karol Krizka",
+      "affiliation": [
+        {
+          "name": "University of Birmingham",
+          "ror": "03angcq70"
+        }
+      ],
+      "orcid": "0000-0001-6408-2648"
+    },
+    {
+      "name": "Anton Lechner",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9798-2834"
+    },
+    {
+      "name": "Luigi Longo",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        }
+      ],
+      "orcid": "0000-0002-2357-7043"
+    },
+    {
+      "name": "Donatella Lucchesi",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "Università di Padova",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0003-4937-7637"
+    },
+    {
+      "name": "Leonardo Palombini",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "Università di Padova",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0009-0005-7363-7891"
+    },
+    {
+      "name": "Nadia Pastrone",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Torino",
+          "ror": "01vj6ck58"
+        }
+      ],
+      "orcid": "0000-0001-7291-1979"
+    },
+    {
+      "name": "Ivano Sarra",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-5037-5316"
+    },
+    {
+      "name": "Lorenzo Sestini",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Firenze",
+          "ror": "02vv5y108"
+        }
+      ],
+      "orcid": "0000-0002-1127-5144"
+    },
+    {
+      "name": "Rosamaria Venditti",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        },
+        {
+          "name": "Università di Bari",
+          "ror": "027ynra39"
+        }
+      ],
+      "orcid": "0000-0001-6925-8649"
+    },
+    {
+      "name": "Davide Zuliani",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Padova",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "Università di Padova",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0002-1478-4593"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100076__s10052-026-15654-8.pdf"
+  ]
+}

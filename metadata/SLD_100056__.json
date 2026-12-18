@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Next Generation Triggers for CMS — Level 1 Trigger and Scouting",
+  "publication_date": "2025-03-17",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sioni Summers",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4244-2061"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100056__nextgenerationtriggers_cms_sps.pdf"
+  ]
+}

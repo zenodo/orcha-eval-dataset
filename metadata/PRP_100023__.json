@@ -5,35 +5,35 @@
   "language": "English",
   "abstract": "General relativistic radiative transfer calculations coupled with the calculation of geodesics in the Kerr spacetime are an essential tool for determining the images, spectra, and light curves from matter in the vicinity of black holes. Such studies are especially important for ongoing and upcoming millimeter/submillimeter very long baseline interferometry observations of the supermassive black holes at the centers of Sgr A* and M87. To this end we introduce Odyssey, a graphics processing unit (GPU)-based code for ray tracing and radiative transfer in the Kerr spacetime. On a single GPU, the performance of Odyssey can exceed 1 ns per photon, per Runge–Kutta integration step. Odyssey is publicly available, fast, accurate, and flexible enough to be modified to suit the specific needs of new users. Along with a Graphical User Interface powered by a video-accelerated display architecture, we also present an educational software tool, Odyssey_Edu, for showing in real time how null geodesics around a Kerr black hole vary as a function of black hole spin and angle of incidence onto the black hole.",
   "keywords": [
-  "gravitation",
-  "methods: numerical",
-  "radiative transfer",
-  "Black hole physics"
-],
+    "gravitation",
+    "methods: numerical",
+    "radiative transfer",
+    "Black hole physics"
+  ],
   "license": null,
   "copyright": null,
   "funding": [
-  {
-    "funder_name": "Alexander von Humboldt Fellowship",
-    "grant_number": null
-  },
-  {
-    "funder_name": "ERC Synergy Grant \"BlackHoleCam - Imaging the Event Horizon of Black Holes\"",
-    "grant_number": "610058"
-  },
-  {
-    "funder_name": "National Research Foundation of Korea to the Centre for Galaxy Evolution Research",
-    "grant_number": "2010-0027910"
-  },
-  {
-    "funder_name": "Mid-Career Researcher Program through the National Research Foundation (NRF) of Korea",
-    "grant_number": "2015-008049"
-  },
-  {
-    "funder_name": "Yonsei University Future-leading Research Initiative of 2014-2015",
-    "grant_number": null
-  }
-],
+    {
+      "funder_name": "Alexander von Humboldt Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ERC Synergy Grant \"BlackHoleCam - Imaging the Event Horizon of Black Holes\"",
+      "grant_number": "610058"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea to the Centre for Galaxy Evolution Research",
+      "grant_number": "2010-0027910"
+    },
+    {
+      "funder_name": "Mid-Career Researcher Program through the National Research Foundation (NRF) of Korea",
+      "grant_number": "2015-008049"
+    },
+    {
+      "funder_name": "Yonsei University Future-leading Research Initiative of 2014-2015",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Hung-Yi Pu",

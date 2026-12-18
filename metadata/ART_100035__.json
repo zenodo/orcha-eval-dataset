@@ -1,0 +1,122 @@
+{
+  "doi": "10.1016/j.physletb.2018.03.022",
+  "issn": [
+    {
+      "value": "0370-2693",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Physics Letters B",
+    "volume": "780",
+    "pages": "495-500"
+  },
+  "title": "Hydrodynamic collectivity in proton–proton collisions at 13 TeV",
+  "publication_date": "2018-03-16",
+  "language": "English",
+  "abstract": "In this paper, we investigate the hydrodynamic collectivity in proton–proton (p–p) collisions at 13 TeV, using iEBE-VISHNU hybrid model with HIJING initial conditions. With properly tuned parameters, our model simulations can remarkably describe all the measured 2-particle correlations, including integrated and differential elliptic flow coefficients for all charged and identified hadrons (K0 S , ). However, our model calculations show positive 4-particle cumulant c2{4} in high multiplicity pp collisions, and can not reproduce the negative c2{4} measured in experiment. Further investigations on the HIJING initial conditions show that the fluctuations of the second order anisotropy coefficient ε2 increases with the increase of its mean value, which leads to a similar trend of the flow fluctuations. For a simultaneous description of the 2- and 4- particle cumulants within the hydrodynamic framework, it is required to have significant improvements on initial condition for pp collisions, which is still lacking of knowledge at the moment.",
+  "keywords": null,
+  "license": "CC BY license",
+  "copyright": "2018 The Author(s)",
+  "funding": [
+    {
+      "funder_name": "NSFC",
+      "grant_number": "11435001"
+    },
+    {
+      "funder_name": "NSFC",
+      "grant_number": "11675004"
+    },
+    {
+      "funder_name": "MOST",
+      "grant_number": "2015CB856900"
+    },
+    {
+      "funder_name": "Danish Council for Independent Research, Natural Sciences",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Danish National Research Foundation (Dan-marks Grundforskningsfond)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Carlsberg Foundation (Carlsbergfondet)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSFC",
+      "grant_number": "11747312"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Wenbin Zhao",
+      "affiliation": [
+        {
+          "name": "Department of Physics and State Key Laboratory of Nuclear Physics and Technology, Peking University",
+          "ror": "02v51f717"
+        },
+        {
+          "name": "Collaborative Innovation Center of Quantum Matter, Beijing",
+          "ror": "03jn38r85"
+        }
+      ],
+      "orcid": "0000-0001-8324-6134"
+    },
+    {
+      "name": "You Zhou",
+      "affiliation": [
+        {
+          "name": "Niels Bohr Institute, University of Copenhagen",
+          "ror": "035b05819"
+        }
+      ],
+      "orcid": "0000-0002-7868-6706"
+    },
+    {
+      "name": "Hao-jie Xu",
+      "affiliation": [
+        {
+          "name": "School of Science, Huzhou University",
+          "ror": "04mvpxy20"
+        },
+        {
+          "name": "Department of Physics and State Key Laboratory of Nuclear Physics and Technology, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0002-6377-9424"
+    },
+    {
+      "name": "Weitian Deng",
+      "affiliation": [
+        {
+          "name": "School of Physics, Huazhong University of Science and Technology",
+          "ror": "00p991c53"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Huichao Song",
+      "affiliation": [
+        {
+          "name": "Department of Physics and State Key Laboratory of Nuclear Physics and Technology, Peking University",
+          "ror": "02v51f717"
+        },
+        {
+          "name": "Collaborative Innovation Center of Quantum Matter, Beijing",
+          "ror": "03jn38r85"
+        },
+        {
+          "name": "Center for High Energy Physics, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0002-2757-7219"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100035__1-s2.0-S0370269318302119-main.pdf"
+  ]
+}

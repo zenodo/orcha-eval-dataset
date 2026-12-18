@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Advancements in CERN’s Radiation Monitoring and Data Analysis Solutions for Radiation to Electronics applications",
+  "publication_date": "2024-06-27",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Kacper Bilko",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0000-0002-0825-8255"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100023__CERN-THESIS-2024-325.pdf"
+  ]
+}

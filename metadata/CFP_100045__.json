@@ -1,0 +1,86 @@
+{
+  "doi": "10.1088/1742-6596/1181/1/012088",
+  "issn": [
+    {
+      "value": "1742-6588",
+      "type": "print"
+    },
+    {
+      "value": "1742-6596",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Physics: Conference Series",
+    "volume": "1181",
+    "article_number": "012088"
+  },
+  "title": "Lateral distributions of electrons in air showers initiated by ultra-high energy gamma quanta taking into account LPM and geomagnetic field effects",
+  "publication_date": "2019",
+  "language": "English",
+  "abstract": "Lateral distributions of electrons in air showers initiated by photons of ultra high energies (1018 − 1022 eV) obtained on the basis of numerical solution of adjoint cascade equations are presented. An extended analysis has been made considering separately the Landau-Pomeranchuk-Migdal (LPM) effect and the interaction of photons and electrons with the geomagnetic field (GMF) with respect to the scaling formalism for lateral distributions. It is shown that one-parametric scaling description of the lateral distribution of electrons remains valid up to the highest energies considering the LPM and GMF effects, that allows effective primary particle type discrimination using the surface detectors data of largest ground-based air shower arrays.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 3.0 licence",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Russian Foundation for Basic Research",
+      "grant_number": "16-02-01103 a"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Tatyana Serebryakova",
+      "affiliation": [
+        {
+          "name": "Altai State University",
+          "ror": "04m4wwh75"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Alexander Goncharov",
+      "affiliation": [
+        {
+          "name": "Altai State University",
+          "ror": "04m4wwh75"
+        }
+      ],
+      "orcid": "0000-0003-1731-7445"
+    },
+    {
+      "name": "Anatoly Lagutin",
+      "affiliation": [
+        {
+          "name": "Altai State University",
+          "ror": "04m4wwh75"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Roman Raikin",
+      "affiliation": [
+        {
+          "name": "Altai State University",
+          "ror": "04m4wwh75"
+        }
+      ],
+      "orcid": "0000-0002-9532-6366"
+    },
+    {
+      "name": "Akeo Misaki",
+      "affiliation": [
+        {
+          "name": "Saitama University",
+          "ror": "02evnh647"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100045__Serebryakova_2019_J._Phys.__Conf._Ser._1181_012088.pdf"
+  ]
+}

@@ -4,6 +4,31 @@
   "publication_date": "2024-04-02",
   "language": "English",
   "abstract": "This chapter examines the Variational Quantum Harmonizer, a software tool and musical interface that focuses on the problem of sonification of the minimization steps of Variational Quantum Algorithms (VQA), used for simulating properties of quantum systems and optimization problems assisted by quantum hardware. Particularly, it details the sonification of Quadratic Unconstrained Binary Optimization (QUBO) problems using QA. A flexible design enables its future applications both as a sonification tool for auditory displays in scientific investigation, and as a hybrid quantum-digital musical instrument for artistic endeavours. In turn, sonification can help researchers understand complex systems better and can serve for the training of quantum physics and quantum computing. The VQH structure, including its software implementation, control mechanisms, and sonification mappings are detailed. Moreover, it guides the design of QUBO cost functions in VQH as a music compositional object. The discussion is extended to the implications of applying quantum-assisted simulation in quantum-computer aided composition and live-coding performances. An artistic output is showcased by the piece Hexagonal Chambers (Thomas & Itaborai, 2023).",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon Europe Framework Programme (HORIZON) under the ERA Chair scheme",
+      "grant_number": "101087126"
+    },
+    {
+      "funder_name": "Ministry of Science, Research and Culture of the State of Brandenburg within the Centre for Quantum Technologies and Applications (CQTA)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Helmholtz Association — “Innopool Project Variational Quantum Computer Simulations (VQCS)”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Einstein Research Unit - “Perspectives of a quantum digital transformation: Near-term quantum computational devices and quantum processors”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Goethe-Institut through their Studio Quantum Project",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Paulo Vitor Itaboraí",

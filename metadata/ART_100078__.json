@@ -1,0 +1,91 @@
+{
+  "doi": "10.1038/s41598-018-19181-9",
+  "issn": [
+    {
+      "value": "2045-2322",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Scientific Reports",
+    "volume": "8",
+    "issue": "1",
+    "article_number": "1659"
+  },
+  "title": "A new bound on polymer quantization via an optomechanical setup",
+  "publication_date": "2018-01-26",
+  "language": "English",
+  "abstract": "The existence of a minimal measurable length as a characteristic length in the Planck scale is one of the main features of quantum gravity and has been widely explored in the context. Various different deformations of spacetime have been employed successfully for the purpose. However, polymer quantization approach is a relatively new and dynamic field towards the quantum gravity phenomenology, which emerges from the symmetric sector of the loop quantum gravity. In this article, we extend the standard ideas of polymer quantization to find a new and tighter bound on the polymer deformation parameter. Our protocol relies on an opto-mechanical experimental setup that was originally proposed to explore some interesting phenomena by embedding the minimal length into the standard canonical commutation relation. We extend this scheme to probe the polymer length deformed canonical commutation relation of the center of mass mode of a mechanical oscillator with a mass around the Planck scale. The method utilizes the novelty of exchanging the relevant mechanical information with a high intensity optical pulse inside an optical cavity. We also demonstrate that our proposal is within the reach of the current technologies and, thus, it could uncover a decent realization of quantum gravitational phenomena thorough a simple table-top experiment.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2018",
+  "funding": [
+    {
+      "funder_name": "INSPIRE Faculty Grant by Department of Science and Technology, Government of India",
+      "grant_number": "DST/INSPIRE/04/2016/001391"
+    },
+    {
+      "funder_name": "MHRD, Government of India",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Mohsen Khodadi",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Faculty of Basic Sciences, University of Mazandaran",
+          "ror": "05fp9g671"
+        }
+      ],
+      "orcid": "0000-0001-7949-0441"
+    },
+    {
+      "name": "Kourosh Nozari",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Faculty of Basic Sciences, University of Mazandaran",
+          "ror": "05fp9g671"
+        }
+      ],
+      "orcid": "0000-0003-4368-5823"
+    },
+    {
+      "name": "Sanjib Dey",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Indian Institute of Science Education and Research Mohali",
+          "ror": "04dese585"
+        }
+      ],
+      "orcid": "0000-0003-4089-3707"
+    },
+    {
+      "name": "Anha Bhat",
+      "affiliation": [
+        {
+          "name": "Department of Metallurgical and Materials Engineering, National Institute of Technology",
+          "ror": "03sfwvw54"
+        }
+      ],
+      "orcid": "0000-0003-2972-8671"
+    },
+    {
+      "name": "Mir Faizal",
+      "affiliation": [
+        {
+          "name": "Irving K. Barber School of Arts and Sciences, University of British Columbia-Okanagan",
+          "ror": "03rmrcq20"
+        },
+        {
+          "name": "Department of Physics and Astronomy, University of Lethbridge",
+          "ror": "044j76961"
+        }
+      ],
+      "orcid": "0000-0002-3292-9426"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100078__s41598-018-19181-9.pdf"
+  ]
+}

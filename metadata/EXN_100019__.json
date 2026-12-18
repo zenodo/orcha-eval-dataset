@@ -1,0 +1,227 @@
+{
+  "doi": null,
+  "title": "BDT based inclusive charm trigger",
+  "publication_date": "2017-02-06",
+  "language": "English",
+  "abstract": "This note describes the implementation and performance of the inclusive charm triggers, based on multivariate techniques, in the LHCb High Level Trigger for LHC Run II data taking.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CAPES",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNPq",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FAPERJ",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FINEP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSFC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CNRS/IN2P3",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Region Auvergne",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BMBF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DFG",
+      "grant_number": null
+    },
+    {
+      "funder_name": "HGF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MPG",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SFI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FOM",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NWO",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SCSR",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ANCS/IFA",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MinES",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Rosatom",
+      "grant_number": null
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NRC “Kurchatov Institute”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MinECo",
+      "grant_number": null
+    },
+    {
+      "funder_name": "XuntaGal",
+      "grant_number": null
+    },
+    {
+      "funder_name": "GENCAT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SNSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SER",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NAS Ukraine",
+      "grant_number": null
+    },
+    {
+      "funder_name": "STFC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ERC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "IN2P3",
+      "grant_number": null
+    },
+    {
+      "funder_name": "KIT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SURF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "PIC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "GridPP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Yandex LLC",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Silvia Amerio",
+      "affiliation": [
+        {
+          "name": "University of Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-1220-3668"
+    },
+    {
+      "name": "Vladimir Vava Gligorov",
+      "affiliation": [
+        {
+          "name": "LPNHE, Universite Pierre et Marie Curie, Universite Paris Diderot",
+          "ror": "01hg8p552"
+        }
+      ],
+      "orcid": "0000-0002-8189-8267"
+    },
+    {
+      "name": "Donatella Lucchesi",
+      "affiliation": [
+        {
+          "name": "University of Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0003-4937-7637"
+    },
+    {
+      "name": "Emanuele Michielin",
+      "affiliation": [
+        {
+          "name": "University of Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0001-5751-8116"
+    },
+    {
+      "name": "Patrick Michael Spradlin",
+      "affiliation": [
+        {
+          "name": "University of Glasgow",
+          "ror": "00vtgdb53"
+        }
+      ],
+      "orcid": "0000-0002-5280-9464"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100019__LHCb-PUB-2017-004.pdf"
+  ]
+}

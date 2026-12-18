@@ -1,0 +1,86 @@
+{
+  "doi": null,
+  "title": "Direct lattice calculation of inclusive hadronic decay rates of the τ lepton",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "The inclusive hadronic decay-rates of the τ lepton are particularly interesting from the phenomenological point of view since they give access to the CKM matrix elements Vud and Vus. In this talk, we discuss how a recent method for the extraction of smeared spectral densities from Euclidean lattice correlators can be used to obtain a direct lattice determination of inclusive hadronic τ decay rates. We also present preliminary numerical results obtained by applying this method to correlators measured on two gauge ensembles produced by the ETMC with Nf = 2 + 1 + 1 dynamical flavours at physical pion masses, lattice spacing a ≃ 0.08 fm and volumes L ≃ 5.1 fm and L ≃ 7.6 fm.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Antonio Evangelista",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica and INFN, Università di Roma “Tor Vergata”",
+          "ror": "02p77k626"
+        }
+      ],
+      "orcid": "0000-0002-3320-3176"
+    },
+    {
+      "name": "Roberto Frezzotti",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica and INFN, Università di Roma “Tor Vergata”",
+          "ror": "02p77k626"
+        }
+      ],
+      "orcid": "0000-0001-5746-0065"
+    },
+    {
+      "name": "Giuseppe Gagliardi",
+      "affiliation": [
+        {
+          "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Roma Tre",
+          "ror": "009wnjh50"
+        }
+      ],
+      "orcid": "0000-0002-4572-864X"
+    },
+    {
+      "name": "Vittorio Lubicz",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Matematica e Fisica, Università di Roma Tre and INFN",
+          "ror": "05vf0dg29"
+        }
+      ],
+      "orcid": "0000-0002-4565-9680"
+    },
+    {
+      "name": "Francesco Sanfilippo",
+      "affiliation": [
+        {
+          "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Roma Tre",
+          "ror": "009wnjh50"
+        }
+      ],
+      "orcid": "0000-0002-1333-745X"
+    },
+    {
+      "name": "Silvano Simula",
+      "affiliation": [
+        {
+          "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Roma Tre",
+          "ror": "009wnjh50"
+        }
+      ],
+      "orcid": "0000-0002-5533-6746"
+    },
+    {
+      "name": "Nazario Tantalo",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica and INFN, Università di Roma “Tor Vergata”",
+          "ror": "02p77k626"
+        }
+      ],
+      "orcid": "0000-0001-5571-7971"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100027__LATTICE2022_296.pdf"
+  ]
+}

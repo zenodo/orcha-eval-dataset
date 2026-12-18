@@ -1,0 +1,183 @@
+{
+  "doi": null,
+  "title": "Nucleon form factors and the pion-nucleon sigma term",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "This talk summarizes the progress made since Lattice 2021 in understanding and controlling the contributions of towers of multihadron excited states with mass gaps starting lower than of radial excitations, and in increasing our confidence in the extraction of ground state nucleon matrix elements. The most clear evidence for multihadron excited state contributions (ESC) is in axial/pseudoscalar form factors that are required to satisfy the PCAC relation between them. The talk examines the broader question–which and how many of the theoretically allowed positive parity states 𝑁(𝒑)𝜋(−𝒑), 𝑁(0)𝜋(0)𝜋(0), 𝑁(𝒑)𝜋(0), 𝑁(0)𝜋(𝒑), . . . make significant contributions to a given nucleon matrix element? New data for the axial, electric and magnetic form factors are presented. They continue to show trends observed in Ref. [1]. The N2LO 𝜒PT analysis of the ESC to the pion-nucleon sigma term, 𝜎𝜋𝑁, has been extended to include the Δ as an explicit degree of freedom [2]. The conclusion reached in Ref. [3] that 𝑁𝜋 and 𝑁𝜋𝜋 states each contribute about 10 MeV to 𝜎𝜋𝑁, and the consistency between the lattice result with 𝑁𝜋 state included and the phenomenological estimate is not changed by this improvement.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "NERSC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "OLCF at Oak Ridge through ALCC award",
+      "grant_number": "NPH110"
+    },
+    {
+      "funder_name": "OLCF at Oak Ridge through ALCC award",
+      "grant_number": "LGT107"
+    },
+    {
+      "funder_name": "OLCF at Oak Ridge through INCITE award",
+      "grant_number": "PHY138"
+    },
+    {
+      "funder_name": "OLCF at Oak Ridge through INCITE award",
+      "grant_number": "HEP133"
+    },
+    {
+      "funder_name": "USQCD clusters",
+      "grant_number": null
+    },
+    {
+      "funder_name": "LANL Institutional Computing",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. DOE Office of Science HEP and NP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SNSF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. DOE, Office of Science, HEP",
+      "grant_number": "DE-AC52-06NA25396"
+    },
+    {
+      "funder_name": "LANL LDRD program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Center for Nonlinear Studies",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Rajan Gupta",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0003-1784-3058"
+    },
+    {
+      "name": "Tanmoy Bhattacharya",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0002-1060-652X"
+    },
+    {
+      "name": "Vincenzo Cirigliano",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0002-9056-754X"
+    },
+    {
+      "name": "Martin Hoferichter",
+      "affiliation": [
+        {
+          "name": "Albert Einstein Center for Fundamental Physics, Institute for Theoretical Physics, University of Bern",
+          "ror": "02k7v4d05"
+        }
+      ],
+      "orcid": "0000-0003-1113-9377"
+    },
+    {
+      "name": "Yong-Chull Jang",
+      "affiliation": [
+        {
+          "name": "Physics Department, Columbia University",
+          "ror": "00hj8s172"
+        }
+      ],
+      "orcid": "0000-0002-2029-3264"
+    },
+    {
+      "name": "Balint Joo",
+      "affiliation": [
+        {
+          "name": "Oak Ridge Leadership Computing Facility, Oak Ridge National Laboratory",
+          "ror": "01qz5mb56"
+        }
+      ],
+      "orcid": "0000-0002-4229-7960"
+    },
+    {
+      "name": "Emanuele Mereghetti",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0002-8623-5796"
+    },
+    {
+      "name": "Santanu Mondal",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        },
+        {
+          "name": "Department of Physics and Astronomy, Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": "0000-0002-6866-0203"
+    },
+    {
+      "name": "Sungwoo Park",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        },
+        {
+          "name": "Jefferson Lab",
+          "ror": "02vwzrd76"
+        }
+      ],
+      "orcid": "0000-0002-5443-4539"
+    },
+    {
+      "name": "Frank Winter",
+      "affiliation": [
+        {
+          "name": "Jefferson Lab",
+          "ror": "02vwzrd76"
+        }
+      ],
+      "orcid": "0000-0002-3573-6726"
+    },
+    {
+      "name": "Boram Yoon",
+      "affiliation": [
+        {
+          "name": "Los Alamos National Laboratory, Computer Computational and Statistical Sciences Division",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0003-0069-6514"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100029__LATTICE2022_427.pdf"
+  ]
+}

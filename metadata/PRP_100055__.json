@@ -1,0 +1,89 @@
+{
+  "doi": null,
+  "title": "Model-independent ZH production cross section at FCC-ee",
+  "publication_date": "2026-05-27",
+  "language": "English",
+  "abstract": "This paper presents prospects for measuring the model-independent ZH production cross section at the FCC-ee using the recoil-mass method at center-of-mass energies of 240 GeV and 365 GeV. Analyses are carried out in the muon, electron, and hadronic decay modes of the associated Z boson. The event selections rely primarily on the kinematics of the reconstructed Z decay products, ensuring maximal independence from specific Higgs boson decay modes, while multivariate techniques are employed to further enhance sensitivity. Statistical interpretations of the individual final states yield relative precisions of 0.52% for the combined leptonic channels and 0.38% for the hadronic channel at 240 GeV with an integrated luminosity of 10.8 ab−1. Their full statistical combination leads to total uncertainties of 0.31% at 240 GeV and 0.52% at 365 GeV with 3.12 ab−1. Dedicated statistical tests demonstrate model independence at the level of the obtained precision. This study presents the first consistent and combined analysis of the leptonic and hadronic final states for a model-independent ZH cross-section measurement at a future lepton collider, using a unified workflow and covering both √s = 240 and 365 GeV. It provides the most precise expected measurement of the ZH production cross section at future lepton colliders, with the degree of model independence demonstrated within the achieved statistical precision.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of High Energy Physics",
+      "grant_number": "DE-SC0012704"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of High Energy Physics",
+      "grant_number": "DE-SC0011939"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Ang Li",
+      "affiliation": [
+        {
+          "name": "Laboratoire AstroParticule et Cosmologie",
+          "ror": "03tnjrr49"
+        },
+        {
+          "name": "Physics Department, Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        }
+      ],
+      "orcid": "0000-0003-4317-3342"
+    },
+    {
+      "name": "Jan Eysermans",
+      "affiliation": [
+        {
+          "name": "Particle Physics Collaboration, Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0001-6483-7123"
+    },
+    {
+      "name": "Gregorio Bernardi",
+      "affiliation": [
+        {
+          "name": "Laboratoire AstroParticule et Cosmologie",
+          "ror": "03tnjrr49"
+        }
+      ],
+      "orcid": "0000-0002-2837-2442"
+    },
+    {
+      "name": "Kevin Dewyspelaere",
+      "affiliation": [
+        {
+          "name": "Laboratoire AstroParticule et Cosmologie",
+          "ror": "03tnjrr49"
+        }
+      ],
+      "orcid": "0009-0009-8009-4345"
+    },
+    {
+      "name": "Michele Selvaggi",
+      "affiliation": [
+        {
+          "name": "European Organisation for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5144-9655"
+    },
+    {
+      "name": "Christoph M. E. Paus",
+      "affiliation": [
+        {
+          "name": "Particle Physics Collaboration, Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-6047-4211"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100055__2512.21290.pdf"
+  ]
+}

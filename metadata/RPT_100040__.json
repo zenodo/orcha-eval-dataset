@@ -1,0 +1,36 @@
+{
+  "doi": null,
+  "title": "RADIATION PROTECTION GROUP ANNUAL REPORT 2002",
+  "publication_date": "2003-08-22",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Marco Silari",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8851-0950"
+    },
+    {
+      "name": "Hans-Georg Menzel",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100040__TIS_Radiation_Protection_2002.pdf"
+  ]
+}

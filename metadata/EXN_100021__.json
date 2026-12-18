@@ -1,0 +1,86 @@
+{
+  "doi": null,
+  "title": "Upgrade trigger: Bandwidth strategy proposal",
+  "publication_date": "2017-02-22",
+  "language": "English",
+  "abstract": "This document describes a selection strategy for the upgrade trigger using charm signals as a benchmark. The upgrade trigger uses a Run 2-like sequence consisting of a first and second stage, between which calibration and alignment are performed. The first stage, HLT1, uses an inclusive strategy to select beauty and charm decays, while the second stage applies offline-quality exclusive selections. A novel genetic algorithm-based bandwidth division is performed in the second stage to distribute the output bandwidth among different physics channels, maximizing the efficiency for useful physics events. The performance is then studied as a function of the available output bandwidth.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Conor Fitzpatrick",
+      "affiliation": [
+        {
+          "name": "Insitute of Physics, Ecole Polytechnique Federale de Lausanne (EPFL)",
+          "ror": "02s376052"
+        }
+      ],
+      "orcid": "0000-0003-3674-0812"
+    },
+    {
+      "name": "Michael Williams",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0001-8285-3346"
+    },
+    {
+      "name": "Simone Meloni",
+      "affiliation": [
+        {
+          "name": "Universita di Milano Bicocca",
+          "ror": "01ynf4891"
+        }
+      ],
+      "orcid": "0000-0003-1836-0189"
+    },
+    {
+      "name": "Thomas Boettcher",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-2439-9955"
+    },
+    {
+      "name": "Mark Whitehead",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2142-3673"
+    },
+    {
+      "name": "Agnieszka Dziurda",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4338-7156"
+    },
+    {
+      "name": "Mika Vesterinen",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0001-7717-2765"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100021__LHCb-PUB-2017-006.pdf"
+  ]
+}

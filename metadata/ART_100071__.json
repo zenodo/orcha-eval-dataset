@@ -1,0 +1,273 @@
+{
+  "doi": "10.1103/kv1h-3t6z",
+  "issn": [
+    {
+      "value": "2469-9888",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review Accelerators and Beams",
+    "volume": "28",
+    "issue": "8",
+    "article_number": "083001"
+  },
+  "title": "Decommissioning and post-irradiation examination of the LHC beam dumps",
+  "publication_date": "2025-08-25",
+  "language": "English",
+  "abstract": "The LHC beam dumps are responsible for the safe absorption of the Large Hadron Collider (LHC) particle beams. In 2018, the two 6.4-tonne beam dumps that had been in operation since the LHC’s startup in 2008 were removed and replaced with upgraded versions. Endoscopic inspections of these beam dumps and experimental high-intensity proton-beam irradiation of material samples raised concerns about the structural integrity of the carbon-based materials in their cores. It was therefore decided to undertake an accelerated project of dismantling and postirradiation examination of the removed dumps as part of a wider program of work to ensure the safe operation of the LHC beam dumps in the coming years. This paper describes the decommissioning process for the two beam dumps carried out at CERN between 2021 and 2023, covering the preparatory studies, practical challenges encountered, and solutions implemented. It details the establishment of an operational framework, including the preparation of the working environment, the development of a method for cutting the irradiated 12-mm-thick duplex stainless-steel vessel, and the cut sequencing. Additionally, the paper presents the findings derived from the postirradiation examination of the different carbon-based core materials subjected to deposited energy densities up to 1.5 kJ=g. The extruded graphite plates within the vessel exhibited a cracking pattern, which was likely due to the dynamic response of the device upon beam impact, and their retaining rings were found to be displaced. Despite minor signs of surface deterioration, the expanded graphite sheets were intact, and the isostatic graphite blocks showed no evidence of material degradation. These findings were consistent across both beam dumps. Finally, this manuscript discusses the implications of these results for the safe operation of the beam dumps during LHC Run 3 (2022–2026) and for the design and construction of Run 3 operational spares.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Accelerator and Technology Sector (ATS) at CERN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Nicola Solieri",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8489-7921"
+    },
+    {
+      "name": "Asbjørn Lassen Lund",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-8748-1517"
+    },
+    {
+      "name": "Ana-Paula Bernardes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4081-2567"
+    },
+    {
+      "name": "Luca Rosario Buonocore",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5396-2519"
+    },
+    {
+      "name": "Ahmed Cherif",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sven De Man",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0006-8542-1518"
+    },
+    {
+      "name": "Mario Di Castro",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2513-967X"
+    },
+    {
+      "name": "Sergio Di Giovannantonio",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-1871-9458"
+    },
+    {
+      "name": "Gerald Dumont",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8114-6391"
+    },
+    {
+      "name": "Safouane El-Idrissi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Edoardo Maria Farina",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3037-9288"
+    },
+    {
+      "name": "Damien Grenier",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2740-9319"
+    },
+    {
+      "name": "Edouard Grenier-Boley",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marcel Himmerlich",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8833-044X"
+    },
+    {
+      "name": "Angelo Infantino",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7854-3502"
+    },
+    {
+      "name": "Anton Lechner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9798-2834"
+    },
+    {
+      "name": "Renaud Mouret",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Denis Pazem",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ana Teresa Perez Fontenla",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3440-1609"
+    },
+    {
+      "name": "Enrico Romagnoli",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Stefano Sgobba",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4473-6058"
+    },
+    {
+      "name": "Christophe Tromel",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0003-9144-903X"
+    },
+    {
+      "name": "Carlos Veiga Almagro",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5599-1476"
+    },
+    {
+      "name": "Marco Calviani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8213-8358"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100071__kv1h-3t6z.pdf"
+  ]
+}

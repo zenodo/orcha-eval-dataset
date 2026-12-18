@@ -1,0 +1,540 @@
+{
+  "doi": null,
+  "title": "Post-LS3 Experimental Options in ECN3",
+  "publication_date": "2023-09-14",
+  "language": "English",
+  "abstract": "The Experimental Cavern North 3 (ECN3) is an underground experimental cavern on the CERN Prévessin site. ECN3 currently hosts the NA62 experiment, with a physics programme devoted to rare kaon decays and searches of hidden particles approved until Long Shutdown 3 (LS3). Several options are proposed on the longer term in order to make best use of the worldwide unique potential of the high-intensity/high-energy proton beam extracted from the Super Proton Synchrotron (SPS) in ECN3. The current status of their study by the CERN Physics Beyond Colliders (PBC) Study Group is presented, including considerations on beam requirements and upgrades, detector R&D and construction, schedules and cost, as well as physics potential within the CERN and worldwide landscape.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Claudia Ahdida",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2387-2413"
+    },
+    {
+      "name": "Gianluigi Arduini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5790-5156"
+    },
+    {
+      "name": "Kincso Balazs",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Hannes Bartosik",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4251-7118"
+    },
+    {
+      "name": "Johannes Bernhard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9256-971X"
+    },
+    {
+      "name": "Alexey Boyarsky",
+      "affiliation": [
+        {
+          "name": "Institute Lorentz, Leiden University",
+          "ror": "027bh9e22"
+        }
+      ],
+      "orcid": "0000-0003-0629-7119"
+    },
+    {
+      "name": "Joachim Brod",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Cincinnati",
+          "ror": "01e3m7079"
+        }
+      ],
+      "orcid": "0000-0002-4647-7395"
+    },
+    {
+      "name": "Markus Brugger",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3645-7091"
+    },
+    {
+      "name": "Marco Calviani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8213-8358"
+    },
+    {
+      "name": "Augusto Ceccucci",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9506-866X"
+    },
+    {
+      "name": "Andreas Crivellin",
+      "affiliation": [
+        {
+          "name": "Physik-Institut, Universität Zürich",
+          "ror": "02crff812"
+        },
+        {
+          "name": "Paul Scherrer Institut",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0002-6449-5845"
+    },
+    {
+      "name": "Giancarlo D'Ambrosio",
+      "affiliation": [
+        {
+          "name": "INFN-Sezione di Napoli, Complesso Universitario di Monte S. Angelo",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0002-5936-172X"
+    },
+    {
+      "name": "Giovanni De Lellis",
+      "affiliation": [
+        {
+          "name": "INFN-Sezione di Napoli, Complesso Universitario di Monte S. Angelo",
+          "ror": "015kcdd40"
+        },
+        {
+          "name": "Universita‘ degli Studi di Napoli Federico II",
+          "ror": "05290cv24"
+        }
+      ],
+      "orcid": "0000-0001-5862-1174"
+    },
+    {
+      "name": "Babette Döbrich",
+      "affiliation": [
+        {
+          "name": "Max-Planck-Institut für Physik (Werner-Heisenberg-Institut)",
+          "ror": "0079jjr10"
+        }
+      ],
+      "orcid": "0000-0002-6008-8601"
+    },
+    {
+      "name": "Matthew Alexander Fraser",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6949-0261"
+    },
+    {
+      "name": "Rui Franqueira Ximenes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6228-0066"
+    },
+    {
+      "name": "Andrei Golutvin",
+      "affiliation": [
+        {
+          "name": "Blackett Laboratory, Imperial College London",
+          "ror": "041kmwe10"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Martin Gonzalez-Alonso",
+      "affiliation": [
+        {
+          "name": "Department de Física Teòrica IFIC, Universitat de València-CSIC",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0000-0003-0319-8828"
+    },
+    {
+      "name": "Evgueni Goudzovski",
+      "affiliation": [
+        {
+          "name": "School of Physics and Astronomy, University of Birmingham",
+          "ror": "03angcq70"
+        }
+      ],
+      "orcid": "0000-0001-9398-4237"
+    },
+    {
+      "name": "Jean-Louis Grenard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1014-1611"
+    },
+    {
+      "name": "Julian Heeck",
+      "affiliation": [
+        {
+          "name": "Institute Lorentz, Leiden University",
+          "ror": "027bh9e22"
+        }
+      ],
+      "orcid": "0000-0003-2653-5962"
+    },
+    {
+      "name": "Joerg Jaeckel",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0002-6038-4785"
+    },
+    {
+      "name": "Richard Jacobsson",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4971-7160"
+    },
+    {
+      "name": "Yacine Kadi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5618-4644"
+    },
+    {
+      "name": "Felix Kahlhoefer",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical Particle Physics (TTP), Karlsruhe Institute of Technology (KIT)",
+          "ror": "04t3en479"
+        }
+      ],
+      "orcid": "0000-0002-2613-8679"
+    },
+    {
+      "name": "Felix Kling",
+      "affiliation": [
+        {
+          "name": "Deutsches Elektronen-Synchrotron DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0002-3100-6144"
+    },
+    {
+      "name": "Michal Koval",
+      "affiliation": [
+        {
+          "name": "Charles University",
+          "ror": "024d6js02"
+        }
+      ],
+      "orcid": "0000-0002-6027-317X"
+    },
+    {
+      "name": "Gaia Lanfranchi",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-9467-8001"
+    },
+    {
+      "name": "Cristina Lazzeroni",
+      "affiliation": [
+        {
+          "name": "School of Physics and Astronomy, University of Birmingham",
+          "ror": "03angcq70"
+        }
+      ],
+      "orcid": "0000-0003-4074-4787"
+    },
+    {
+      "name": "Farvah Mahmoudi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Université de Lyon",
+          "ror": "01rk35k63"
+        }
+      ],
+      "orcid": "0000-0003-3237-996X"
+    },
+    {
+      "name": "David Marzocca",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Trieste",
+          "ror": "05j3snm48"
+        }
+      ],
+      "orcid": "0000-0002-4353-1544"
+    },
+    {
+      "name": "Karim Massri",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7533-6295"
+    },
+    {
+      "name": "Matthew Moulson",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-3951-4389"
+    },
+    {
+      "name": "Siavash Neshatpour",
+      "affiliation": [
+        {
+          "name": "INFN-Sezione di Napoli, Complesso Universitario di Monte S. Angelo",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0003-3734-9321"
+    },
+    {
+      "name": "John Andrew Osborne",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Maxim Pospelov",
+      "affiliation": [
+        {
+          "name": "William I. Fine Theoretical Physics Institute, School of Physics and Astronomy, University of Minnesota",
+          "ror": "017zqws13"
+        },
+        {
+          "name": "School of Physics and Astronomy, University of Minnesota",
+          "ror": "017zqws13"
+        }
+      ],
+      "orcid": "0009-0004-8386-2446"
+    },
+    {
+      "name": "Tirsi Prebibaj",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-4475-8338"
+    },
+    {
+      "name": "Tanjona R. Rabemananjara",
+      "affiliation": [
+        {
+          "name": "Nikhef Theory Group",
+          "ror": "00f9tz983"
+        },
+        {
+          "name": "Physics and Astronomy, Vrije Universiteit Amsterdam",
+          "ror": "008xxew50"
+        }
+      ],
+      "orcid": "0000-0002-8395-8059"
+    },
+    {
+      "name": "Christoph Rembser",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6139-2210"
+    },
+    {
+      "name": "Juan Rojo",
+      "affiliation": [
+        {
+          "name": "Nikhef Theory Group",
+          "ror": "00f9tz983"
+        },
+        {
+          "name": "Physics and Astronomy, Vrije Universiteit Amsterdam",
+          "ror": "008xxew50"
+        }
+      ],
+      "orcid": "0000-0003-4279-2192"
+    },
+    {
+      "name": "Alexandre Rozanov",
+      "affiliation": [
+        {
+          "name": "Aix Marseille Univ",
+          "ror": "035xkbk20"
+        }
+      ],
+      "orcid": "0000-0003-0504-1453"
+    },
+    {
+      "name": "Giuseppe Ruggiero",
+      "affiliation": [
+        {
+          "name": "Faculty of Science and Technology, University of Lancaster",
+          "ror": "04f2nsd36"
+        }
+      ],
+      "orcid": "0000-0001-6605-4739"
+    },
+    {
+      "name": "Giovanni Rumolo",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1543-0914"
+    },
+    {
+      "name": "Gunar Schnel",
+      "affiliation": [
+        {
+          "name": "Department of Physics & EHU Quantum Center, University of the Basque Country",
+          "ror": "000xsnr85"
+        }
+      ],
+      "orcid": "0000-0002-7336-3246"
+    },
+    {
+      "name": "Matthias Schott",
+      "affiliation": [
+        {
+          "name": "Johannes Gutenberg-Universität Mainz",
+          "ror": "023b0x485"
+        }
+      ],
+      "orcid": "0000-0002-4235-7265"
+    },
+    {
+      "name": "Yotam Soreq",
+      "affiliation": [
+        {
+          "name": "Technion—Israel Institute of Technology",
+          "ror": "03qryx823"
+        }
+      ],
+      "orcid": "0000-0003-4515-5789"
+    },
+    {
+      "name": "Tommaso Spadaro",
+      "affiliation": [
+        {
+          "name": "INFN Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-7101-2389"
+    },
+    {
+      "name": "Claude Vallee",
+      "affiliation": [
+        {
+          "name": "Aix Marseille Univ",
+          "ror": "035xkbk20"
+        }
+      ],
+      "orcid": "0000-0003-1312-8508"
+    },
+    {
+      "name": "Thomas Zickler",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9422-6275"
+    },
+    {
+      "name": "Jure Zupan",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Cincinnati",
+          "ror": "01e3m7079"
+        }
+      ],
+      "orcid": "0000-0001-9445-537X"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100037__PBC_ECN3_report.pdf"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "doi": null,
+  "title": "GPDs in asymmetric frames",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "It is often taken for granted that Generalized Parton Distributions (GPDs) are defined in the \"symmetric\" frame, where the transferred momentum is symmetrically distributed between the incoming/outgoing hadrons. However, such frames pose computational challenges for the lattice QCD practitioners. In these proceedings, we lay the foundation for lattice QCD calculations of GPDs in \"asymmetric\" frames, where the transferred momentum is not symmetrically distributed between the incoming/outgoing hadrons. The novelty of our work relies on the parameterization of the matrix elements in terms of Lorentz-invariant amplitudes, which not only helps in establishing relations between the said frames but also helps in isolating higher-twist contaminations. As an example, we focus on the unpolarized GPDs for spin-1/2 particles.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics",
+      "grant_number": "DE-SC0012704"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics",
+      "grant_number": "DE-AC02-06CH11357"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics within the framework of Scientific Discovery through Advance Computing (SciDAC) award Fundamental Nuclear Physics at the Exascale and Beyond",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Centre (Poland) SONATA BIS",
+      "grant_number": "2016/22/E/ST2/00013"
+    },
+    {
+      "funder_name": "National Science Centre (Poland) OPUS",
+      "grant_number": "2021/43/B/ST2/00497"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Nuclear Physics, Early Career Award",
+      "grant_number": "DE-SC0020405"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics, within the framework of the TMD Topical Collaboration",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "PHY-2110472"
+    },
+    {
+      "funder_name": "NSFC through the funds provided to the Sino-German Collaborative Research Center TRR110 “Symmetries and the Emergence of Structure in QCD”",
+      "grant_number": "12070131001"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) through the funds provided to the Sino-German Collaborative Research Center TRR110 “Symmetries and the Emergence of Structure in QCD”",
+      "grant_number": "196253076 - TRR 110"
+    },
+    {
+      "funder_name": "LDRD initiative at Argonne National Laboratory",
+      "grant_number": "2020-0020"
+    },
+    {
+      "funder_name": "Office of Science of the U.S. Department of Energy",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DOE Office of Science",
+      "grant_number": "DE-AC05-00OR22725"
+    },
+    {
+      "funder_name": "PLGrid Infrastructure",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Prace project",
+      "grant_number": "Pra13_3304"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shohini Bhattacharya",
+      "affiliation": [
+        {
+          "name": "Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        }
+      ],
+      "orcid": "0000-0001-8536-082X"
+    },
+    {
+      "name": "Krzysztof Cichy",
+      "affiliation": [
+        {
+          "name": "Adam Mickiewicz University",
+          "ror": "04g6bbq64"
+        }
+      ],
+      "orcid": "0000-0002-5705-3256"
+    },
+    {
+      "name": "Martha Constantinou",
+      "affiliation": [
+        {
+          "name": "Temple University",
+          "ror": "00kx1jb78"
+        }
+      ],
+      "orcid": "0000-0002-6988-1745"
+    },
+    {
+      "name": "Jack Dodson",
+      "affiliation": [
+        {
+          "name": "Temple University",
+          "ror": "00kx1jb78"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Xiang Gao",
+      "affiliation": [
+        {
+          "name": "Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        }
+      ],
+      "orcid": "0000-0002-0567-4456"
+    },
+    {
+      "name": "Andreas Metz",
+      "affiliation": [
+        {
+          "name": "Temple University",
+          "ror": "00kx1jb78"
+        }
+      ],
+      "orcid": "0000-0002-0223-5618"
+    },
+    {
+      "name": "Swagato Mukherjee",
+      "affiliation": [
+        {
+          "name": "Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        }
+      ],
+      "orcid": "0000-0002-3824-1008"
+    },
+    {
+      "name": "Aurora Scapellato",
+      "affiliation": [
+        {
+          "name": "Temple University",
+          "ror": "00kx1jb78"
+        }
+      ],
+      "orcid": "0000-0002-3891-1411"
+    },
+    {
+      "name": "Fernanda Steffens",
+      "affiliation": [
+        {
+          "name": "Institut für Strahlen- und Kernphysik, Rheinische Friedrich-Wilhelms-Universität Bonn",
+          "ror": "041nas322"
+        }
+      ],
+      "orcid": "0000-0003-1875-9288"
+    },
+    {
+      "name": "Yong Zhao",
+      "affiliation": [
+        {
+          "name": "Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        }
+      ],
+      "orcid": "0000-0002-2688-6415"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100023__LATTICE2022_095.pdf"
+  ]
+}

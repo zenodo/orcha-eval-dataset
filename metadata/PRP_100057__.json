@@ -1,0 +1,218 @@
+{
+  "doi": null,
+  "title": "A Study of a Quartz Bar Detector in the Forward Region of the CMS Experiment at LHC",
+  "publication_date": "2023-04-17",
+  "language": "English",
+  "abstract": "In high rapidity regions of experiments at colliders (e.g. Large Hadron Collider LHC), along the direction of the interacting beams, the conditions are particularly challenging and the detectors need to have excellent time resolution, spatial resolution, high-rate capability and radiation resistance. Among various detector schemes proposed for these applications, combinations of Cherenkov radiators (quartz, sapphire, etc.) with fast photodetectors (e.g. Micro Channel Plate PMT (MCP PMT), Silicon PM (SiPM)) have been studied. Quartz-based calorimeters are already employed at CMS (Compact Muon Solenoid) experiment in the forward direction. Quartz bar array detectors were initially proposed as timing elements for the CT-PPS (CMS-TOTEM Precise Proton Spectrometer) project. We report here on the performance of one of these QUARTIC (QUARtz TIming Cherenkov) detectors, which was installed in 2018 (as test prototype) in the CMS Forward Zone near the CMS beam pipe.",
+  "keywords": [
+    "Cherenkov detectors",
+    "Timing detectors",
+    "Photon detectors for UV, visible and IR photons (solid-state) (Si-PMTs)",
+    "Radiation-hard detectors"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Scientific Research Projects Coordination Unit of Istanbul University",
+      "grant_number": "FUA-2018-32919"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Mohsen Khakzad",
+      "affiliation": [
+        {
+          "name": "Institute for Research in Fundamental Sciences (IPM), Tehran",
+          "ror": "04xreqs31"
+        }
+      ],
+      "orcid": "0000-0002-2212-5715"
+    },
+    {
+      "name": "Vladimir Samoylenko",
+      "affiliation": [
+        {
+          "name": "NRC-KI-IHEP",
+          "ror": "03kn4xv14"
+        }
+      ],
+      "orcid": "0000-0002-2960-0355"
+    },
+    {
+      "name": "Baechler Joachim",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0002-7963-2934"
+    },
+    {
+      "name": "Alexandre Baud",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Dmitry Druzhkin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Tomsk State University",
+          "ror": "02he2nc27"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Berkan Kaynak",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Istanbul University",
+          "ror": "03a5qrr21"
+        }
+      ],
+      "orcid": "0000-0003-3857-2496"
+    },
+    {
+      "name": "Roman Stefanovitch",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Belarusian State University",
+          "ror": "021036w13"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "M. J. Wagner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ismail Okan Atakisi",
+      "affiliation": [
+        {
+          "name": "Bogazici University",
+          "ror": "03z9tma90"
+        },
+        {
+          "name": "Marmara University",
+          "ror": "02kswqa67"
+        }
+      ],
+      "orcid": "0000-0002-9231-7464"
+    },
+    {
+      "name": "Mithat Kaya",
+      "affiliation": [
+        {
+          "name": "Bogazici University",
+          "ror": "03z9tma90"
+        },
+        {
+          "name": "Marmara University",
+          "ror": "02kswqa67"
+        }
+      ],
+      "orcid": "0000-0003-2890-4493"
+    },
+    {
+      "name": "Salim Cerci",
+      "affiliation": [
+        {
+          "name": "Istanbul University",
+          "ror": "03a5qrr21"
+        },
+        {
+          "name": "Adıyaman University",
+          "ror": "02s4gkg68"
+        }
+      ],
+      "orcid": "0000-0002-8702-6152"
+    },
+    {
+      "name": "Suat Ozkorucuklu",
+      "affiliation": [
+        {
+          "name": "Istanbul University",
+          "ror": "03a5qrr21"
+        }
+      ],
+      "orcid": "0000-0001-5153-9266"
+    },
+    {
+      "name": "Cagdas Simsek",
+      "affiliation": [
+        {
+          "name": "Istanbul University",
+          "ror": "03a5qrr21"
+        }
+      ],
+      "orcid": "0000-0002-7359-8635"
+    },
+    {
+      "name": "Deniz Sunar Cerci",
+      "affiliation": [
+        {
+          "name": "Istanbul University",
+          "ror": "03a5qrr21"
+        },
+        {
+          "name": "Adıyaman University",
+          "ror": "02s4gkg68"
+        }
+      ],
+      "orcid": "0000-0002-5412-4688"
+    },
+    {
+      "name": "Alexi Mestvirishvili",
+      "affiliation": [
+        {
+          "name": "The University of Iowa",
+          "ror": "036jqmy94"
+        },
+        {
+          "name": "Georgian Technical University",
+          "ror": "00aamz256"
+        }
+      ],
+      "orcid": "0000-0002-8591-5247"
+    },
+    {
+      "name": "Aldo Penzo",
+      "affiliation": [
+        {
+          "name": "The University of Iowa",
+          "ror": "036jqmy94"
+        }
+      ],
+      "orcid": "0000-0003-3436-047X"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100057__CR2020_169.pdf"
+  ]
+}
