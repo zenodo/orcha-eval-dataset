@@ -1,0 +1,122 @@
+{
+  "doi": "10.1016/j.nuclphysb.2020.115164",
+  "issn": [
+    {
+      "value": "0550-3213",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Nuclear Physics B",
+    "volume": "960",
+    "article_number": "115164"
+  },
+  "title": "Multiplicity-free U(sl) 6-j symbols: Relations, asymptotics, symmetries",
+  "publication_date": "2020-09-09",
+  "language": "English",
+  "abstract": "A closed form expression for multiplicity-free quantum 6-j symbols (MFS) was proposed in [1]f o r symmetric representations of Uq(slN), which are the simplest class of multiplicity-free representations. In this paper we rewrite this expression in terms of q-hypergeometric series 4/Phi13. We claim that it is possible to express any MFS through the 6-j symbol for Uq(sl2) with a certain factor. It gives us a universal tool for the extension of various properties of the quantum 6-j symbols for Uq(sl2) to the MFS. We demonstrate this idea by deriving the asymptotics of the MFS in terms of associated tetrahedron for classical algebra U(sl N). Next we study MFS symmetries using known hypergeometric identities such as argument permutations and Sears’ transformation. We describe symmetry groups of MFS. As a result we get new symmetries, which are a generalization of the tetrahedral symmetries and the Regge symmetries for N = 2.",
+  "keywords": null,
+  "license": "CC BY license",
+  "copyright": "2020 The Authors",
+  "funding": [
+    {
+      "funder_name": "Foundation for the Advancement of Theoretical Physics “BASIS”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "19-01-00680"
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "20-01-00644"
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "18-31-20046"
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "19-51-50008-Yafa"
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "18-51-05015-Arm-a"
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "18-51-45010-Ind-a"
+    },
+    {
+      "funder_name": "RFBR",
+      "grant_number": "19-51-53014-GFEN-a"
+    },
+    {
+      "funder_name": "President of Russian Federation",
+      "grant_number": "MK-2038.2019.1"
+    },
+    {
+      "funder_name": "RFBR and NSFB",
+      "grant_number": "19-51-18006"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Victor Alekseev",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical and Experimental Physics",
+          "ror": "0238gz740"
+        },
+        {
+          "name": "Institute for Information Transmission Problems",
+          "ror": "013w2d378"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andrey Morozov",
+      "affiliation": [
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        },
+        {
+          "name": "Institute for Information Transmission Problems",
+          "ror": "013w2d378"
+        },
+        {
+          "name": "Institute for Theoretical and Experimental Physics",
+          "ror": "0238gz740"
+        }
+      ],
+      "orcid": "0000-0001-7352-6095"
+    },
+    {
+      "name": "Alexey Sleptsov",
+      "affiliation": [
+        {
+          "name": "Institute for Theoretical and Experimental Physics",
+          "ror": "0238gz740"
+        },
+        {
+          "name": "Institute for Information Transmission Problems",
+          "ror": "013w2d378"
+        },
+        {
+          "name": "Moscow Institute of Physics and Technology",
+          "ror": "00v0z9322"
+        }
+      ],
+      "orcid": "0000-0002-3577-8168"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100038__1-s2.0-S0550321320302509-main.pdf"
+  ]
+}

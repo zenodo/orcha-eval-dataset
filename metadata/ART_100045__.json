@@ -1,0 +1,125 @@
+{
+  "doi": "10.1088/1742-6596/3206/1/012088",
+  "issn": [
+    {
+      "value": "1742-6588",
+      "type": "print"
+    },
+    {
+      "value": "1742-6596",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Physics: Conference Series",
+    "volume": "3206",
+    "issue": "1",
+    "article_number": "012088"
+  },
+  "title": "Auto-tuning capabilities of the ACTS track reconstruction suite",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "The reconstruction of charged particle trajectories is a crucial challenge of particle physics experiments as it directly impacts particle reconstruction and physics performance. To reconstruct these trajectories, different reconstruction algorithms are used sequentially. Each of these algorithms uses many configuration parameters that must be fine-tuned to properly account for the detector/experimental setup, the available CPU budget, and the desired physics performance. Examples of such parameters are cut values limiting the algorithm's search space, approximations accounting for complex phenomena, or parameters controlling algorithm performance. Until now, these parameters had to be optimized by human experts, which is inefficient and raises issues for the long-term maintainability of such algorithms. Previous experience using machine learning for particle reconstruction (such as the TrackML challenge) has shown that they can be easily be adapted to different experiments by learning directly from the data. We propose to bring the same approach to classic track reconstruction algorithms by connecting them to an agent-driven optimizer, allowing us to find the best input parameters using an iterative tuning approach. We have so far demonstrated this method on different track reconstruction algorithms within the A Common Tracking Software (ACTS) framework using the Open Data Detector (ODD). These algorithms include trajectory seed reconstruction and selection, particle vertex reconstruction, and the generation of simplified material maps used for trajectory reconstruction.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Unions Horizon 2020 research and innovation programme",
+      "grant_number": "101004761"
+    },
+    {
+      "funder_name": "National Science Foundation under Cooperative Agreement",
+      "grant_number": "OAC-1836650"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Corentin Allaire",
+      "affiliation": [
+        {
+          "name": "Université Paris-Saclay",
+          "ror": "03xjwb503"
+        }
+      ],
+      "orcid": "0000-0003-4745-538X"
+    },
+    {
+      "name": "Rocky Garg",
+      "affiliation": [
+        {
+          "name": "Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0002-2691-7963"
+    },
+    {
+      "name": "Hadrien Grasland",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3379-7100"
+    },
+    {
+      "name": "Elyssa Hofgard",
+      "affiliation": [
+        {
+          "name": "Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0002-0745-9477"
+    },
+    {
+      "name": "David Rousseau",
+      "affiliation": [
+        {
+          "name": "Université Paris-Saclay",
+          "ror": "03xjwb503"
+        }
+      ],
+      "orcid": "0000-0001-7613-8063"
+    },
+    {
+      "name": "Rama Salahat",
+      "affiliation": [
+        {
+          "name": "Université Paris-Saclay",
+          "ror": "03xjwb503"
+        },
+        {
+          "name": "An-Najah National University",
+          "ror": "0046mja08"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andreas Salzburger",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6004-3510"
+    },
+    {
+      "name": "Lauren Tompkins",
+      "affiliation": [
+        {
+          "name": "Stanford University",
+          "ror": "00f54p054"
+        }
+      ],
+      "orcid": "0000-0001-8127-9653"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100045__Allaire_2026_J._Phys.__Conf._Ser._3206_012088.pdf"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Evidence for ttt¯ t¯ production in the multilepton final state in proton–proton collisions at √s = 13 TeV with the ATLAS detector at the LHC",
+  "publication_date": "2024-08-27",
+  "language": "English",
+  "abstract": "The first evidence for simultaneous production of four top quarks is presented. The measurement is conducted by selecting events having two same-charge leptons or at least three leptons and by analysing 139 fb−1 of proton–proton collision data at a centre-of-mass energy of √B = 13 TeV provided by the LHC and collected by the ATLAS detector. In addition to simulated samples, data-driven methods are utilised for the estimation of background contributions. A multivariate discriminant is developed to separate CCC¯ C¯signal from the background processes using the Boosted Decision Tree (BDT) method. The production cross-section is extracted using a binned profile-likelihood fit to all control regions and the BDT distribution in the signal region simultaneously and is measured to be fCCC¯ C¯ = 24 ± 5(stat.) +5 −4(syst.) fb = 24+7 −6 fb, corresponding to an observed (expected) statistical significance of 4.3 (2.9) standard deviations from the background-only hypothesis. The analysis model is used to set limits on the top-quark Yukawa coupling parameter HC. A pure CP-even (CP-odd) coupling is excluded for ∣HC∣ > 2.2(∣HC∣ > 1.6) at the 95% confidence level. No deviations from the Standard Model of particle physics prediction has been found.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Ö. Oğul Öncel",
+      "affiliation": [
+        {
+          "name": "Universitat Bonn",
+          "ror": "041nas322"
+        }
+      ],
+      "orcid": "0000-0001-8772-1705"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100018__CERN-THESIS-2024-286.pdf"
+  ]
+}

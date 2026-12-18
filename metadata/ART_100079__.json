@@ -1,0 +1,179 @@
+{
+  "doi": "10.1038/s41598-020-76348-z",
+  "issn": [
+    {
+      "value": "2045-2322",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Scientific Reports",
+    "volume": "10",
+    "issue": "1",
+    "article_number": "20311"
+  },
+  "title": "Morphology, ultrastructure, genomics, and phylogeny of Euplotes vanleeuwenhoeki sp. nov. and its ultra‑reduced endosymbiont “Candidatus Pinguicoccus supinus” sp. nov.",
+  "publication_date": "2020",
+  "language": "English",
+  "abstract": "Taxonomy is the science of defining and naming groups of biological organisms based on shared characteristics and, more recently, on evolutionary relationships. With the birth of novel genomics/bioinformatics techniques and the increasing interest in microbiome studies, a further advance of taxonomic discipline appears not only possible but highly desirable. The present work proposes a new approach to modern taxonomy, consisting in the inclusion of novel descriptors in the organism characterization: (1) the presence of associated microorganisms (e.g.: symbionts, microbiome), (2) the mitochondrial genome of the host, (3) the symbiont genome. This approach aims to provide a deeper comprehension of the evolutionary/ecological dimensions of organisms since their very first description. Particularly interesting, are those complexes formed by the host plus associated microorganisms, that in the present study we refer to as “holobionts”. We illustrate this approach through the description of the ciliate Euplotes vanleeuwenhoeki sp. nov. and its bacterial endosymbiont “Candidatus Pinguicoccus supinus” gen. nov., sp. nov. The endosymbiont possesses an extremely reduced genome (~163 kbp); intriguingly, this suggests a high integration between host and symbiont.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2020",
+  "funding": [
+    {
+      "funder_name": "European Commission FP7-PEOPLE-2009-IRSES project CINAR PATHOBACTER",
+      "grant_number": "247658"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "872767"
+    },
+    {
+      "funder_name": "University of Pisa",
+      "grant_number": "PRA_2018_63 project"
+    },
+    {
+      "funder_name": "Fondazione Cassa di Risparmio di Pistoia e Pescia—giovani@ricercascientifica2019 fellowship",
+      "grant_number": "2019.0380"
+    },
+    {
+      "funder_name": "Italian Ministry of Education, University and Research (MIUR): Dipartimenti di Eccellenza Program (2018–2022)—Dept. of Biology and Biotechnology L. Spallanzani, University of Pavia",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Valentina Serra",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0002-2887-993X"
+    },
+    {
+      "name": "Leandro Gammuto",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0001-8907-4513"
+    },
+    {
+      "name": "Venkatamahesh Mahesh Nitla",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0009-0008-0679-0951"
+    },
+    {
+      "name": "Michele Castelli",
+      "affiliation": [
+        {
+          "name": "Department of Biosciences, Romeo and Enrica Invernizzi Pediatric Research Center, University of Milan",
+          "ror": "01hmx0351"
+        },
+        {
+          "name": "Department of Biology and Biotechnology “Lazzaro Spallanzani”, Pavia University",
+          "ror": "00s6t1f81"
+        }
+      ],
+      "orcid": "0000-0003-2177-5772"
+    },
+    {
+      "name": "Olivia Lanzoni",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0002-3930-8462"
+    },
+    {
+      "name": "Davide Sassera",
+      "affiliation": [
+        {
+          "name": "Department of Biology and Biotechnology “Lazzaro Spallanzani”, Pavia University",
+          "ror": "00s6t1f81"
+        }
+      ],
+      "orcid": "0000-0003-0442-5252"
+    },
+    {
+      "name": "Claudio Bandi",
+      "affiliation": [
+        {
+          "name": "Department of Biosciences, Romeo and Enrica Invernizzi Pediatric Research Center, University of Milan",
+          "ror": "01hmx0351"
+        }
+      ],
+      "orcid": "0000-0002-0181-4618"
+    },
+    {
+      "name": "Bhagavatula Venkata Sandeep",
+      "affiliation": [
+        {
+          "name": "Department of Biotechnology, Andhra University",
+          "ror": "049skhf47"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Franco Verni",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0003-3537-5024"
+    },
+    {
+      "name": "Letizia Modeo",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        },
+        {
+          "name": "CIME, Centro Interdipartimentale di Microscopia Elettronica, Università di Pisa",
+          "ror": "03ad39j10"
+        },
+        {
+          "name": "CISUP, Centro per l’Integrazione della Strumentazione dell’Università di Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0003-2291-7218"
+    },
+    {
+      "name": "Giulio Petroni",
+      "affiliation": [
+        {
+          "name": "Department of Biology, University of Pisa",
+          "ror": "03ad39j10"
+        },
+        {
+          "name": "CIME, Centro Interdipartimentale di Microscopia Elettronica, Università di Pisa",
+          "ror": "03ad39j10"
+        },
+        {
+          "name": "CISUP, Centro per l’Integrazione della Strumentazione dell’Università di Pisa",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0001-9572-9897"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100079__s41598-020-76348-z.pdf"
+  ]
+}

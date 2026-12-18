@@ -1,0 +1,217 @@
+{
+  "doi": null,
+  "title": "Robust GHz-range AC Magnetometry with an ensemble of NV Centers in Diamond using Concatenated Continuous Dynamical Decoupling",
+  "publication_date": "2025-10-23",
+  "language": "English",
+  "abstract": "Sub-picotesla level magnetometry has been demonstrated using negatively-charged nitrogenvacancy (NV) centers in diamond by increasing the number of spins simultaneously used for sensing in an NV ensemble. However, such scale-up often introduces spatial inhomogeneities in detuning and control field amplitudes, which degrade sensitivity. Although several techniques have been utilized to overcome these challenges, including pulsed dynamical decoupling or shaped pulses, these are not generally compatible with the current state-of-the-art techniques for GHz-range AC magnetometry with NV ensembles, which are typically based on Rabi oscillations. In this work we experimentally demonstrate GHz-range AC magnetometry using a large ensemble of NV centers under spatially inhomogeneous drive fields by employing concatenated continuous dynamical decoupling, which is designed for robustness against such imperfections. We compare its performance with the conventional direct Rabi method and show that the robust dressed states in our method extend significantly the measuring range to weaker signals in GHz-range AC magnetometry.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "German Federal Ministry of Research, Technology and Space (BMFTR) via future cluster QSENS",
+      "grant_number": null
+    },
+    {
+      "funder_name": "German Federal Ministry of Research, Technology and Space (BMFTR) project EXTRASENS",
+      "grant_number": "13N16935"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research, Technology and Space (BMFTR) project DIAQNOS",
+      "grant_number": "13N16463"
+    },
+    {
+      "funder_name": "German Federal Ministry of Research, Technology and Space (BMFTR) project quNV2.0",
+      "grant_number": "13N16707"
+    },
+    {
+      "funder_name": "DLR via project QUASIMODO",
+      "grant_number": "50WM2170"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "386028944"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "387073854"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "445243414"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "491245864"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "499424854"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "532771161"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "546850640"
+    },
+    {
+      "funder_name": "joint DFG/JST ASPIRE program",
+      "grant_number": "554644981"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project QuMicro",
+      "grant_number": "101046911"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project SPINUS",
+      "grant_number": "101135699"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project CQuENS",
+      "grant_number": "101135359"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project QCIRCLE",
+      "grant_number": "101059999"
+    },
+    {
+      "funder_name": "European Union’s HORIZON Europe program via project FLORIN",
+      "grant_number": "101086142"
+    },
+    {
+      "funder_name": "European Research Council (ERC) via Synergy grant HyperQ",
+      "grant_number": "856432"
+    },
+    {
+      "funder_name": "IQST",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Carl-Zeiss-Stiftung",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Clore Israel Foundation Scholars Programme",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Israeli Council for Higher Education",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Milner Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ERC grant QRES",
+      "grant_number": "770929"
+    },
+    {
+      "funder_name": "Quantera grant MfQDS",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Israeli Science foundation (ISF)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Schwartzmann university chair",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Israeli Innovation Authority under the project “Quantum Computing Infrastructures”",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Takuya Kitamura",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        }
+      ],
+      "orcid": "0009-0006-1535-7258"
+    },
+    {
+      "name": "Genko Genov",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        }
+      ],
+      "orcid": "0000-0002-4538-6686"
+    },
+    {
+      "name": "Alon Salhov",
+      "affiliation": [
+        {
+          "name": "Racah Institute of Physics, The Hebrew University of Jerusalem",
+          "ror": "03qxff017"
+        }
+      ],
+      "orcid": "0000-0001-9111-2400"
+    },
+    {
+      "name": "Yutaka Kobayashi",
+      "affiliation": [
+        {
+          "name": "Advanced Materials Laboratory, Sumitomo Electric Industries Ltd.",
+          "ror": "05rnkb382"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Shinobu Onoda",
+      "affiliation": [
+        {
+          "name": "Quantum Materials and Applications Research Center, National Institutes for Quantum Science and Technology",
+          "ror": "020rbyg91"
+        }
+      ],
+      "orcid": "0000-0003-1425-0708"
+    },
+    {
+      "name": "Junichi Isoya",
+      "affiliation": [
+        {
+          "name": "Faculty of Pure and Applied Sciences, University of Tsukuba",
+          "ror": "02956yf07"
+        }
+      ],
+      "orcid": "0000-0002-9598-625X"
+    },
+    {
+      "name": "Alex Retzker",
+      "affiliation": [
+        {
+          "name": "Racah Institute of Physics, The Hebrew University of Jerusalem",
+          "ror": "03qxff017"
+        },
+        {
+          "name": "AWS Center for Quantum Computing",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-7291-7120"
+    },
+    {
+      "name": "Fedor Jelezko",
+      "affiliation": [
+        {
+          "name": "Institute for Quantum Optics, Ulm University",
+          "ror": "032000t02"
+        }
+      ],
+      "orcid": "0000-0001-5759-3917"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100063__SPINUS 2510.20401v1.pdf"
+  ]
+}

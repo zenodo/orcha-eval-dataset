@@ -1,0 +1,87 @@
+{
+  "doi": "10.1103/PhysRevLett.121.021801",
+  "issn": [
+    {
+      "value": "0031-9007",
+      "type": "print"
+    },
+    {
+      "value": "1079-7114",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review Letters",
+    "volume": "121",
+    "issue": "2",
+    "article_number": "021801"
+  },
+  "title": "Higgs Pair Production as a Signal of Enhanced Yukawa Couplings",
+  "publication_date": "2018-07-12",
+  "language": "English",
+  "abstract": "We present a nontrivial correlation between the enhancement of the Higgs-fermion couplings and the Higgs pair production cross section in two Higgs doublet models with a flavor symmetry, with implications for LHC searches. This symmetry suppresses flavor-changing neutral couplings of the Higgs boson and allows for a partial explanation of the hierarchy in the Yukawa sector. After taking into account the constraints from electroweak precision measurements, Higgs coupling strength measurements, and unitarity and perturbativity bounds, we identify an interesting region of parameter space leading to enhanced Yukawa couplings as well as enhanced di-Higgs gluon fusion production at the LHC reach. This effect is visible in both the resonant and nonresonant contributions to the Higgs pair production cross section. We encourage dedicated searches based on differential distributions as a novel way to indirectly probe enhanced Higgs couplings to light fermions.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of High Energy Physics",
+      "grant_number": "DE-AC02-07CH11359"
+    },
+    {
+      "funder_name": "German Research Foundation (DFG)",
+      "grant_number": "FOR 2239"
+    },
+    {
+      "funder_name": "Cluster of Excellence Precision Physics, Fundamental Interactions and Structure of Matter",
+      "grant_number": "PRISMA–EXC 1098"
+    },
+    {
+      "funder_name": "German Federal Ministry for Education and Research (BMBF)",
+      "grant_number": "05H12UME"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Martin Bauer",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0003-4079-6368"
+    },
+    {
+      "name": "Marcela Carena",
+      "affiliation": [
+        {
+          "name": "Fermilab",
+          "ror": "020hgte69"
+        },
+        {
+          "name": "Enrico Fermi Institute, University of Chicago",
+          "ror": "024mw5h28"
+        },
+        {
+          "name": "Kavli Institute for Cosmological Physics, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0003-0223-5818"
+    },
+    {
+      "name": "Adrián Carmona",
+      "affiliation": [
+        {
+          "name": "PRISMA Cluster of Excellence & Mainz Institute for Theoretical Physics, Johannes Gutenberg University",
+          "ror": "023b0x485"
+        }
+      ],
+      "orcid": "0000-0002-6706-3458"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100065__PhysRevLett.121.021801.pdf"
+  ]
+}

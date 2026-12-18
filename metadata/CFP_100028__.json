@@ -1,0 +1,109 @@
+{
+  "doi": null,
+  "title": "Numerical studies on the finite temperature CP restoration in 4D SU(N) gauge theory at θ=π",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "Recent studies on the ’t Hooft anomaly matching condition have suggested a nontrivial phase structure in 4D SU(𝑁) gauge theory at 𝜃 = 𝜋. In the large-𝑁 limit, it has been found that CP symmetry at 𝜃 = 𝜋 is broken in the confined phase, while it restores in the deconfined phase, which is indeed one of the possible scenarios. However, at small 𝑁, one may find other situations that are consistent with the consequence of the anomaly matching condition. Here we investigate this issue for 𝑁 = 2 by direct lattice calculations. The crucial point to note is that the CP restoration can be probed by the sudden change of the tail of the topological charge distribution at 𝜃 = 0, which can be seen by simulating the theory at imaginary 𝜃 without the sign problem. Our results suggest that the CP restoration at 𝜃 = 𝜋 occurs at temperature higher than the deconfining temperature unlike the situation in the large-𝑁 limit.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "Particle, Nuclear and Astro Physics Simulation Program of Institute of Particle and Nuclear Studies, High Energy Accelerator Research Organization (KEK)",
+      "grant_number": "2021-005"
+    },
+    {
+      "funder_name": "Particle, Nuclear and Astro Physics Simulation Program of Institute of Particle and Nuclear Studies, High Energy Accelerator Research Organization (KEK)",
+      "grant_number": "2022-004"
+    },
+    {
+      "funder_name": "JSPS Grantin-Aid for Transformative Research Areas (A)",
+      "grant_number": "JP21H05190"
+    },
+    {
+      "funder_name": "MEXT Q-LEAP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "JST PRESTO",
+      "grant_number": "JPMJPR2117"
+    },
+    {
+      "funder_name": "JSPS Grant-in-Aid for Transformative Research Areas (A)",
+      "grant_number": "JP21H05191"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Akira Matsumoto",
+      "affiliation": [
+        {
+          "name": "RIKEN iTHEMS",
+          "ror": "01sjwvz98"
+        }
+      ],
+      "orcid": "0000-0002-7662-1730"
+    },
+    {
+      "name": "Kohta Hatakeyama",
+      "affiliation": [
+        {
+          "name": "KEK Theory Center, High Energy Accelerator Research Organization",
+          "ror": "01g5y5k24"
+        }
+      ],
+      "orcid": "0000-0001-5965-8155"
+    },
+    {
+      "name": "Mitsuaki Hirasawa",
+      "affiliation": [
+        {
+          "name": "Sezione di Milano Bicocca, Istituto Nazionale di Fisica Nucleare",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0002-3222-547X"
+    },
+    {
+      "name": "Masazumi Honda",
+      "affiliation": [
+        {
+          "name": "RIKEN iTHEMS",
+          "ror": "01sjwvz98"
+        },
+        {
+          "name": "Center for Gravitational Physics and Quantum Information, Yukawa Institute for Theoretical Physics, Kyoto University",
+          "ror": "02kpeqv85"
+        }
+      ],
+      "orcid": "0000-0001-6935-5609"
+    },
+    {
+      "name": "Jun Nishimura",
+      "affiliation": [
+        {
+          "name": "KEK Theory Center, High Energy Accelerator Research Organization",
+          "ror": "01g5y5k24"
+        },
+        {
+          "name": "The Graduate University for Advanced Studies, SOKENDAI",
+          "ror": "0516ah480"
+        }
+      ],
+      "orcid": "0000-0003-3232-538X"
+    },
+    {
+      "name": "Atis Yosprakob",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Niigata University",
+          "ror": "04ww21r56"
+        }
+      ],
+      "orcid": "0000-0001-8597-1460"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100028__LATTICE2022_378.pdf"
+  ]
+}

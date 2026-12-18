@@ -1,0 +1,107 @@
+{
+  "doi": "10.1103/PhysRevD.98.013001",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "98",
+    "issue": "1",
+    "article_number": "013001"
+  },
+  "title": "One-loop electroweak radiative corrections to polarized Bhabha scattering",
+  "publication_date": "2018-07-02",
+  "language": "English",
+  "abstract": "Theoretical predictions for Bhabha scattering observables are presented including complete one-loop electroweak radiative corrections. Longitudinal polarization of the initial beams is taken into account. Numerical results for the asymmetry ALR and the relative correction δ are given for the set of future eþe− collider energies Ecm ¼ 250, 500, 1000 GeV with various polarization degrees.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Ministry of Education and Science of Russia",
+      "grant_number": "3.9696.2017/8.9"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Dimitri Bardin",
+      "affiliation": [
+        {
+          "name": "Dzhelepov Laboratory of Nuclear Problems, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": "0000-0002-3478-0135"
+    },
+    {
+      "name": "Yahor Dydyshka",
+      "affiliation": [
+        {
+          "name": "Dzhelepov Laboratory of Nuclear Problems, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": "0000-0001-8620-225X"
+    },
+    {
+      "name": "Lidia Kalinovskaya",
+      "affiliation": [
+        {
+          "name": "Dzhelepov Laboratory of Nuclear Problems, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": "0000-0001-5976-7933"
+    },
+    {
+      "name": "Leonid Rumyantsev",
+      "affiliation": [
+        {
+          "name": "Dzhelepov Laboratory of Nuclear Problems, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": "0000-0002-0308-9456"
+    },
+    {
+      "name": "Renat Sadykov",
+      "affiliation": [
+        {
+          "name": "Dzhelepov Laboratory of Nuclear Problems, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": "0000-0002-9157-6819"
+    },
+    {
+      "name": "Andrej Arbuzov",
+      "affiliation": [
+        {
+          "name": "Bogoliubov Laboratory of Theoretical Physics, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": "0000-0001-9326-6905"
+    },
+    {
+      "name": "Serge G. Bondarenko",
+      "affiliation": [
+        {
+          "name": "Bogoliubov Laboratory of Theoretical Physics, JINR, Dubna",
+          "ror": "044yd9t77"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100064__PhysRevD.98.013001.pdf"
+  ]
+}

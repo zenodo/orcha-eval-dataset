@@ -5,6 +5,15 @@
   "publication_date": "2024-01-08",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Axel Naumann",

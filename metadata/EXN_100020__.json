@@ -1,0 +1,296 @@
+{
+  "doi": null,
+  "title": "Upgrade trigger: Biannual performance update",
+  "publication_date": "2017-02-23",
+  "language": "English",
+  "abstract": "This document presents the performance of the LHCb Upgrade trigger reconstruction sequence, incorporating changes to the underlying reconstruction algorithms and detector description since the Trigger and Online Upgrade TDR. An updated extrapolation is presented using the most recent example of an Event Filter Farm node.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Roel Aaij",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0533-1952"
+    },
+    {
+      "name": "Johannes Albrecht",
+      "affiliation": [
+        {
+          "name": "Fakultat Physik, Technische Universitat Dortmund",
+          "ror": "01k97gp34"
+        }
+      ],
+      "orcid": "0000-0001-8636-1621"
+    },
+    {
+      "name": "Benjamin Couturier",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6749-1033"
+    },
+    {
+      "name": "Sevda Esen",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0003-2437-8078"
+    },
+    {
+      "name": "Michel De Cian",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0002-1268-9621"
+    },
+    {
+      "name": "Jacco De Vries",
+      "affiliation": [
+        {
+          "name": "Nikhef National Institute for Subatomic Physics",
+          "ror": "00f9tz983"
+        }
+      ],
+      "orcid": "0000-0003-4712-9816"
+    },
+    {
+      "name": "Agnieszka Dziurda",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4338-7156"
+    },
+    {
+      "name": "Conor Fitzpatrick",
+      "affiliation": [
+        {
+          "name": "Insitute of Physics, Ecole Polytechnique Federale de Lausanne (EPFL)",
+          "ror": "02s376052"
+        }
+      ],
+      "orcid": "0000-0003-3674-0812"
+    },
+    {
+      "name": "Marianna Fontana",
+      "affiliation": [
+        {
+          "name": "Sezione INFN di Cagliari",
+          "ror": "03paz5966"
+        }
+      ],
+      "orcid": "0000-0003-4727-831X"
+    },
+    {
+      "name": "Lucia Grillo",
+      "affiliation": [
+        {
+          "name": "Sezione INFN di Milano Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0001-5360-0091"
+    },
+    {
+      "name": "Christoph Hasse",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9658-8827"
+    },
+    {
+      "name": "Chris Jones",
+      "affiliation": [
+        {
+          "name": "Cavendish Laboratory, University of Cambridge",
+          "ror": "013meh722"
+        }
+      ],
+      "orcid": "0000-0003-1699-8816"
+    },
+    {
+      "name": "Renaud Le Gac",
+      "affiliation": [
+        {
+          "name": "CPPM, Aix-Marseille Universite",
+          "ror": "00fw8bp86"
+        }
+      ],
+      "orcid": "0000-0002-7551-6971"
+    },
+    {
+      "name": "Rosen Matev",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8713-6119"
+    },
+    {
+      "name": "Niko Neufeld",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2298-0102"
+    },
+    {
+      "name": "T. Nikodem",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Francesco Polci",
+      "affiliation": [
+        {
+          "name": "LPNHE, Universite Pierre et Marie Curie, Universite Paris Diderot",
+          "ror": "01hg8p552"
+        }
+      ],
+      "orcid": "0000-0001-8058-0436"
+    },
+    {
+      "name": "Luigi Del Buono",
+      "affiliation": [
+        {
+          "name": "LPNHE, Universite Pierre et Marie Curie, Universite Paris Diderot",
+          "ror": "01hg8p552"
+        }
+      ],
+      "orcid": "0000-0003-4774-2194"
+    },
+    {
+      "name": "Renato Quagliani",
+      "affiliation": [
+        {
+          "name": "LAL, Universite Paris-Sud",
+          "ror": "03gc1p724"
+        }
+      ],
+      "orcid": "0000-0002-3632-2453"
+    },
+    {
+      "name": "Rainer Schwemmer",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Paul Seyfert",
+      "affiliation": [
+        {
+          "name": "Sezione INFN di Milano Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0001-5419-2763"
+    },
+    {
+      "name": "Sascha Stahl",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8243-400X"
+    },
+    {
+      "name": "Tomasz Szumlak",
+      "affiliation": [
+        {
+          "name": "AGH - University of Science and Technology, Faculty of Physics and Applied Computer Science",
+          "ror": "00bas1c41"
+        }
+      ],
+      "orcid": "0000-0002-2562-7163"
+    },
+    {
+      "name": "Mika Vesterinen",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0001-7717-2765"
+    },
+    {
+      "name": "Joanna Wanczyk",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8562-1863"
+    },
+    {
+      "name": "Mark Williams",
+      "affiliation": [
+        {
+          "name": "School of Physics and Astronomy, University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0001-5448-4213"
+    },
+    {
+      "name": "Hang Yin",
+      "affiliation": [
+        {
+          "name": "Institute of Particle Physics, Central China Normal University",
+          "ror": "03x1jna21"
+        }
+      ],
+      "orcid": "0000-0001-6977-8257"
+    },
+    {
+      "name": "Emilia Anna Zacharjasz",
+      "affiliation": [
+        {
+          "name": "AGH - University of Science and Technology, Faculty of Physics and Applied Computer Science",
+          "ror": "00bas1c41"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100020__LHCb-PUB-2017-005.pdf"
+  ]
+}

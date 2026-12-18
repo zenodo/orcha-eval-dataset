@@ -1,0 +1,167 @@
+{
+  "doi": null,
+  "title": "Two-Photon Interference of Photons from Remote Tin-Vacancy Centers in Diamond",
+  "publication_date": "2025-03-12",
+  "language": "English",
+  "abstract": "Scalable quantum networks rely on optical connections between long-lived qubits to distribute entanglement. Tin vacancies in diamond have emerged as promising qubits, offering extended spin coherence times at liquid helium temperatures and spin-dependent, highly coherent optical transitions for effective photon-based communication. Connecting remote nodes requires quantum interference of indistinguishable photons, which is challenging in an inhomogeneous solid-state environment. Here, we demonstrate a two-node experiment with tin vacancies in diamond, which exhibit a resonant frequency distribution spanning approximately 8 GHz. To overcome the frequency mismatch, we tune the resonant frequencies of one node using the Stark effect. We achieve tunability up to 4 GHz while maintaining optical coherence. As a demonstration, we achieve detuning-dependent remote two-photon interference between separate nodes, obtaining 80(6) % interference visibility without postprocessing when the defects’ optical transitions are tuned into resonance, and 63(8) % with detuning up to 20 times their natural linewidths. These results highlight the potential of tin-vacancy centres in diamond for establishing robust optical links between remote quantum registers.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Spinning project (BMBF)",
+      "grant_number": "13N16219"
+    },
+    {
+      "funder_name": "QR.X project (BMBF)",
+      "grant_number": "16KISQ013"
+    },
+    {
+      "funder_name": "QMinT (BMBF)",
+      "grant_number": "13N15976"
+    },
+    {
+      "funder_name": "European Union via SPINUS",
+      "grant_number": null
+    },
+    {
+      "funder_name": "German Research Foundation (DFG)",
+      "grant_number": "RTG 2642"
+    },
+    {
+      "funder_name": "state of Baden-W¨urttemberg",
+      "grant_number": "QC4BW"
+    },
+    {
+      "funder_name": "state of Baden-W¨urttemberg",
+      "grant_number": "KQCBW24"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Vladislav Bushmakin",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        },
+        {
+          "name": "Max Planck Institute for Solid State Research",
+          "ror": "005bk2339"
+        }
+      ],
+      "orcid": "0000-0001-6195-0622"
+    },
+    {
+      "name": "Oliver von Berg",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0009-0004-8884-2022"
+    },
+    {
+      "name": "Colin Sauerzapf",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0009-0004-7655-9289"
+    },
+    {
+      "name": "Sreehari Jayaram",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-2828-2279"
+    },
+    {
+      "name": "Andrej Denisenko",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0009-0004-1404-604X"
+    },
+    {
+      "name": "Cristina Tarin",
+      "affiliation": [
+        {
+          "name": "Institute for System Dynamics, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-6799-7138"
+    },
+    {
+      "name": "Jens Anders",
+      "affiliation": [
+        {
+          "name": "Institute of Smart Sensors, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-2498-0352"
+    },
+    {
+      "name": "Vadim Vorobyov",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-6784-4932"
+    },
+    {
+      "name": "Ilja Gerhardt",
+      "affiliation": [
+        {
+          "name": "Institut fur Festkorperphysik, Leibniz Universitat Hannover",
+          "ror": "0304hq317"
+        }
+      ],
+      "orcid": "0000-0001-5807-2929"
+    },
+    {
+      "name": "Di Liu",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        },
+        {
+          "name": "John A. Paulson School of Engineering and Applied Sciences, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Joerg Wrachtrup",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universitat Stuttgart",
+          "ror": "04vnq7t77"
+        },
+        {
+          "name": "Max Planck Institute for Solid State Research",
+          "ror": "005bk2339"
+        }
+      ],
+      "orcid": "0000-0003-3328-9093"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100059__SPINUS 2412.17539v3.pdf"
+  ]
+}

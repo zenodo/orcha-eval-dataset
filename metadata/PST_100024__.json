@@ -1,0 +1,36 @@
+{
+  "doi": null,
+  "title": "Multiparton Interaction Parameters Tuning in PYTHIA 8 and LHCb Tuning Infrastructure",
+  "subtitle": "On behalf of LHCb Simulation Project",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "NCN",
+      "grant_number": "UMO-2019/35/O/ST2/00546"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Saliha Bashir",
+      "affiliation": [
+        {
+          "name": "Department of Particle Interaction and Detection, AGH University of Krakow",
+          "ror": "00bas1c41"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9861-8922"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100024__Poster-2023-1119.pdf"
+  ]
+}

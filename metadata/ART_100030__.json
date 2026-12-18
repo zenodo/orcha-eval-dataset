@@ -16,6 +16,19 @@
   "publication_date": "2026-04-10",
   "language": "English",
   "abstract": "Scandium-based silicides have attracted attention as new contact materials for ultimately scaled CMOS devices. Excellent contact properties in combination with P-doped Si have been demonstrated. However, as opposed to the conventional Ti, Co and Ni silicides, little is known about the formation mechanisms and properties of Sc silicides. This manuscript therefore reports on the formation and structural properties of orthorhombic ScSi silicide formed by solid state reaction between a sputter deposited 15 nm Sc film and a Si(001) substrate. Synchrotron X-ray diffraction (XRD) pole figures, in combination with cross section transmission electron microscopy, are leveraged to determine the texture of ScSi. An epitaxial texture with two different components is evidenced. Large (≳ 20 nm) grains, having a minimal defectivity originating from the lattice mismatch between the silicide and the substrate, are distinguished from small (≲ 5 nm) nanotwinned grains. The formation of these two sets of grains is investigated by in situ XRD. Due to a solid state amorphization reaction between Sc and Si, the formation of orthorhombic ScSi is preceded by the formation of an amorphous ScSi phase. Orthorhombic ScSi formation is initiated at ~320°C by the crystallization of small nuclei at the interface with Si, as evidenced for the first time by cross sectional transmission electron microscopy. These nuclei share a singular epitaxial orientation, corresponding to the one of the large grains in the final ScSi film. Further crystallization occurs anisotropically in the lateral direction. Along the c-axis, the initial epitaxial orientation is maintained. However, along the a-axis, twin defects are generated, resulting in the small grain size.",
+  "keywords": null,
+  "license": "Creative Commons Attribution (CC BY) license",
+  "copyright": "2026 Author(s)",
+  "funding": [
+    {
+      "funder_name": "Chips Joint Undertaking",
+      "grant_number": "101183266"
+    },
+    {
+      "funder_name": "Horizon Europe programs",
+      "grant_number": "101183277"
+    }
+  ],
   "authors": [
     {
       "name": "Bert Pollefliet",

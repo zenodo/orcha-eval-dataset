@@ -1,0 +1,313 @@
+{
+  "doi": null,
+  "title": "Findings of the Physics Beyond Colliders ECN3 Beam Delivery Task Force",
+  "publication_date": "2023-03-11",
+  "language": "English",
+  "abstract": "The ECN3 Beam Delivery Task Force was mandated by the PBC Study Group to assess the technical feasibility of increasing the proton beam intensity to the ECN3 hall of the North Area to satisfy the demands of a compelling set of PBC experimental physics proposals. This report summarises the findings of the Task Force that converge on a technically feasible solution with an implementation timeline that could exploit and build upon the investment already foreseen as part of Phase 1 of the NA-CONS project, and take the SPS complex into a new intensity frontier for Fixed Target physics in Run4.",
+  "keywords": [
+    "PBC",
+    "NA-CONS",
+    "ECN3",
+    "beam delivery",
+    "task force",
+    "high intensity upgrade"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Claudia Ahdida",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2387-2413"
+    },
+    {
+      "name": "Hannes Bartosik",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4251-7118"
+    },
+    {
+      "name": "Johannes Bernhard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9256-971X"
+    },
+    {
+      "name": "Markus Brugger",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3645-7091"
+    },
+    {
+      "name": "Marco Calviani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8213-8358"
+    },
+    {
+      "name": "Antoine Colinet",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Luigi Salvatore Esposito",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8771-7690"
+    },
+    {
+      "name": "Rui Franqueira Ximenes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6228-0066"
+    },
+    {
+      "name": "Matthew Alexander Fraser",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6949-0261"
+    },
+    {
+      "name": "Fabrice Gautheron",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0003-8261-6457"
+    },
+    {
+      "name": "Jean-Louis Grenard",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1014-1611"
+    },
+    {
+      "name": "Yacine Kadi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5618-4644"
+    },
+    {
+      "name": "Verena Kain",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3135-2004"
+    },
+    {
+      "name": "Antonio Lafuente",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7466-772X"
+    },
+    {
+      "name": "Ivan Josifovic",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3772-506X"
+    },
+    {
+      "name": "Kevin Shing Bruce Li",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-5358-7665"
+    },
+    {
+      "name": "Giuseppe Mazzola",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-2138-6402"
+    },
+    {
+      "name": "Elzbieta Nowak",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "K. Pal",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Tirsi Prebibaj",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-4475-8338"
+    },
+    {
+      "name": "Rebecca Ramjiawan",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1248-8608"
+    },
+    {
+      "name": "Ivan Romera Ramirez",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Federico Roncarolo",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-6313-073X"
+    },
+    {
+      "name": "Philip Schwarz",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-9309-6342"
+    },
+    {
+      "name": "Francesco Maria Velotti",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7815-6011"
+    },
+    {
+      "name": "Camille Vendeuvre",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0000-0120-1232"
+    },
+    {
+      "name": "Maarten van Dijk",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2538-5798"
+    },
+    {
+      "name": "Christos Zamantzas",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7389-8788"
+    },
+    {
+      "name": "Thomas Zickler",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9422-6275"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100036__PBC ECN3 TF Final Report.pdf"
+  ]
+}

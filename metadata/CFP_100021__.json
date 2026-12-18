@@ -1,0 +1,154 @@
+{
+  "doi": null,
+  "title": "Magnetic field simulations and measurements on mini-ICAL",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "The proposed ICAL detector is designed to detect muons generated from interaction of νµ and anti-νµ with Iron. It is designed with a maximum magnetic field of about 1.5 Tesla (with 90% of its volume having > 1 Tesla magnetic field). The magnetic field is intended for charge identification and momentum reconstruction of the muons. The mini-ICAL is a fully functional 85-ton prototype detector. One of the main challenges for the mini-ICAL detector is to produce the required B-field and to measure it as accurately as possible to study muons. For the purpose of measuring the B-field in the detector, Hall sensor PCBs are used. Hall sensors provide real time measurement of B-field. Calibration and systematic study of characteristics of the Hall sensors which are used for the measurement are carried out. Out of 11 layers of iron, 3 layers (1, 6 and 11) have provision for measurement of B-field using Hall sensor. In the mentioned layers, the gap between the adjacent plates is kept 3-4 mm for the purpose of inserting of the Hall sensor PCBs. In the rest of the layers, the gap between the plates is kept 2 mm. Measurements of magnetic field in the air gap between the plates and measurement of fringe field is done with a precision of 3% for the top layer. This will help in completing the study on the final magnetic field configuration of ICAL.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Honey Khindri",
+      "affiliation": [
+        {
+          "name": "Homi Bhabha National Institute",
+          "ror": "02bv3zr67"
+        },
+        {
+          "name": "The Institute of Mathematical Sciences,CIT Campus",
+          "ror": "05078rg59"
+        },
+        {
+          "name": "Tata Institute of Fundamental Research",
+          "ror": "03ht1xw27"
+        }
+      ],
+      "orcid": "0009-0005-5127-0072"
+    },
+    {
+      "name": "B. Satyanarayana",
+      "affiliation": [
+        {
+          "name": "Tata Institute of Fundamental Research",
+          "ror": "03ht1xw27"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Vivek M. Datar",
+      "affiliation": [
+        {
+          "name": "The Institute of Mathematical Sciences,CIT Campus",
+          "ror": "05078rg59"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Nilesh Dalal",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Satya P Prabhakar",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ajith Swaminathan",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sandip Patel",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Anirban De",
+      "affiliation": [
+        {
+          "name": "Variable Energy Cyclotron Centre",
+          "ror": "01v4s0f07"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gobinda Majumder",
+      "affiliation": [
+        {
+          "name": "Tata Institute of Fundamental Research",
+          "ror": "03ht1xw27"
+        }
+      ],
+      "orcid": "0000-0002-3815-5222"
+    },
+    {
+      "name": "Prakash S. Shetty",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Siva Rama Krishna",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Tiruvisanallur S. Srinivasan",
+      "affiliation": [
+        {
+          "name": "Bhabha Atomic Research Centre",
+          "ror": "05w6wfp17"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sajjan K. Thakur",
+      "affiliation": [
+        {
+          "name": "Variable Energy Cyclotron Centre",
+          "ror": "01v4s0f07"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100021__ICHEP2022_1130.pdf"
+  ]
+}

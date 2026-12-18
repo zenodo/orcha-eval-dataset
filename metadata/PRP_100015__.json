@@ -4,6 +4,31 @@
   "publication_date": "2024-11-18",
   "language": "English",
   "abstract": "Quantum phase transitions reveal deep insights into the behavior of many-body quantum systems, but identifying these transitions without well-defined order parameters remains a significant challenge. In this work, we introduce a novel approach to constructing phase diagrams using the vector field of the reduced fidelity susceptibility (RFS). This method maps quantum phases and formulates an optimization problem to discover observables corresponding to order parameters. We demonstrate the effectiveness of our approach by applying it to well-established models, including the Axial Next Nearest Neighbour Interaction (ANNNI) model, a cluster state model, and a chain of Rydberg atoms. By analyzing observable decompositions into eigen-projectors and finite-size scaling, our method successfully identifies order parameters and characterizes quantum phase transitions with high precision. Our results provide a powerful tool for exploring quantum phases in systems where conventional order parameters are not readily available.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "BasQ strategy of the Department of Science, Universities, and Innovation of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MCIN/AEI/ 10.13039/501100011033 and by “ERDF A way of making Europe”",
+      "grant_number": "PID2021-126273NBI00"
+    },
+    {
+      "funder_name": "Basque Government",
+      "grant_number": "IT1470-22"
+    },
+    {
+      "funder_name": "EU via QuantERA project T-NiSQ funded by MCIN/AEI/10.13039/501100011033 and by the European Union “NextGenerationEU”/PRTR",
+      "grant_number": "PCI2022-132984"
+    },
+    {
+      "funder_name": "Ministry of Economic Affairs and Digital Transformation of the Spanish Government through the QUANTUM ENIA project called – Quantum Spain project, and by the European Union through the Recovery, Transformation, and Resilience Plan – NextGenerationEU within the framework of the Digital Spain 2026 Agenda",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Nicola Mariella",

@@ -1,0 +1,34 @@
+{
+  "doi": null,
+  "title": "The HL-LHC upgrades of the ATLAS luminosity detector LUCID",
+  "publication_date": "2026-07-07",
+  "language": "English",
+  "abstract": "Luminosity is a key input for the ATLAS physics program, entering cross-section measurements, searches for new phenomena, trigger operation, and the monitoring of LHC beam conditions. In Run 2 and Run 3, the main ATLAS luminosity measurement is provided by LUCID-2, a Cherenkov detector based on photomultiplier tubes (PMTs), which can provide bunch-resolved luminosity measurements over the full LHC luminosity range. During Run 2, ATLAS achieved a total luminosity uncertainty of 0.83%, the most precise result obtained so far at a hadron collider. In Run 3, LUCID-2 has continued to deliver stable luminosity measurements, when compared to other ATLAS subsystems, showing variations below the percent level. The ATLAS physics program at the High Luminosity LHC (HL-LHC) calls for a precision in the luminosity measurement of 1%. To fulfill such requirement in an environment characterized by up to 140 simultaneous interactions per bunch-crossing, several luminosity detectors are being developed. This contribution presents the performance of the LUCID HL-LHC upgrade prototypes, based both on PMTs and silicon sensors, discussing the different technologies employed and their performance during the LHC Run 3.",
+  "keywords": [
+    "Luminosity",
+    "LUCID",
+    "HL-LHC"
+  ],
+  "license": "CC-BY-4.0 license",
+  "copyright": "2026 CERN for the benefit of the ATLAS Collaboration",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Elisa Sanzani",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy A. Righi, Universita di Bologna",
+          "ror": "01111rn36"
+        },
+        {
+          "name": "Istituto Nazionale di Fisica Nucleare (INFN), Sezione di Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0002-9478-0671"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100010__ATL-FWD-PROC-2026-004.pdf"
+  ]
+}

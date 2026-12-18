@@ -1,0 +1,101 @@
+{
+  "doi": "10.1103/PhysRevD.97.063521",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "97",
+    "issue": "6",
+    "article_number": "063521"
+  },
+  "title": "Vector disformal transformation of cosmological perturbations",
+  "publication_date": "2018-03-19",
+  "language": "English",
+  "abstract": "We study disformal transformations of cosmological perturbations by vector fields in theories invariant under Uð1Þ gauge transformations. Three types of vector disformal transformations are considered: (i) disformal transformations by a single timelike vector; (ii) disformal transformations by a single spacelike vector; and (iii) disformal transformations by three spacelike vectors. We show that transformations of type (i) do not change either curvature perturbation or gravitational waves; that those of type (ii) do not change curvature perturbation but change gravitational waves; and that those of type (iii) change both curvature perturbation and gravitational waves. Therefore, coupling matter fields to the metric after disformal transformations of type (ii) or (iii) in principle have observable consequences. While the recent multi-messenger observation of binary neutron stars has singled out a proper disformal frame at the present epoch with a high precision, the result of the present paper may thus help distinguishing disformal frames in the early universe.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Japan Society for the Promotion of Science (JSPS) Grants-in-Aid for Scientific Research (KAKENHI)",
+      "grant_number": "17H02890"
+    },
+    {
+      "funder_name": "Japan Society for the Promotion of Science (JSPS) Grants-in-Aid for Scientific Research (KAKENHI)",
+      "grant_number": "17H06359"
+    },
+    {
+      "funder_name": "World Premier International Research Center Initiative (WPI), MEXT, Japan",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Vassilis Papadopoulos",
+      "affiliation": [
+        {
+          "name": "Ecole Normale Superieure",
+          "ror": "05a0dhs15"
+        }
+      ],
+      "orcid": "0000-0003-3270-5219"
+    },
+    {
+      "name": "Moslem Zarei",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Isfahan University of Technology",
+          "ror": "00af3sa43"
+        },
+        {
+          "name": "ICRANet-Isfahan, Isfahan University of Technology",
+          "ror": "00af3sa43"
+        },
+        {
+          "name": "School of Astronomy, Institute for Research in Fundamental Sciences (IPM)",
+          "ror": "04xreqs31"
+        }
+      ],
+      "orcid": "0000-0001-7744-2817"
+    },
+    {
+      "name": "Hassan Firouzjahi",
+      "affiliation": [
+        {
+          "name": "School of Astronomy, Institute for Research in Fundamental Sciences (IPM)",
+          "ror": "04xreqs31"
+        }
+      ],
+      "orcid": "0000-0002-1850-4392"
+    },
+    {
+      "name": "Shinji Mukohyama",
+      "affiliation": [
+        {
+          "name": "Center for Gravitational Physics, Yukawa Institute for Theoretical Physics",
+          "ror": "02kpeqv85"
+        },
+        {
+          "name": "Kavli Institute for the Physics and Mathematics of the Universe (WPI), The University of Tokyo Institutes for Advanced Study, The University of Tokyo",
+          "ror": "02chw6z69"
+        },
+        {
+          "name": "Laboratoire de Mathematiques et Physique Theorique (UMR CNRS 7350), Universite François Rabelais",
+          "ror": "02wwzvj46"
+        }
+      ],
+      "orcid": "0000-0002-9934-2785"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100062__PhysRevD.97.063521.pdf"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "doi": null,
+  "title": "Determination of Lee-Yang edge singularities in QCD by rational approximations",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "We report updated results on the determination of Lee-Yang edge (LYE) singularities in 𝑁𝑓 = 2 + 1 QCD using highly improved staggered quarks (HISQ) with physical masses on 𝑁𝜏 = 4, 6, 8 lattices. The singularity structure of QCD in the complex 𝜇𝐵 plane is probed using conserved charges calculated at imaginary 𝜇𝐵. The location of the singularities is determined by studying the (uncancelled) poles of multi-point Padé approximants. We show that close to the Roberge-Weiss (RW) transition, the location of the LYE singularities scales according to the 3-d 𝑍(2) universality class. By combining the new 𝑁𝜏 = 6 data with the 𝑁𝜏 = 4 data from our previous analysis we extract a rough estimate for the RW temperature in the continuum limit. We also discuss some preliminary results for the singularities close to the chiral phase transition obtained from simulations on 𝑁𝜏 = 6, 8 lattices.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "European Union Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement (EuroPLEx)",
+      "grant_number": "813942"
+    },
+    {
+      "funder_name": "I.N.F.N. under the research project i.s. QCDLAT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CINECA under both the I.N.F.N-CINECA agreement and the ISCRA B program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Gauss Centre for Supercomputing",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Bielefeld University",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Kevin Zambello",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica, Università di Pisa and INFN",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0002-6179-9501"
+    },
+    {
+      "name": "David Anthony Clarke",
+      "affiliation": [
+        {
+          "name": "Fakultät für Physik, Universität Bielefeld",
+          "ror": "02hpadn98"
+        }
+      ],
+      "orcid": "0000-0002-5570-0894"
+    },
+    {
+      "name": "Petros Dimopoulos",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Scienze Matematiche, Fisiche e Informatiche, Università di Parma and INFN, Gruppo Collegato di Parma",
+          "ror": "02k7wn190"
+        }
+      ],
+      "orcid": "0000-0002-8660-714X"
+    },
+    {
+      "name": "Francesco Di Renzo",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Scienze Matematiche, Fisiche e Informatiche, Università di Parma and INFN, Gruppo Collegato di Parma",
+          "ror": "02k7wn190"
+        }
+      ],
+      "orcid": "0000-0003-3640-2960"
+    },
+    {
+      "name": "Jishnu Goswami",
+      "affiliation": [
+        {
+          "name": "RIKEN Center for Computational Science",
+          "ror": "03r519674"
+        }
+      ],
+      "orcid": "0000-0002-7877-3033"
+    },
+    {
+      "name": "Guido Nicotra",
+      "affiliation": [
+        {
+          "name": "Fakultät für Physik, Universität Bielefeld",
+          "ror": "02hpadn98"
+        }
+      ],
+      "orcid": "0000-0003-2072-7461"
+    },
+    {
+      "name": "Christian Schmidt",
+      "affiliation": [
+        {
+          "name": "Fakultät für Physik, Universität Bielefeld",
+          "ror": "02hpadn98"
+        }
+      ],
+      "orcid": "0000-0002-9071-4757"
+    },
+    {
+      "name": "Simran Singh",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Scienze Matematiche, Fisiche e Informatiche, Università di Parma and INFN, Gruppo Collegato di Parma",
+          "ror": "02k7wn190"
+        }
+      ],
+      "orcid": "0000-0002-9333-3925"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100025__LATTICE2022_164.pdf"
+  ]
+}

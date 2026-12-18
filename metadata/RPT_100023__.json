@@ -1,0 +1,47 @@
+{
+  "doi": "10.23731/CYRM- 2018- 001",
+  "title": "HIE-ISOLDE",
+  "subtitle": "Technical Design Report for the Energy Upgrade",
+  "publication_date": "2018",
+  "language": "English",
+  "abstract": "The Isotope mass Separator On-Line facility (ISOLDE) at CERN occupies a leading position in the field of radioactive ion beam research, as it can produce the largest range of isotopes worldwide—over 1000 isotopes of more than 70 elements. HIE-ISOLDE (High Energy and Intensity–ISOLDE) is an upgrade that aims to increase the facility’s energy and intensity reach, opening the way to new opportunities in multiple fields of physics: nuclear and atomic physics, astrophysics, and fundamental interactions. This technical design report presents the HIE-ISOLDE energy upgrade as built. The report is divided into six parts. The first details the motivation behind the project, as well as previous experiences with post-accelerated beams at the facility. The second part presents the design of the new linear accelerator and its components, including cryomodules, superconducting cavities, and solenoids, while the third focuses on beam dynamics. General services and systems are presented in the fourth part, while the fifth and sixth concern safety procedures and commissioning, respectively.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2018",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Yacine Kadi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5618-4644"
+    },
+    {
+      "name": "Matthew Alexander Fraser",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6949-0261"
+    },
+    {
+      "name": "Athena Papageorgiou Koufidou",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4956-511X"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100023__59-43-PB.pdf"
+  ]
+}

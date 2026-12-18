@@ -1,0 +1,32 @@
+{
+  "doi": null,
+  "title": "Triggerless Readout System and High-Level Trigger System for AMBER Experiment at CERN",
+  "publication_date": "2025-01-22",
+  "language": "English",
+  "abstract": "The available triggering methods limit traditional data acquisition systems. This work presents a novel approach that entirely eliminates the hardware trigger and its logic, replacing it with a streaming mode that offers unprecedented flexibility for physics experiments. Such a system is currently being developed for the AMBER experiment at CERN. It relies on an intelligent data acquisition framework that includes FPGA modules and advanced software processing. By implementing a triggerless mode, the system allows more time for data filtering and applying complex algorithms. Additionally, it uses a custom data protocol optimized to meet the specific requirements of the streaming system. The filtering process takes place on a server farm, which acts as a high-level trigger. I have designed and implemented a high-performance filtering framework that uses optimized algorithms and load balancing to handle high data rates. This work also covers the filter pipeline and the simulation chain used to generate synthetic data for testing and validation of the filtering system.",
+  "keywords": [
+    "data acquisition system",
+    "simulation",
+    "filtering",
+    "data streaming",
+    "high-level trigger"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Martin Zemko",
+      "affiliation": [
+        {
+          "name": "Czech Technical University in Prague",
+          "ror": "03kqpb082"
+        }
+      ],
+      "orcid": "0000-0002-0390-9418"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100022__CERN-THESIS-2024-323.pdf"
+  ]
+}

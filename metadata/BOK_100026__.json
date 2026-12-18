@@ -1,0 +1,41 @@
+{
+  "doi": "10.3390/books978-3-7258-2970-5",
+  "title": "Particle Theory and Theoretical Cosmology",
+  "subtitle": "Dedicated to Professor Paul Howard Frampton on the Occasion of His 80th Birthday",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivs (CC BY-NC-ND) license",
+  "copyright": "2025 by the authors",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Thomas Kephart",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy Vanderbilt University",
+          "ror": "02vm5rt34"
+        }
+      ],
+      "orcid": "0000-0001-6414-9590"
+    },
+    {
+      "name": "Paul Frampton",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Matematica e Fisica “Ennio De Giorgi” Universita del Salento",
+          "ror": "03fc1k060"
+        },
+        {
+          "name": "INFN-Lecce",
+          "ror": "00qrf6g60"
+        }
+      ],
+      "orcid": "0000-0002-2219-0330"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100026__Particle_Theory_and_Theoretical_CosmologymdashDedicated_to_Professor_Paul_Howard_Frampton_on_the_Occasion_of_His_80th_Birthday.pdf"
+  ]
+}

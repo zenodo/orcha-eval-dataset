@@ -16,6 +16,44 @@
   "publication_date": "2024-05-10",
   "language": "English",
   "abstract": "With the expanding reach of physics, xenon-based detectors such as PandaX-4T in the China Jinping Underground Laboratory aim to cover an energy range from sub-keV to multi-MeV. A linear response of the photomultiplier tubes (PMTs) is required for both scintillation and electroluminescence signals. Through a dedicated bench test, we investigated the cause of the non-linear response in the Hamamatsu R11410-23 PMTs used in PandaX-4T. The saturation and suppression of the PMT waveform observed during the commissioning of PandaX-4T were caused by the high-voltage divider base. The bench test data validated the de-saturation algorithm used in the PandaX-4T data analysis. We also confirmed the improvement in linearity of a new PMT base design with three more low radioactivity capacitors at later dynodes, which will be used to upgrade the PMT readout system in PandaX-4T.",
+  "keywords": [
+    "Noble liquid detectors (scintillation, ionization, double-phase)",
+    "Photon detectors for UV, visible and IR photons (vacuum) (photomultipliers, HPDs, others)",
+    "Scintillators, scintillation and light emission processes (solid, gas and liquid scintillators)",
+    "Time projection Chambers (TPC)"
+  ],
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": "2024 The Author(s)",
+  "funding": [
+    {
+      "funder_name": "National Science Foundation of China",
+      "grant_number": "12105052"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "grant_number": "12090060"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "grant_number": "12005131"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "grant_number": "11905128"
+    },
+    {
+      "funder_name": "National Science Foundation of China",
+      "grant_number": "11925502"
+    },
+    {
+      "funder_name": "Office of Science and Technology, Shanghai Municipal Government",
+      "grant_number": "18JC1410200"
+    },
+    {
+      "funder_name": "Office of Science and Technology, Shanghai Municipal Government",
+      "grant_number": "22JC1410100"
+    }
+  ],
   "authors": [
     {
       "name": "Lingyin Luo",

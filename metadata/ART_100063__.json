@@ -1,0 +1,85 @@
+{
+  "doi": "10.1103/PhysRevD.97.085024",
+  "issn": [
+    {
+      "type": "print",
+      "value": "2470-0010"
+    },
+    {
+      "type": "electronic",
+      "value": "2470-0029"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "97",
+    "issue": "8",
+    "article_number": "085024"
+  },
+  "title": "Clifford structures in noncommutative geometry and the extended scalar sector",
+  "publication_date": "2018-04-30",
+  "language": "English",
+  "abstract": "We consider aspects of the noncommutative approach to the standard model based on the spectral action principle. We show that as a consequence of the incorporation of the Clifford structures in the formalism, the spectral action contains an extended scalar sector, with respect to the minimal standard model. This may have interesting phenomenological consequences. Some of these new scalar fields carry both weak isospin and color indices. We calculate the new terms in spectral action due to the presence of these fields. Our analysis demonstrates that the fermionic doubling in the noncommutative geometry is not just a presence of spurious degrees of freedom, but it is an interesting and peculiar property of the formalism, which leads to physically valuable conclusions. Some of the new fields do not contribute to the physical fermionic action, but they appear in the bosonic spectral action. Their contributions to the Dirac operator correspond to couplings with the spurious fermions, which are projected out.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "COST action QSPACE",
+      "grant_number": null
+    },
+    {
+      "funder_name": "INFN Iniziativa Specifica GeoSymQFT",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Spanish MINECO",
+      "grant_number": "MDM-2014-0369"
+    },
+    {
+      "funder_name": "Sao-Paulo Research Foundation (FAPESP)",
+      "grant_number": "2015/05120-0"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Maxim Kurkov",
+      "affiliation": [
+        {
+          "name": "Centro de Matemática, Computação e Cognição, Universidade Federal do ABC",
+          "ror": "028kg9j04"
+        },
+        {
+          "name": "Dipartimento di Fisica “Ettore Pancini,” Universit `a di Napoli Federico II",
+          "ror": "05290cv24"
+        },
+        {
+          "name": "INFN, Sezione di Napoli",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0002-5075-4682"
+    },
+    {
+      "name": "Fedele Lizzi",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica “Ettore Pancini,” Universit `a di Napoli Federico II",
+          "ror": "05290cv24"
+        },
+        {
+          "name": "INFN, Sezione di Napoli",
+          "ror": "015kcdd40"
+        },
+        {
+          "name": "Departament de Física Qu `antica i Astrofísica and Institut de Cíencies del Cosmos (ICCUB), Universitat de Barcelona",
+          "ror": "021018s57"
+        }
+      ],
+      "orcid": "0000-0002-1092-0383"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100063__PhysRevD.97.085024.pdf"
+  ]
+}

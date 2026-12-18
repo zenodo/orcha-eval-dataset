@@ -1,0 +1,86 @@
+{
+  "doi": null,
+  "title": "A new era for the management of 10,000 Windows devices at CERN",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "CC BY 4.0",
+  "copyright": "2026 CERN",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Siavaș Firoozbakht",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Pablo Martin Zamora",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7201-0369"
+    },
+    {
+      "name": "Jonathan Rufus Samuel",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6028-7977"
+    },
+    {
+      "name": "Michał Kwiatek",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9442-3124"
+    },
+    {
+      "name": "Sébastien Dellabella",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Djilali Mamouzi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Antoine Blumenroeder",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100018__CHEP2026Poster.pdf"
+  ]
+}

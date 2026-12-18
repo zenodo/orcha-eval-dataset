@@ -1,0 +1,56 @@
+{
+  "doi": null,
+  "title": "PatLongLivedTracking: a tracking algorithm for the reconstruction of thedaughters of long-lived particles in LHCb",
+  "publication_date": "2018-12-05",
+  "language": "English",
+  "abstract": "The PatLongLivedTracking algorithm is used to reconstruct tracks from the daughters of long-lived particles such as K0S and Λ during Run II of the LHCb data-taking period. It uses as input tracks from the standalone tracking in the T stations and propagates them back through the magnetic field, where information from the TT detector is added. This note presents a detailed description of the algorithm and its performance.",
+  "keywords": null,
+  "license": "CC-BY-4.0 licence",
+  "copyright": "2018 CERN for the benefit of the LHCb collaboration",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Adam Davis",
+      "affiliation": [
+        {
+          "name": "University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0001-9458-5115"
+    },
+    {
+      "name": "Michel De Cian",
+      "affiliation": [
+        {
+          "name": "École Polytechnique Fédérale Lausanne",
+          "ror": "02s376052"
+        }
+      ],
+      "orcid": "0000-0002-1268-9621"
+    },
+    {
+      "name": "Adam Dendek",
+      "affiliation": [
+        {
+          "name": "AGH University of Science and Technology",
+          "ror": "00bas1c41"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Tomasz Szumlak",
+      "affiliation": [
+        {
+          "name": "AGH University of Science and Technology",
+          "ror": "00bas1c41"
+        }
+      ],
+      "orcid": "0000-0002-2562-7163"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100018__LHCb-PUB-2017-001.pdf"
+  ]
+}

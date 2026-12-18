@@ -1,0 +1,150 @@
+{
+  "doi": "10.1109/TNS.2025.3546459",
+  "issn": [
+    {
+      "value": "0018-9499",
+      "type": "print"
+    },
+    {
+      "value": "1558-1578",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IEEE Transactions on Nuclear Science",
+    "volume": "72",
+    "issue": "7",
+    "article_number": "2021-2028"
+  },
+  "title": "Online X-Ray Radiation Induced Attenuation of RPL Dosimeters: Dose Rate Dependence at High Doses",
+  "publication_date": "2025-07",
+  "language": "English",
+  "abstract": "Monitoring radiation levels accurately in high-dose environments is essential, particularly as the need for dose monitoring in the kGy–MGy range increases. Most dosimetry techniques are not reliable at these dose levels, necessitating the exploration of alternative methods. This study focuses on extending the sensitivity of radiophotoluminescence dosimeters (RPLDs) beyond their typical range by characterizing their response under X-ray irradiation. A dedicated setup allowing online characterizations of commercial RPLDs in a free space configuration is used to deliver total doses ranging from 0.5 to 75 kGy with dose rates varying from 0.04 to 1.77 Gy/s. Spectral radiation induced attenuation (RIA) is measured in the visible spectrum during and after irradiation to investigate the online kinetics of defect formation and their partial recovery. The spread on online RIA due to dose rate effects is quantified using the percentage coefficient of range (PCOR). For a 1-kGy dose in FD7 glass, the PCOR varied from 15% at 445 nm to 43% at 550 nm. RIA recovered up to 7% at 445 nm and 32% at 550 nm with a dose rate of 1.77 Gy/s. The set of collected results provides information on irradiation conditions and parameters that were never investigated in these dosimeters at high doses and paves the way for an extension of the methodologies currently used to measure doses in the MGy range.",
+  "keywords": [
+    "Attenuation",
+    "dose rate",
+    "dosimetry",
+    "radiation effects",
+    "X-rays"
+  ],
+  "license": "Creative Commons Attribution 4.0 License",
+  "copyright": "2025 The Authors",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Aditya Raj Mandal",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0009-0009-4161-7940"
+    },
+    {
+      "name": "Matteo Ferrari",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0000-0002-2447-9365"
+    },
+    {
+      "name": "Ygor Aguiar",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4416-2610"
+    },
+    {
+      "name": "Adriana Morana",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0000-0002-2842-6324"
+    },
+    {
+      "name": "Ruben Garcia Alia",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8030-1804"
+    },
+    {
+      "name": "Afrina Hasan",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        },
+        {
+          "name": "nanoCaps AS",
+          "ror": null
+        }
+      ],
+      "orcid": "0009-0008-6080-7988"
+    },
+    {
+      "name": "Emmanuel Marin",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0000-0001-5383-9553"
+    },
+    {
+      "name": "Youcef Ouerdane",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0000-0002-7210-0014"
+    },
+    {
+      "name": "Aziz Boukenter",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        }
+      ],
+      "orcid": "0000-0001-9850-5389"
+    },
+    {
+      "name": "Sylvain Girard",
+      "affiliation": [
+        {
+          "name": "Université Jean Monnet",
+          "ror": "030bahv93"
+        },
+        {
+          "name": "Institut Universitaire de France (IUF)",
+          "ror": "055khg266"
+        }
+      ],
+      "orcid": "0000-0002-9804-8971"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100054__Online_X-Ray_Radiation_Induced_Attenuation_of_RPL_Dosimeters_Dose_Rate_Dependence_at_High_Doses.pdf"
+  ]
+}

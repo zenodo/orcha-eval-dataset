@@ -1,0 +1,92 @@
+{
+  "doi": null,
+  "title": "Assessing the mental health state of LHC scientists",
+  "publication_date": "2025-01-28",
+  "language": "English",
+  "abstract": "A series of mental health awareness trainings have been initiated by the Early Career Scientists Fora (ECSF) to support and inform the LHC community. Building on a series of workshops, held online and in person at CERN between 2021 and 2023, a survey was shared with all four major experiments to assess the mental health perceptions and needs of participants. In this note the main survey findings are presented, with specific attention to the role work culture, career uncertainty, and support networks play in this scientific community. We hope this work raises awareness around the experience of mental health in a large international scientific collaboration and offer evidence that can foster deeper understanding and broaden the scope for impactful interventions.",
+  "keywords": [
+    "ALICE",
+    "CMS",
+    "LHCb",
+    "ATLAS",
+    "Mental health workshops"
+  ],
+  "license": "license CC-BY 4.0",
+  "copyright": "CERN on behalf of the ALICE and CMS Collaborations",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Florian Jonas",
+      "affiliation": [
+        {
+          "name": "ALICE collaboration, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1605-5837"
+    },
+    {
+      "name": "Luca Quaglia",
+      "affiliation": [
+        {
+          "name": "ALICE collaboration, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0793-8275"
+    },
+    {
+      "name": "Carolina Anna Reetz",
+      "affiliation": [
+        {
+          "name": "ALICE collaboration, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sarah Speziali",
+      "affiliation": [
+        {
+          "name": "Universita Telematica degli Studi IUL",
+          "ror": "02wgnr390"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Hannah Bossi",
+      "affiliation": [
+        {
+          "name": "CMS Collaboration, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7602-6432"
+    },
+    {
+      "name": "Kathryn Wendy Coldham",
+      "affiliation": [
+        {
+          "name": "CMS Collaboration, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sami Räsänen",
+      "affiliation": [
+        {
+          "name": "ALICE collaboration, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6792-7773"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100038__mentalHealthNote_finalWnoteNumbers.pdf"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "doi": "10.18429/JACoW-IPAC2023-THPA046",
+  "title": "OVERVIEW OF THE RADIATION LEVELS IN THE CERN ACCELERATOR COMPLEX AFTER LS2",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "The PSB, PS, and SPS accelerators at CERN provide highenergy proton and ion beams to a wide range of experiments, from fixed targets to the world’s biggest particle accelerator: the Large Hadron Collider (LHC). In 2021 and 2022, their beams have reached unprecedented intensities thanks to the LHC Injectors Upgrade (LIU) undertaken during the Long Shutdown 2 (LS2) in preparation of the High-Luminosity (HL) LHC era. The operation of these accelerators results in beam losses that generate a mixed radiation field that can negatively impact the exposed electronic systems through cumulative and single event effects. To minimise the associated damage, including potential the machine downtime due to radiation effects on electronics, the evolution and distribution of radiation levels must be carefully monitored across the CERN complex to promptly detect anomalies, to propose mitigation measures to protect electronic systems when needed, and to plan the installation of new electronic systems appropriately. This contribution will give an overview of the new radiation levels across the CERN injector complex in 2021 and 2022.",
+  "keywords": null,
+  "license": "CC BY 4.0 licence",
+  "copyright": "2022",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Auriane Canesse",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9227-5217"
+    },
+    {
+      "name": "Salvatore Danzeca",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5517-521X"
+    },
+    {
+      "name": "Diego Di Francesca",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8504-0922"
+    },
+    {
+      "name": "Ruben Garcia Alia",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8030-1804"
+    },
+    {
+      "name": "Giuseppe Lerner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0976-4993"
+    },
+    {
+      "name": "Daniel Prelipcean",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4855-194X"
+    },
+    {
+      "name": "Daniel Ricci",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5422-5553"
+    },
+    {
+      "name": "Alessandro Zimmaro",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2126-4913"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100046__THPA046.pdf"
+  ]
+}

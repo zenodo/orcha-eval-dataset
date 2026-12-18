@@ -1,0 +1,90 @@
+{
+  "doi": "10.1007/JHEP01(2024)144",
+  "issn": [
+    {
+      "value": "1029-8479",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of High Energy Physics",
+    "volume": "2024",
+    "issue": "1",
+    "article_number": "144"
+  },
+  "title": "Prospects for searches of b → sνν¯decays at FCC-ee",
+  "publication_date": "2024-01-24",
+  "language": "English",
+  "abstract": "We investigate the physics reach and potential for the study of various decays involving a b → sνν¯ transition at the Future Circular Collider running electron-positron collisions at the Z-pole (FCC-ee). Signal and background candidates, which involve inclusive Z contributions from b¯b, cc¯ and uds final states, are simulated for a proposed multi-purpose detector. Signal candidates are selected using two Boosted Decision Tree algorithms. We determine expected relative sensitivities of 0.53%, 1.20%, 3.37% and 9.86% for the branching fractions of the B0 → K∗0νν¯, B0s → ϕνν¯, B0 → K0Sνν¯ and Λ0b → Λνν¯ decays, respectively. In addition, we investigate the impact of detector design choices related to particle-identification and vertex resolution. The phenomenological impact of such measurements on the extraction of Standard Model and new physics parameters is also studied.",
+  "keywords": [
+    "B Physics",
+    "e+ e- Experiments",
+    "Flavour Changing Neutral Currents",
+    "Rare Decay"
+  ],
+  "license": "Creative Commons Attribution License (CC-BY4.0)",
+  "copyright": "The Authors",
+  "funding": [
+    {
+      "funder_name": "Science and Technology Facilities Council (STFC), UK",
+      "grant_number": "#ST/R004536/3"
+    },
+    {
+      "funder_name": "UK Research and Innovation",
+      "grant_number": "#EP/X014746/2"
+    },
+    {
+      "funder_name": "STFC, UK",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Yasmine Amhis",
+      "affiliation": [
+        {
+          "name": "Université Paris-Saclay",
+          "ror": "03xjwb503"
+        },
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4282-1512"
+    },
+    {
+      "name": "Matthew Kenzie",
+      "affiliation": [
+        {
+          "name": "Cavendish Laboratory, University of Cambridge",
+          "ror": "013meh722"
+        }
+      ],
+      "orcid": "0000-0001-7910-4109"
+    },
+    {
+      "name": "Méril Reboud",
+      "affiliation": [
+        {
+          "name": "Institute for Particle Physics Phenomenology and Department of Physics, Durham University",
+          "ror": "01v29qb04"
+        }
+      ],
+      "orcid": "0000-0001-6033-3606"
+    },
+    {
+      "name": "Aidan Wiederhold",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Warwick",
+          "ror": "01a77tt86"
+        }
+      ],
+      "orcid": "0000-0002-1023-1086"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100050__JHEP01(2024)144.pdf"
+  ]
+}

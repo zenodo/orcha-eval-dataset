@@ -1,0 +1,107 @@
+{
+  "doi": null,
+  "title": "2024 Update on 𝜺𝑲 with lattice QCD inputs",
+  "publication_date": "2024",
+  "language": "English",
+  "abstract": "We report recent progress on 𝜀𝐾 evaluated directly from the standard model (SM) with lattice QCD inputs such as 𝐵ˆ𝐾, exclusive |𝑉𝑐𝑏|, |𝑉𝑢𝑠|, |𝑉𝑢𝑑|, 𝜉0, 𝜉2, 𝜉LD, 𝑓𝐾, and 𝑚𝑐. We find that the standard model with exclusive |𝑉𝑐𝑏| and lattice QCD inputs describes only 2/3 ≈ 65% of the experimental value of |𝜀𝐾| and does not explain its remaining 35%, which represents a strong tension in |𝜀𝐾| at the 5.1𝜎 ∼ 4.1𝜎 level between the SM theory and experiment. We also find that this tension disappears when we use the inclusive value of |𝑉𝑐𝑏| obtained using the heavy quark expansion based on the QCD sum rule approach. We also report results for |𝜀𝐾| obtained using the Brod-Gorbahn-Stamou (BGS) method for 𝜂𝑖 of 𝑢 − 𝑡 unitarity, which leads to even a stronger tension of 5.7𝜎 ∼ 4.2𝜎 with lattice QCD inputs.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "Mid-Career Research Program of the NRF grant funded by the Korean government (MSIT)",
+      "grant_number": "NRF2019R1A2C2085685"
+    },
+    {
+      "funder_name": "KISTI supercomputing center through the strategic support program for the supercomputing application research",
+      "grant_number": "KSC-2018-CHA-0043"
+    },
+    {
+      "funder_name": "KISTI supercomputing center through the strategic support program for the supercomputing application research",
+      "grant_number": "KSC2020-CHA-0001"
+    },
+    {
+      "funder_name": "KISTI supercomputing center through the strategic support program for the supercomputing application research",
+      "grant_number": "KSC-2023-CHA-0010"
+    },
+    {
+      "funder_name": "KISTI supercomputing center through the strategic support program for the supercomputing application research",
+      "grant_number": "KSC-2024-CHA-0002"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Seungyeob Jwa",
+      "affiliation": [
+        {
+          "name": "Lattice Gauge Theory Research Center, CTP, and FPRD, Department of Physics and Astronomy, Seoul National University",
+          "ror": "04h9pn542"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jeehun Kim",
+      "affiliation": [
+        {
+          "name": "Lattice Gauge Theory Research Center, CTP, and FPRD, Department of Physics and Astronomy, Seoul National University",
+          "ror": "04h9pn542"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sunghee Kim",
+      "affiliation": [
+        {
+          "name": "Lattice Gauge Theory Research Center, CTP, and FPRD, Department of Physics and Astronomy, Seoul National University",
+          "ror": "04h9pn542"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sunkyu Lee",
+      "affiliation": [
+        {
+          "name": "Center for Precision Neutrino Research (CPNR), Department of Physics, Chonnam National University",
+          "ror": "05kzjxq56"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Weonjong Lee",
+      "affiliation": [
+        {
+          "name": "Lattice Gauge Theory Research Center, CTP, and FPRD, Department of Physics and Astronomy, Seoul National University",
+          "ror": "04h9pn542"
+        }
+      ],
+      "orcid": "0000-0002-9040-4134"
+    },
+    {
+      "name": "Jaehoon Leem",
+      "affiliation": [
+        {
+          "name": "Computational Science and Engineering Team, Innovation Center, Samsung Electronics",
+          "ror": "020m7t761"
+        }
+      ],
+      "orcid": "0000-0003-3216-5160"
+    },
+    {
+      "name": "Sungwoo Park",
+      "affiliation": [
+        {
+          "name": "Lawrence Livermore National Lab",
+          "ror": "03z21mf61"
+        }
+      ],
+      "orcid": "0000-0002-5443-4539"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100031__LATTICE2024_433.pdf"
+  ]
+}

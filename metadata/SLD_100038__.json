@@ -1,0 +1,41 @@
+{
+  "doi": null,
+  "title": "Accelerating Deployment of FPGA-based AI in hls4ml with Parallel Synthesis through Model Partitioning",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation  through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Dimitrios Danopoulos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9327-5983"
+    },
+    {
+      "name": "Vladimir Lončar",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3651-0232"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100038__ACAT_2025_dimitrios_danopoulos.pdf"
+  ]
+}

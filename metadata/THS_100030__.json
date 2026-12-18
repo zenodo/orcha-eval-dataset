@@ -1,0 +1,54 @@
+{
+  "doi": null,
+  "title": "Study of Sodium Colour Centres in Diamond for Quantum Technology Applications",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "Colour centres in diamonds represent one of the most actively researched areas in the field of quantum technologies. In this work, we investigate a specific colour centre based on sodium (Na), selected due to promising theoretical predictions suggesting its potential for various quantum applications, despite the current lack of experimental studies. To explore this centre, we conducted two complementary experiments at ISOLDE/CERN. First, we employed the electron emission channeling (EC) technique to determine the most probable lattice sites occupied by sodium in a single-crystal lattice of a diamond implanted with radioactive 24Na. We then used a photoluminescence (PL) set-up to obtain the emission spectrum of a similar sample implanted with stable 23Na. EC measurements revealed that sodium likely adopts a combination of substitutional (S) and bond-centre (BC) sites, maximised after an annealing temperature of 600◦C, exhibiting approximately 51% NaV split-vacancy (the highest fraction observed) and 17% substitutional Na (which increases slowly and almost linearly with annealing temperature). However, at higher annealing temperatures, the BC configuration decreases rapidly, and the combined fraction of these two sites also drops, suggesting the emergence of another, yet unidentified, configuration. In the PL experiments, we did not observe a direct optical signal attributable to sodium, but we present the optical characterisation of single-crystal diamond samples fabricated by Element Six and implanted with stable sodium at different annealing temperatures. We found the 3H centre consistently present across nearly all samples following implantation and annealing, with its zero-phonon line (ZPL) located around 503 nm.",
+  "keywords": [
+    "Colour centres in Diamonds",
+    "ISOLDE/CERN",
+    "Quantum Technologies",
+    "Photoluminescence",
+    "Emission Channeling",
+    "Sodium Impurities"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "measure RE-C06-i06.m02 - “Strengthening the funding of International Partnerships in Science, Technology and Innovation” of the Recovery and Resilience Plan (PRR)",
+      "grant_number": "2024.00223.CERN"
+    },
+    {
+      "funder_name": "Recovery Portugal Mission Structure (EMRP)",
+      "grant_number": "2024.00223.CERN"
+    },
+    {
+      "funder_name": "Foundation for Science and Technology (FCT)",
+      "grant_number": "2024.00223.CERN"
+    },
+    {
+      "funder_name": "IFIMUP",
+      "grant_number": null
+    },
+    {
+      "funder_name": "LaPMET",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Guilherme Santos",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy Faculty of Sciences and Faculty of Engineering of the University of Porto",
+          "ror": "043pwc612"
+        }
+      ],
+      "orcid": "0009-0008-2081-7401"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100030__Master_Thesis_Guilherme_Santos.pdf"
+  ]
+}

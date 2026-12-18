@@ -4,6 +4,43 @@
   "publication_date": "2025-10-17",
   "language": "English",
   "abstract": "We introduce local information flows as a diagnostic tool for characterizing out-of-equilibrium quantum dynamics in lattice gauge theories. We employ the information lattice framework, a local decomposition of total information into spatial- and scale-resolved contributions, to characterize the propagation and buildup of quantum correlations in real-time processes. Focusing on the Schwinger model, a canonical (1 + 1)-dimensional U(1) lattice gauge theory, we apply this framework to two scenarios. First, in the near-threshold scattering of two vector mesons, we demonstrate that the emergence of correlations at a longer length scale in the information lattice marks the production of heavier scalar mesons. Second, in the dynamics of electric field strings, we clearly distinguish between the confining regime, which evolves towards a steady state with a static correlation profile, and the string-breaking sector. The latter is characterized by dynamic correlation patterns that reflect the sequential formation and annihilation of strings. This information-centric approach provides a direct, quantitative, and interpretable visualization of complex many-body phenomena, offering a promising tool for analyzing dynamics in higher-dimensional gauge theories and experiments on quantum hardware.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation program",
+      "grant_number": "101001902"
+    },
+    {
+      "funder_name": "IKUR Strategy under the collaboration agreement between the Ikerbasque Foundation and UPV/EHU on behalf of the Department of Education of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BasQ strategy of the Department of Science, Universities, and Innovation of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MCIN/AEI/10.13039/501100011033 and by “ERDF A way of making Europe”",
+      "grant_number": "PID2021-126273NB-I00"
+    },
+    {
+      "funder_name": "Basque Government",
+      "grant_number": "IT1470-22"
+    },
+    {
+      "funder_name": "EU via QuantERA project T-NiSQ funded by MCIN/AEI/10.13039/501100011033 and by the European Union “NextGenerationEU”/PRTR",
+      "grant_number": "PCI2022-132984"
+    },
+    {
+      "funder_name": "Ministry of Economic Affairs and Digital Transformation of the Spanish Government through the QUANTUM ENIA project, called Quantum Spain project, and by the European Union through the Recovery, Transformation, and Resilience Plan – NextGenerationEU within the framework of the Digital Spain 2026 Agenda",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Claudia Artiaco",

@@ -1,0 +1,41 @@
+{
+  "doi": null,
+  "title": "Static compilation of Julia packages for integration with existing HEP codebases: a case study with JetReconstruction.jl",
+  "publication_date": "2025-09-08",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Mateusz Fila",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3917-2371"
+    },
+    {
+      "name": "Graeme A Stewart",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0182-7088"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100036__2025-09-08_acat2025_static-compilation-julia_fila.pdf"
+  ]
+}

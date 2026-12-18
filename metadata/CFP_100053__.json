@@ -1,0 +1,58 @@
+{
+  "doi": "10.5506/APhysPolBSupp.19.2-A23",
+  "issn": [
+    {
+      "value": "1899-2358",
+      "type": "print"
+    },
+    {
+      "value": "2082-7865",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Acta Physica Polonica B Proceedings Supplement",
+    "volume": "19",
+    "issue": "2",
+    "article_number": "2-A23",
+    "pages": "1"
+  },
+  "title": "FALSE-VACUUM DECAY AND FLAWS IN FRAMPTON’S MODEL OF THE ORIGIN OF LIFE",
+  "publication_date": "2026-04-22",
+  "language": "English",
+  "abstract": "We briefly review false-vacuum decay and examine a recent proposal by Frampton to model the origin of the first single-celled organism (SCO) as a phase transition between no-life and life vacua. In his calculation, the exponent n entering the probability PSCO ∼ 10−n has dimensions of inverse time: it is an energy barrier divided by the Planck constant, rather than a dimensionless tunnelling action. The resulting probability is mathematically ill-defined and does not determine a tunnelling rate. Apart from this dimensional issue, the assumed initial configuration, a toroidal structure made of long molecules, and its treatment in empty space are inconsistent with soft-matter physics and with the hot, collisional environment expected for prebiotic chemistry. Consequently, the claimed exponential suppression of biogenesis, and the inference that extraterrestrial life is likely absent, are not supported.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Natural Sciences and Engineering Research Canada (NSERC)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Andrzej Czarnecki",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Alberta",
+          "ror": "0160cpw27"
+        }
+      ],
+      "orcid": "0000-0003-1058-2529"
+    },
+    {
+      "name": "Jishnu Khanna",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Alberta",
+          "ror": "0160cpw27"
+        }
+      ],
+      "orcid": "0009-0002-1795-0099"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100053__s19-02-A023.pdf"
+  ]
+}

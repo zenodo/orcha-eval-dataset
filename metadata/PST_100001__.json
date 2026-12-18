@@ -4,6 +4,15 @@
   "publication_date": null,
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "PIERO VISCONE",
@@ -17,7 +26,7 @@
           "ror": "02crff812"
         }
       ],
-      "orcid": "000-0002-7267-5555"
+      "orcid": "0000-0002-7267-5555"
     }
   ],
   "file_paths": [

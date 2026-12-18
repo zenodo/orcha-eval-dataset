@@ -1,0 +1,135 @@
+{
+  "doi": "10.11588/heibooks.979.c13721",
+  "title": "Mit AIMS zu einem Metadatenmanagement 4.0: FAIRe Forschungsdaten benötigen interoperable Metadaten",
+  "publication_date": "2022",
+  "language": "German",
+  "abstract": null,
+  "keywords": null,
+  "license": "CC BY-SA 4.0",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "432233186"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Matthias Grönewald",
+      "affiliation": [
+        {
+          "name": "Universitäts- und Landesbibliothek, TU Darmstadt",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0002-3480-9102"
+    },
+    {
+      "name": "Patrick Mund",
+      "affiliation": [
+        {
+          "name": "WZL | RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": "0000-0003-0890-5472"
+    },
+    {
+      "name": "Matthias Bodenbenner",
+      "affiliation": [
+        {
+          "name": "WZL | RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": "0000-0002-9413-1874"
+    },
+    {
+      "name": "Marc Fuhrmans",
+      "affiliation": [
+        {
+          "name": "Universitäts- und Landesbibliothek, TU Darmstadt",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0002-9826-018X"
+    },
+    {
+      "name": "Benedikt Heinrichs",
+      "affiliation": [
+        {
+          "name": "IT Center, RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": "0000-0003-3309-5985"
+    },
+    {
+      "name": "Matthias Müller",
+      "affiliation": [
+        {
+          "name": "IT Center, RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": "0000-0003-2545-5258"
+    },
+    {
+      "name": "Peter F. Pelz",
+      "affiliation": [
+        {
+          "name": "Institut für Fluidsystemtechnik, TU Darmstadt",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0002-0195-627X"
+    },
+    {
+      "name": "Marius Politze",
+      "affiliation": [
+        {
+          "name": "IT Center, RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": "0000-0003-3175-0659"
+    },
+    {
+      "name": "Nils Preuß",
+      "affiliation": [
+        {
+          "name": "Institut für Fluidsystemtechnik, TU Darmstadt",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0002-6793-8533"
+    },
+    {
+      "name": "Robert H. Schmitt",
+      "affiliation": [
+        {
+          "name": "WZL | RWTH Aachen University",
+          "ror": "04xfq0f34"
+        },
+        {
+          "name": "Fraunhofer-Institut für Produktionstechnologie IPT",
+          "ror": "00t0rcy29"
+        }
+      ],
+      "orcid": "0000-0002-0011-5962"
+    },
+    {
+      "name": "Thomas Stäcker",
+      "affiliation": [
+        {
+          "name": "Universitäts- und Landesbibliothek, TU Darmstadt",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0002-1509-6960"
+    }
+  ],
+  "file_paths": [
+    "files/Book_chapter/BKC_100016__heiBOOKS-979-978-3-948083-54-0-CH14.pdf"
+  ]
+}

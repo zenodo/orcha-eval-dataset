@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "INTEGRATING NOVEL GPU-ACCELERATED MONTE CARLO EVENT GENERATORS INTO THE HIGH ENERGY PHYSICS TOOLCHAIN",
+  "publication_date": "2025-08-11",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN openlab",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Carla Judith López Zurita",
+      "affiliation": [
+        {
+          "name": "ETH Zürich",
+          "ror": "05a28rw58"
+        }
+      ],
+      "orcid": "0009-0007-2875-1198"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100041__CERNopenlab_Carla2025.pdf"
+  ]
+}

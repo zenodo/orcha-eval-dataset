@@ -1,0 +1,101 @@
+{
+  "doi": null,
+  "title": "Multi gluon correlations in the Color Glass Condensate: quantum interference in proton-nucleus collisions",
+  "publication_date": "2018",
+  "language": "English",
+  "abstract": "We compute multi gluon production at mid rapidity in proton-nucleus collisions within the Color Glass Condensate framework. We show that, in the dilute-dense limit valid for such collisions, the terms responsible for the multi gluon correlation have two origins. On the one hand, the HanburyBrown-Twiss interference in the final state. On the other hand, the Bose enhancement of gluons in the projectile and target wave functions, with the latter being suppressed by the number of colors with respect to the former. We also demonstrate that such correlations come from the highest order relevant correlator of Wilson lines in the target wave function, i.e., the quadrupole and sextupole for two and three gluon correlations respectively. We develop a general method for the computation of such high order correlators that captures the bulk of their contribution to the multi gluon production cross section but does not employ the approximation of a large number of colours.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": [
+    {
+      "funder_name": "National Science Centre, Poland",
+      "grant_number": "2017/26/M/ST2/01074"
+    },
+    {
+      "funder_name": "Ministerio de Ciencia e Innovación of Spain",
+      "grant_number": "FPA2014-58293-C2-1-P"
+    },
+    {
+      "funder_name": "Ministerio de Ciencia e Innovación of Spain",
+      "grant_number": "FPA2017-83814-P"
+    },
+    {
+      "funder_name": "Unidad de Excelencia María de Maetzu",
+      "grant_number": "MDM-2016-0692"
+    },
+    {
+      "funder_name": "Xunta de Galicia (Consellería de Educación)",
+      "grant_number": "AGRUP2015/11"
+    },
+    {
+      "funder_name": "FEDER",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF Nuclear Theory",
+      "grant_number": "1614640"
+    },
+    {
+      "funder_name": "Israeli Science Foundation",
+      "grant_number": "1635/16"
+    },
+    {
+      "funder_name": "BSF",
+      "grant_number": "2012124"
+    },
+    {
+      "funder_name": "BSF",
+      "grant_number": "2014707"
+    },
+    {
+      "funder_name": "COST Action THOR",
+      "grant_number": "CA15213"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Tolga Altinoluk",
+      "affiliation": [
+        {
+          "name": "National Centre for Nuclear Research, Warsaw",
+          "ror": "00nzsxq20"
+        }
+      ],
+      "orcid": "0000-0001-8267-1331"
+    },
+    {
+      "name": "Néstor Armesto",
+      "affiliation": [
+        {
+          "name": "Instituto Galego de Física de Altas Enerxías IGFAE, Universidade de Santiago de Compostela",
+          "ror": "030eybx10"
+        }
+      ],
+      "orcid": "0000-0003-0940-0783"
+    },
+    {
+      "name": "Alex Kovner",
+      "affiliation": [
+        {
+          "name": "Physics Department, University of Connecticut",
+          "ror": "02der9h97"
+        }
+      ],
+      "orcid": "0000-0001-7332-3634"
+    },
+    {
+      "name": "Michael Lublinsky",
+      "affiliation": [
+        {
+          "name": "Physics Department, Ben-Gurion University of the Negev",
+          "ror": "05tkyf982"
+        }
+      ],
+      "orcid": "0000-0003-3594-2543"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100020__HardProbes2018_122.pdf"
+  ]
+}

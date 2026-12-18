@@ -1,9 +1,18 @@
 {
   "doi": null,
   "title": "CMS L1 Data Scouting for HL-LHC",
-  "publication_date": "null",
+  "publication_date": null,
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers project",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Leah Sieder",

@@ -1,0 +1,112 @@
+{
+  "doi": "10.1088/1757-899X/1301/1/012109",
+  "issn": [
+    {
+      "value": "1757-8981",
+      "type": "print"
+    },
+    {
+      "value": "1757-899X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IOP Conference Series: Materials Science and Engineering",
+    "volume": "1301",
+    "issue": "1",
+    "article_number": "012109"
+  },
+  "title": "First results of the cryogenics operation from the LHC physics Run 3 at the increased energy to 6.8 TeV",
+  "publication_date": "2024",
+  "language": "English",
+  "abstract": "Back in 2018, LHC completed its Run 2 physics period. Consolidation, maintenance, and upgrade activities performed during the subsequent Long Shutdown 2 period (LS2), based on a data-driven approach, allowed for full potential availability of the LHC cryogenics infrastructure before tackling the 2021 magnet quench training campaign, preparing the whole machine for operation at the increased energy of 6.8 TeV. This paper will first give a summary of the main upgrades, consolidations and maintenance performed during the LS2. Magnet training of the machine to the increased energy of 6.8 TeV will be addressed. Results of the first year (2022) of Run 3 physics will be presented, achieving high cryogenic availability in a heavily sustained operational context of the accelerator (beams energy increase, induced heat load, peak & integrated luminosity). Helium inventory management aspects will be discussed, with a particular highlight on the necessary operational adjustments taken to cope with the present supply market evolution. Implementation of several operational modes for cryogenic plants will be presented, towards significant electrical power savings while maintaining nominal physics production at the highest availability rate.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Laurent Delprat",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0907-6576"
+    },
+    {
+      "name": "Benjamin Bradu",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2245-5028"
+    },
+    {
+      "name": "Krzysztof Brodzinski",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gerard Ferlin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0009-7914-7067"
+    },
+    {
+      "name": "Frederic Ferrand",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0000-5693-0758"
+    },
+    {
+      "name": "Vanessa Gahier",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Lionel Herblin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Udo Wagner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100049__Delprat_2024_IOP_Conf._Ser.__Mater._Sci._Eng._1301_012109.pdf"
+  ]
+}

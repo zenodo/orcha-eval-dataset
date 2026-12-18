@@ -4,6 +4,10 @@
   "publication_date": null,
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Armando Carmona-Escalante",
@@ -20,7 +24,7 @@
       "orcid": "0000-0001-8226-2597"
     },
     {
-      "name": " Laura Elena Vidal-Hernandez",
+      "name": "Laura Elena Vidal-Hernandez",
       "affiliation": [
         {
           "name": "Unidad Multidisciplinaria de Docencia e Investigacion, Facultad de Ciencias, UNAM",

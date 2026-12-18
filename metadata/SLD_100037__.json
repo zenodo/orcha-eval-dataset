@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Anomaly Triggers for Exotics Searches",
+  "publication_date": "2025-08-26",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Jannicke Pearkes",
+      "affiliation": [
+        {
+          "name": "University of Colorado Boulder",
+          "ror": "02ttsq026"
+        }
+      ],
+      "orcid": "0000-0002-5205-4065"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100037__2025_08_26_LP2025.pdf"
+  ]
+}

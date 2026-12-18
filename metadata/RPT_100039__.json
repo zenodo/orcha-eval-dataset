@@ -1,0 +1,61 @@
+{
+  "doi": "10.21468/SciPostPhysCommRep.19",
+  "issn": [
+    {
+      "value": "3051-3197",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "SciPost Physics Community Reports",
+    "article_number": "19"
+  },
+  "title": "Higgs-boson decays: Updates",
+  "publication_date": "2026-02-13",
+  "language": "English",
+  "abstract": "In this contribution, new developments for the Standard Model Higgs-boson decays will be summarized. This addresses extensions of the grids used by Hdecay to implement finite NLO mass effects for H → g g as well as explicit numbers for the branching fraction for the strange-Yukawa induced part of H → s ¯s together with the related uncertainties. In addition, first results of the strong and weak Dalitz decays of the Higgs-boson decays H → s ¯s + g /γ are presented. The Dalitz decays define the separation between the Yukawa-induced part and the continuum, that is not induced by the strange-Yukawa coupling, and thus pave the way towards a solid determination of the strange-Yukawa coupling at future e+e− colliders, but will also be relevant for solid bounds on the strange-Yukawa coupling at the LHC.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "E. Bagnaschi et al",
+  "funding": [
+    {
+      "funder_name": "Swiss National Science Foundation (SNSF)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Emanuele Angelo Bagnaschi",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-6827-5022"
+    },
+    {
+      "name": "Lisa Biermann",
+      "affiliation": [
+        {
+          "name": "PSI Center for Neutron and Muon Sciences",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0003-1469-6400"
+    },
+    {
+      "name": "Michael Spira",
+      "affiliation": [
+        {
+          "name": "PSI Center for Neutron and Muon Sciences",
+          "ror": "03eh3y714"
+        }
+      ],
+      "orcid": "0000-0003-4409-1285"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100039__SciPostPhysCommRep_19.pdf"
+  ]
+}

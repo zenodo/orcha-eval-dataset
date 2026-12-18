@@ -1,0 +1,27 @@
+{
+  "doi": null,
+  "title": "Transactions of ADIA Lab",
+  "subtitle": "Interdisciplinary Advances in Data and Computational Science",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution-Non Commercial 4.0 (CC BY-NC) License",
+  "copyright": "2025 by ADIA Lab RSC Limited",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Horst Simon",
+      "affiliation": [
+        {
+          "name": "ADIA Lab, United Arab Emirates",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-0832-3720"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100019__2025-transactions-of-adia-lab.pdf"
+  ]
+}

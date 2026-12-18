@@ -5,6 +5,10 @@
   "publication_date": "2016-01-29",
   "language": "English",
   "abstract": "These proceedings are of interest to staff and students in accelerator laboratories, university departments and companies working in or having an interest in the field of new acceleration techniques. Following introductory lectures on plasma and laser physics, the course covers the different components of a plasma wake accelerator and plasma beam systems. Topical seminars and an overview about alternative new techniques like dielectric accelerators are included. Lectures on the experimental studies and their latest results, on diagnostic tools and state of the art wake acceleration facilities, both present and planned, complement the theoretical part.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2016",
+  "funding": null,
   "authors": [
     {
       "name": "Bernhard Holzer",

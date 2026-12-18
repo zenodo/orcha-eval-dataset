@@ -1,0 +1,57 @@
+{
+  "doi": null,
+  "title": "LHCb Early Measurements with electrons in the final state using first Run 3 data",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "erc",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Gobierno de España – Ministerio de Ciencia e Innovación",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Agencia Estatal de Investigación",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Albert López Huertas",
+      "affiliation": [
+        {
+          "name": "Universitat de Barcelona",
+          "ror": "021018s57"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6323-5582"
+    },
+    {
+      "name": "Pol Vidrier Villalba",
+      "affiliation": [
+        {
+          "name": "Universitat de Barcelona",
+          "ror": "021018s57"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-5503-8334"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100030__Poster-2023-1126.pdf"
+  ]
+}

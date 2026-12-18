@@ -1,0 +1,121 @@
+{
+  "doi": "10.1103/3ycr-vzmd",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "111",
+    "issue": "11",
+    "article_number": "114013"
+  },
+  "title": "Femtoscopic study of the S = − 1 meson-baryon interaction: K− p, π −Λ, and K+Ξ− correlations",
+  "publication_date": "2025-06-17",
+  "language": "English",
+  "abstract": "We study the femtoscopic correlation functions of meson-baryon pairs in the strangeness S ¼ −1 sector, employing unitarized s-wave scattering amplitudes derived from the chiral Lagrangian up to next-toleading order. For the first time, we deliver predictions on the π−Λ and KþΞ− correlation functions which are feasible to be measured at the Large Hadron Collider. We also demonstrate that the employed model is perfectly capable of reproducing the K−p correlation function data measured by the same collaboration, without the need to modify the coupling strength to the K¯ 0n channel, as has been recently suggested. In all cases, the effects of the source size on the correlation are tested. In addition, we present detailed analysis of the different coupled-channel contributions, together with the quantification of the relative relevance of the different terms in the interaction. These calculations require the knowledge of the so-called production weights, for which we present two novel methods to compute them.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Spanish Ministerio de Ciencia e Innovación (MICINN) and European FEDER funds",
+      "grant_number": "PID2020–112777GB-I00"
+    },
+    {
+      "funder_name": "Spanish Ministerio de Ciencia e Innovación (MICINN) and European FEDER funds",
+      "grant_number": "PID2023-147458NB-C21"
+    },
+    {
+      "funder_name": "Spanish Ministerio de Ciencia e Innovación (MICINN) and European FEDER funds",
+      "grant_number": "CEX2023-001292-S (Unidad de Excelencia “Severo Ochoa”)"
+    },
+    {
+      "funder_name": "Generalitat Valenciana",
+      "grant_number": "CIPROM/2023/59"
+    },
+    {
+      "funder_name": "ORIGINS cluster DFG under Germany’s Excellence Strategy",
+      "grant_number": "EXC2094–390783311"
+    },
+    {
+      "funder_name": "DFG",
+      "grant_number": "SFB 1258 “Neutrinos and Dark Matter in Astro and Particle Physics"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG)",
+      "grant_number": "MA 8660/1-1"
+    },
+    {
+      "funder_name": "MICIU/AEI/10.13039/501100011033",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FEDER UE",
+      "grant_number": "PID2023-147112NB-C21"
+    },
+    {
+      "funder_name": "Unit of Excellence María de Maeztu 2020-2023 award to the Institute of Cosmos Sciences",
+      "grant_number": "CEX2019-000918-M"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pablo Encarnación",
+      "affiliation": [
+        {
+          "name": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Facultat de Física, Universitat de Barcelona",
+          "ror": "044fgj614"
+        },
+        {
+          "name": "Departamento de Física Teórica and IFIC, Centro Mixto Universidad de Valencia-CSIC, Institutos de Investigación de Paterna",
+          "ror": "043nxc105"
+        }
+      ],
+      "orcid": "0009-0005-0749-3885"
+    },
+    {
+      "name": "Albert Feijoo Aliau",
+      "affiliation": [
+        {
+          "name": "Physik Department E62, Technische Universität München",
+          "ror": "02kkvpp62"
+        },
+        {
+          "name": "Instituto de Física Corpuscular, Centro Mixto Universidad de Valencia-CSIC, Institutos de Investigación de Paterna",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0002-8580-802X"
+    },
+    {
+      "name": "Valentina Mantovani Sarti",
+      "affiliation": [
+        {
+          "name": "Physik Department E62, Technische Universität München",
+          "ror": "02kkvpp62"
+        }
+      ],
+      "orcid": "0000-0001-8438-3966"
+    },
+    {
+      "name": "Angels Ramos",
+      "affiliation": [
+        {
+          "name": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Facultat de Física, Universitat de Barcelona",
+          "ror": "044fgj614"
+        }
+      ],
+      "orcid": "0000-0002-0882-1570"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100042__3ycr-vzmd.pdf"
+  ]
+}

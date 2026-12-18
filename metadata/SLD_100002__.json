@@ -5,6 +5,19 @@
   "publication_date": "2025-04-22",
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "EU-Horizon-2020 programme",
+      "grant_number": null
+    },
+    {
+      "funder_name": "EU-HORIZON programme",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Luis Emmi",

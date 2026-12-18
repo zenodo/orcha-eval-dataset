@@ -1,0 +1,176 @@
+{
+  "doi": null,
+  "title": "Automatizing the search for mass resonances using BumpNet",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "Modern experimental physics research, particularly in particle physics, requires extensive data analysis efforts to identify significant signals indicative of new physics. We present BumpNet, a novel Neural Network (NN) architecture designed to conduct model-independent searches for mass bumps arising from new physics phenomena. This model maps invariant mass histograms into statistical inference distributions to facilitate efficient signal detection. By focusing on experimental data without relying on simulations, BumpNet enables the identification of exclusive selections that significantly deviate from the Standard Model’s known properties, marking them for further study. The NN minimizes resource-intensive tasks such as background estimation and systematic uncertainty evaluation, enabling rapid testing of multiple final states with only minor sensitivity loss compared to standard likelihood-based methods. The model’s performance is validated using training data from the Dark Machines dataset, with its predicted significance benchmarked against an ideal likelihood analysis. The results demonstrate negligible bias and variance below 1𝜎 when tested on Gaussian-shaped signals. Furthermore, BumpNet’s consistency is evaluated using data from the ATLAS Higgs discovery, reinforcing its reliability and applicability in real-world analyses.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Jean-François Arguin",
+      "affiliation": [
+        {
+          "name": "Université de Montréal",
+          "ror": "0161xgx34"
+        }
+      ],
+      "orcid": "0000-0003-0229-3858"
+    },
+    {
+      "name": "Émile Baril",
+      "affiliation": [
+        {
+          "name": "Université de Montréal",
+          "ror": "0161xgx34"
+        }
+      ],
+      "orcid": "0009-0008-7683-5182"
+    },
+    {
+      "name": "Ilan Bessudo",
+      "affiliation": [
+        {
+          "name": "Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0009-0003-8023-5386"
+    },
+    {
+      "name": "Maryna Borysova",
+      "affiliation": [
+        {
+          "name": "Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0000-0002-4481-5872"
+    },
+    {
+      "name": "Shikma Bressler",
+      "affiliation": [
+        {
+          "name": "Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0000-0003-4194-2734"
+    },
+    {
+      "name": "Samuel Calvet",
+      "affiliation": [
+        {
+          "name": "Laboratoire de Physique de Clermont – UCA",
+          "ror": "0214k6v65"
+        }
+      ],
+      "orcid": "0000-0002-2531-3463"
+    },
+    {
+      "name": "Shalini Epari",
+      "affiliation": [
+        {
+          "name": "Université de Montréal",
+          "ror": "0161xgx34"
+        }
+      ],
+      "orcid": "0000-0002-4095-4808"
+    },
+    {
+      "name": "Ethan Meszaros",
+      "affiliation": [
+        {
+          "name": "Université de Montréal",
+          "ror": "0161xgx34"
+        }
+      ],
+      "orcid": "0009-0003-8514-1397"
+    },
+    {
+      "name": "Elad Kliger",
+      "affiliation": [
+        {
+          "name": "Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0009-0005-6108-4142"
+    },
+    {
+      "name": "Michael Kwok Lam Chu",
+      "affiliation": [
+        {
+          "name": "Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0000-0002-7442-6181"
+    },
+    {
+      "name": "Hoang Dai Nghia Nguyen",
+      "affiliation": [
+        {
+          "name": "Université de Montréal",
+          "ror": "0161xgx34"
+        }
+      ],
+      "orcid": "0000-0002-4326-9283"
+    },
+    {
+      "name": "Julien Donini",
+      "affiliation": [
+        {
+          "name": "Laboratoire de Physique de Clermont – UCA",
+          "ror": "0214k6v65"
+        }
+      ],
+      "orcid": "0000-0002-8998-0839"
+    },
+    {
+      "name": "Eva Mayer",
+      "affiliation": [
+        {
+          "name": "Laboratoire de Physique de Clermont – UCA",
+          "ror": "0214k6v65"
+        }
+      ],
+      "orcid": "0009-0007-0440-7966"
+    },
+    {
+      "name": "Bruna Pascual Dias",
+      "affiliation": [
+        {
+          "name": "Laboratoire de Physique de Clermont – UCA",
+          "ror": "0214k6v65"
+        }
+      ],
+      "orcid": "0000-0002-7673-1067"
+    },
+    {
+      "name": "Amit Shkuri",
+      "affiliation": [
+        {
+          "name": "Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0009-0006-3824-4002"
+    },
+    {
+      "name": "Muhammad Usman",
+      "affiliation": [
+        {
+          "name": "Université de Montréal",
+          "ror": "0161xgx34"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100034__LHCP2025_175.pdf"
+  ]
+}

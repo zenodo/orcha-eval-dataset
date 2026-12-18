@@ -1,92 +1,50 @@
 {
   "doi": "10.5281/zenodo.20405010",
-  "titles": [
-    {
-      "english_title": "Game space in the formation of cognitive and communicative competence of foreign students"
-    },
-    {
-      "ukranian_title": "Ігровий простір у формуванні когнітивно-комунікативної компетентності іноземних студентів"
-    }
-  ],
+  "title": "Game space in the formation of cognitive and communicative competence of foreign students",
+  "title_ukrainian": "Ігровий простір у формуванні когнітивно-комунікативної компетентності іноземних студентів",
   "publication_date": "2026-05-26",
-  "languages": [
-    {
-      "first_language": "English"
-    },
-    {
-      "second_language": "Ukranian"
-    }
+  "language": [
+    "English",
+    "Ukrainian"
   ],
-  "abstracts": [
-    {
-      "english_abstract": "The article theoretically substantiates and practically illustrates the effectiveness of using modified game-based learning methods as an efficient meansof forming foreign language communicative competence in international students."
-    },
-    {
-      "ukranian_abstract": "У статті теоретично обґрунтовано та практично проілюстровано ефективність використання модифікованих ігрових методів навчання як дієвого засобу формування іншомовної комунікативної компетентності студентів-іноземців."
-    }
+  "abstract": "The article theoretically substantiates and practically illustrates...",
+  "abstract_ukrainian": "У статті теоретично обґрунтовано та практично проілюстровано...",
+  "keywords": [
+    "game-based teaching methods",
+    "communicative competence, speech",
+    "activity, Ukrainian as a Foreign Language (UFL)",
+    "English as a Foreign Language (EFL)",
+    "online learning",
+    "overcoming language barriers",
+    "communicative anxiety"
   ],
-  "authors_in_english": [
+  "license": "Creative Commons BY 4.0 International license",
+  "copyright": null,
+  "funding": null,
+  "authors": [
     {
       "name": "Sokolova Halyna",
-      "affiliation": [
-        {
-          "name": "Beketov’s Kharkiv National University of Municipal Economy",
-          "ror": "05ws31q32"
-        }
-      ],
-      "orcid": "0000-0002-7260-0975"
+      "name_ukrainian": "Соколова Галина Павлівна",
+      "orcid": "0000-0002-7260-0975",
+      "affiliation": "Beketov’s Kharkiv National University of Municipal Economy",
+      "affiliation_ukrainian": "Харківський національний університет міського господарства імені О. М. Бекетова",
+      "ror": "05ws31q32"
     },
     {
       "name": "Lysenko Iryna",
-      "affiliation": [
-        {
-          "name": "Beketov’s Kharkiv National University of Municipal Economy",
-          "ror": "05ws31q32"
-        }
-      ],
-      "orcid": "0000-0002-7306-8626"
+      "name_ukrainian": "Лисенко Ірина Олександрівна",
+      "orcid": "0000-0002-7306-8626",
+      "affiliation": "Beketov’s Kharkiv National University of Municipal Economy",
+      "affiliation_ukrainian": "Харківський національний університет міського господарства імені О. М. Бекетова",
+      "ror": "05ws31q32"
     },
     {
       "name": "Valchenko Inna",
-      "affiliation": [
-        {
-          "name": "Beketov’s Kharkiv National University of Municipal Economy",
-          "ror": "05ws31q32"
-        }
-      ],
-      "orcid": "0000-0003-2080-7760"
-    }
-  ],
-  "authors_in_ukranian": [
-    {
-      "name": "Соколова Галина Павлівна",
-      "affiliation": [
-        {
-          "name": "Харківський національний університет міського господарства імені О. М. Бекетова",
-          "ror": "05ws31q32"
-        }
-      ],
-      "orcid": "0000-0002-7260-0975"
-    },
-    {
-      "name": "Лисенко Ірина Олександрівна",
-      "affiliation": [
-        {
-          "name": "Харківський національний університет міського господарства імені О. М. Бекетова",
-          "ror": "05ws31q32"
-        }
-      ],
-      "orcid": "0000-0002-7306-8626"
-    },
-    {
-      "name": "Вальченко Інна Вікторівна",
-      "affiliation": [
-        {
-          "name": "Харківський національний університет міського господарства імені О. М. Бекетова",
-          "ror": "05ws31q32"
-        }
-      ],
-      "orcid": "0000-0003-2080-7760"
+      "name_ukrainian": "Вальченко Інна Вікторівна",
+      "orcid": "0000-0003-2080-7760",
+      "affiliation": "Beketov’s Kharkiv National University of Municipal Economy",
+      "affiliation_ukrainian": "Харківський національний університет міського господарства імені О. М. Бекетова",
+      "ror": "05ws31q32"
     }
   ],
   "file_paths": [

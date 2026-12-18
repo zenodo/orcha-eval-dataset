@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "In pursuit of QCD instantons: acceptance studies for the ATLAS Roman Pot detector system at the LHC",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "Instantons are predicted within the standard model as mediators of quantum tunneling process in the Yang-Mills theory. Currently detecting them proves extremely difficult, as they are indistinguishable from other background soft QCD events. This report takes a look at forward detectors, specifically ATLAS Roman Pots, and their potential to alleviate this problem, with an emphasis on using local bumps in the standard accelerator optics to create a sufficient acceptance. Finding that local bumps have the potential to increase the acceptance in ξ for the AFP by about 60 bins. ALFA detector is discussed as the strongest candidate when looking at acceptance. We also briefly touch on the topic of potential future optics at the LHC and how this might affect these forward detectors, while suggesting a solution that could potentially be acceptable for all parties.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Matyas Draskovits",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Durham University",
+          "ror": "01v29qb04"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100032__Matyas_Draskovits_CERN_Report-final.pdf"
+  ]
+}

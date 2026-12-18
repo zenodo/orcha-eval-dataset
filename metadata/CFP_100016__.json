@@ -1,0 +1,85 @@
+{
+  "doi": "10.52825/solarpaces.v2i.750",
+  "issn": [
+    {
+      "type": "electronic",
+      "value": "2751-9899"
+    }
+  ],
+  "journal": {
+    "title": "SolarPACES Conference Proceedings",
+    "volume": "2"
+  },
+  "title": "Solar Driven Syngas Production Potential in Portugal",
+  "publication_date": "2024-08-28",
+  "language": "English",
+  "abstract": "The production of synthesis gas, or syngas, from the thermochemical conversion of different carbon-based feedstocks, including biomass, is an important alternative for converting waste from sources such as agroforestry or urban waste into renewable gases or fuels. The use of solar radiation as an energy source for these thermochemical processes can reduce or even eliminate their environmental impacts and increase the energy content of the resulting syngas. Portugal, with its high levels of solar radiation, has significant potential for solarized syngas production through biomass gasification. This paper analyzes the cost competitiveness of solar-driven syngas production in Portugal using different feedstocks and solar radiation levels and compares these costs to conventional gasification costs. The results show that solarized syngas production in Portugal is economically viable and has the potential to contribute to a more sustainable and low-carbon energy system.",
+  "keywords": [
+    "Solar-Driven Thermochemistry",
+    "Gasification",
+    "Biomass"
+  ],
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "Authors",
+  "funding": [
+    {
+      "funder_name": "Horizon Europe project PYRAGRAF",
+      "grant_number": "101114608"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pedro Horta",
+      "affiliation": [
+        {
+          "name": "Renewable Energies Chair of University of Évora",
+          "ror": "02gyps716"
+        }
+      ],
+      "orcid": "0000-0002-7679-0200"
+    },
+    {
+      "name": "Diogo Canavarro",
+      "affiliation": [
+        {
+          "name": "Renewable Energies Chair of University of Évora",
+          "ror": "02gyps716"
+        }
+      ],
+      "orcid": "0000-0001-9412-3252"
+    },
+    {
+      "name": "Constança Camilo-Alves",
+      "affiliation": [
+        {
+          "name": "Renewable Energies Chair of University of Évora",
+          "ror": "02gyps716"
+        }
+      ],
+      "orcid": "0000-0001-5156-172X"
+    },
+    {
+      "name": "Paulo Brito",
+      "affiliation": [
+        {
+          "name": "Valoriza Research Group of Instituto Politécnico de Portalegre",
+          "ror": "05vnksv67"
+        }
+      ],
+      "orcid": "0000-0002-2581-4460"
+    },
+    {
+      "name": "Roberta Mota Panizio",
+      "affiliation": [
+        {
+          "name": "Valoriza Research Group of Instituto Politécnico de Portalegre",
+          "ror": "05vnksv67"
+        }
+      ],
+      "orcid": "0000-0001-5408-6071"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100016__750_Horta_et_al.pdf"
+  ]
+}

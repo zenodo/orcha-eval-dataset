@@ -1,0 +1,127 @@
+{
+  "doi": "10.1016/j.physletb.2018.07.073",
+  "issn": [
+    {
+      "value": "0370-2693",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Physics Letters B",
+    "volume": "785",
+    "pages": "232-237"
+  },
+  "title": "Small bits of cold dense matter",
+  "publication_date": "2018-08-31",
+  "language": "English",
+  "abstract": "The behavior of QCD at high baryon density and low temperature is crucial to understanding the properties of neutron stars and gravitational waves emitted during their mergers. In this paper we study small systems of baryons in periodic boundary conditions to probe the properties of QCD at high baryon density. By comparing calculations based on nucleon degrees of freedom to simple quark models we show that specific features of the nuclear spectrum, including shell structure and nucleon pairing, emerge if nucleons are the primary degrees of freedom. Very small systems should also be amenable to studies in lattice QCD, unlike larger systems where the fermion sign problem is much more severe. Through comparisons of lattice QCD and nuclear calculations it should be possible to gain, at least at a semi-quantitative level, more understanding of the cold dense equation of state as probed in neutron stars.",
+  "keywords": [
+    "Neutron Matter",
+    "Quantum Monte Carlo",
+    "Lattice QCD",
+    "Pairing"
+  ],
+  "license": "CC BY license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "NUCLEI SciDAC program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. DOE",
+      "grant_number": "DE-AC52-06NA25396"
+    },
+    {
+      "funder_name": "LANL LDRD program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "AST-1333607"
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": "DE-AC52-06NA25396"
+    },
+    {
+      "funder_name": "ERC",
+      "grant_number": "307986"
+    },
+    {
+      "funder_name": "BMBF",
+      "grant_number": "05P15RDFN1"
+    },
+    {
+      "funder_name": "DOE",
+      "grant_number": "DE-FG02-00ER41132"
+    },
+    {
+      "funder_name": "US DOE",
+      "grant_number": "DE-AC02-05CH11231"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Stefano Gandolfi",
+      "affiliation": [
+        {
+          "name": "Theoretical Division, Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0002-0430-9035"
+    },
+    {
+      "name": "Joseph Carlson",
+      "affiliation": [
+        {
+          "name": "Theoretical Division, Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        }
+      ],
+      "orcid": "0000-0002-3163-5565"
+    },
+    {
+      "name": "Alessandro Roggero",
+      "affiliation": [
+        {
+          "name": "Theoretical Division, Los Alamos National Laboratory",
+          "ror": "01e41cf67"
+        },
+        {
+          "name": "Institute for Nuclear Theory, University of Washington",
+          "ror": "00cvxb145"
+        }
+      ],
+      "orcid": "0000-0002-8334-1120"
+    },
+    {
+      "name": "Joel Lynn",
+      "affiliation": [
+        {
+          "name": "Institut für Kernphysik, Technische Universität Darmstadt",
+          "ror": "05n911h24"
+        },
+        {
+          "name": "ExtreMe Matter Institute EMMI, GSI Helmholtzzentrum für Schwerionenforschung GmbH",
+          "ror": "02k8cbn47"
+        }
+      ],
+      "orcid": "0000-0003-3481-5729"
+    },
+    {
+      "name": "Sanjay Reddy",
+      "affiliation": [
+        {
+          "name": "Institute for Nuclear Theory, University of Washington",
+          "ror": "00cvxb145"
+        }
+      ],
+      "orcid": "0000-0003-3678-6933"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100036__1-s2.0-S0370269318306841-main.pdf"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "doi": null,
+  "title": "Measurement and Validation of ALICE Fringe Magnetic Field Using an Aerial Robot",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Francesco Mazzei",
+      "affiliation": [
+        {
+          "name": "University of Rome Tor Vergata",
+          "ror": "025rrx658"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4888-1428"
+    },
+    {
+      "name": "Paolo Francesco Scaramuzzino",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2328-2640"
+    },
+    {
+      "name": "Luca Bernardi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0004-2337-1776"
+    },
+    {
+      "name": "Corrado Gargiulo",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-4753-577X"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100021__EP_R_D_Day_POSTER_66_2026.pdf"
+  ]
+}

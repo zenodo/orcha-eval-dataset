@@ -1,0 +1,45 @@
+{
+  "doi": null,
+  "title": "The LHCb Scintillating Fibre Tracker",
+  "subtitle": "Commissioning, Calibration and BCAM-Based 3D Monitoring",
+  "publication_date": "2023-11-27",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Dimitrios Kaminaris",
+      "affiliation": [
+        {
+          "name": "Ecole Polytechnique Lausanne",
+          "ror": "02s376052"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Lukas Witola",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Universität Heidelberg",
+          "ror": "038t36y30"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9178-9921"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100032__Poster-2023-1129.pdf"
+  ]
+}

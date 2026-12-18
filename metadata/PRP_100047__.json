@@ -1,0 +1,631 @@
+{
+  "doi": null,
+  "title": "PHASE TRANSITIONS IN PARTICLE PHYSICS",
+  "subtitle": "RESULTS AND PERSPECTIVES FROM LATTICE QUANTUM CHROMO-DYNAMICS",
+  "publication_date": "2023-07-13",
+  "language": "English",
+  "abstract": "Phase transitions in a non-perturbative regime can be studied by ab initio Lattice Field Theory methods. The status and future research directions for LFT investigations of Quantum Chromo-Dynamics under extreme conditions are reviewed, including properties of hadrons and of the hypothesized QCD axion as inferred from QCD topology in different phases. We discuss phase transitions in strong interactions in an extended parameter space, and the possibility of model building for Dark Matter and Electro-Weak Symmetry Breaking. Methodological challenges are addressed as well, including new developments in Artificial Intelligence geared towards the identification of different phases and transitions.",
+  "keywords": [
+    "Strong Interactions",
+    "Hadron Physics",
+    "Lattice Field Theory",
+    "Functional Approaches",
+    "Effective Field Theories",
+    "Phase Transitions",
+    "QCD Phase Diagram",
+    "QCD Phenomenology",
+    "QCD Topology",
+    "QCD Axion",
+    "Quark Gluon Plasma",
+    "Conformal Field Theories",
+    "Machine Learning",
+    "Algorithmic Developments"
+  ],
+  "license": "Creative Commons Attribution (CC BY) licence",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation program",
+      "grant_number": "824093"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme “Tips in SCQFT” under the Marie Skłodowska-Curie grant agreement",
+      "grant_number": "791122"
+    },
+    {
+      "funder_name": "NI4OS-Europe funded by the European Commission under the Horizon 2020 European research infrastructures grant agreement",
+      "grant_number": "857645"
+    },
+    {
+      "funder_name": "Italian Ministry of Education, University and Research under the project PRIN 2017E44HRF, “Low dimensional quantum systems: theory, experiments and simulations”",
+      "grant_number": "2017E44HRF"
+    },
+    {
+      "funder_name": "Spanish Research Agency (Agencia Estatal de Investigación) through the grant IFT Centro de Excelencia Severo Ochoa",
+      "grant_number": "CEX2020-001007-S"
+    },
+    {
+      "funder_name": "MCIN/AEI/10.13039/501100011033",
+      "grant_number": "PID2021-127526NB-I00"
+    },
+    {
+      "funder_name": "project H2020-MSCA-ITN2018 (EuroPLEx)",
+      "grant_number": "813942"
+    },
+    {
+      "funder_name": "EU Horizon 2020 research and innovation programme, STRONG-2020 project",
+      "grant_number": "824093"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG) cluster of excellence “ORIGINS” under Germany’s Excellence Strategy",
+      "grant_number": "EXC-2094 - 390783311"
+    },
+    {
+      "funder_name": "DFG",
+      "grant_number": "196253076 - TRR 110"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG) through the grant CRC-TR 211 “Strong-interaction matter under extreme conditions”",
+      "grant_number": "315477589 - TRR 211"
+    },
+    {
+      "funder_name": "MUR program for young researchers “Rita Levi Montalcini”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie grant agreement (EuroPLEx)",
+      "grant_number": "813942"
+    },
+    {
+      "funder_name": "DFG CRC-TR 211",
+      "grant_number": null
+    },
+    {
+      "funder_name": "HFHF",
+      "grant_number": null
+    },
+    {
+      "funder_name": "ELEMENTS",
+      "grant_number": "500/10.006"
+    },
+    {
+      "funder_name": "GSI F&E",
+      "grant_number": null
+    },
+    {
+      "funder_name": "EMMI",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG) “NFDI 39/1” for the PUNCH4NFDI consortium",
+      "grant_number": "315477589-TRR 211"
+    },
+    {
+      "funder_name": "grant EU H2020-MSCA-ITN-2018 (EuroPLEx) of the European Union",
+      "grant_number": "813942"
+    },
+    {
+      "funder_name": "UKRI Science and Technology Facilities Council (STFC) Consolidated Grant",
+      "grant_number": "ST/T000813/1"
+    },
+    {
+      "funder_name": "Royal Society Wolfson Research Merit Award",
+      "grant_number": "WM170010"
+    },
+    {
+      "funder_name": "Leverhulme Foundation Research Fellowship",
+      "grant_number": "RF-2020-461\\9"
+    },
+    {
+      "funder_name": "European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation programme",
+      "grant_number": "813942"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under Germany’s Excellence Strategy (the Heidelberg STRUCTURES Excellence Cluster)",
+      "grant_number": "EXC 2181/1 - 390900948"
+    },
+    {
+      "funder_name": "Collaborative Research Centre (ISOQUANT)",
+      "grant_number": "SFB 1225"
+    },
+    {
+      "funder_name": "US National Science Foundation",
+      "grant_number": "PHY1654219"
+    },
+    {
+      "funder_name": "US National Science Foundation",
+      "grant_number": "PHY2208724"
+    },
+    {
+      "funder_name": "US National Science Foundation",
+      "grant_number": "PHY-2116686"
+    },
+    {
+      "funder_name": "US National Science Foundation (NSF) within the framework of the MUSES collaboration",
+      "grant_number": "OAC-2103680"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Office of Nuclear Physics, within the framework of the Beam Energy Scan Theory (BEST) Topical Collaboration",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Polish National Science Centre (NCN) under OPUS Grant",
+      "grant_number": "2018/31/B/ST2/01663"
+    },
+    {
+      "funder_name": "World Premier International Research Center Initiative (WPI) through MEXT, Japan",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Research Council",
+      "grant_number": "725369"
+    },
+    {
+      "funder_name": "Academy of Finland",
+      "grant_number": "1322507"
+    },
+    {
+      "funder_name": "Schweizerischer Nationalfonds",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Gert Aarts",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        },
+        {
+          "name": "European Centre for Theoretical Studies in Nuclear Physics and Related Areas (ECT*) & Fondazione Bruno Kessler",
+          "ror": "01j33xk10"
+        }
+      ],
+      "orcid": "0000-0002-6038-3782"
+    },
+    {
+      "name": "Joerg Aichelin",
+      "affiliation": [
+        {
+          "name": "SUBATECH, Université de Nantes, IMT Atlantique, IN2P3/CNRS",
+          "ror": "01kxesq83"
+        }
+      ],
+      "orcid": "0000-0002-5650-9717"
+    },
+    {
+      "name": "Christopher Allton",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0003-0795-124X"
+    },
+    {
+      "name": "Andreas Athenodorou",
+      "affiliation": [
+        {
+          "name": "Università di Pisa and INFN Sezione di Pisa",
+          "ror": "05symbg58"
+        },
+        {
+          "name": "Computation-based Science and Technology Research Center, The Cyprus Institute",
+          "ror": "01q8k8p90"
+        }
+      ],
+      "orcid": "0000-0003-4600-4245"
+    },
+    {
+      "name": "Dimitrios Bachtis",
+      "affiliation": [
+        {
+          "name": "Department of Mathematics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0001-5644-5103"
+    },
+    {
+      "name": "Claudio Bonanno",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Firenze",
+          "ror": "02vv5y108"
+        },
+        {
+          "name": "Instituto de Física Teórica UAM-CSIC, Universidad Autónoma de Madrid",
+          "ror": "01cby8j38"
+        }
+      ],
+      "orcid": "0000-0002-1421-6510"
+    },
+    {
+      "name": "Nora Brambilla",
+      "affiliation": [
+        {
+          "name": "Physik Department, Technische Universität München",
+          "ror": "02kkvpp62"
+        }
+      ],
+      "orcid": "0000-0003-1258-6179"
+    },
+    {
+      "name": "Elena Bratkovskaya",
+      "affiliation": [
+        {
+          "name": "GSI Helmholtzzentrum für Schwerionenforschung GmbH",
+          "ror": "02k8cbn47"
+        },
+        {
+          "name": "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität",
+          "ror": "04cvxnb49"
+        },
+        {
+          "name": "Helmholtz Research Academy Hessen for FAIR (HFHF),GSI Helmholtz Center for Heavy Ion Physics",
+          "ror": "02k8cbn47"
+        }
+      ],
+      "orcid": "0000-0002-8228-3811"
+    },
+    {
+      "name": "Mattia Bruno",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica, Università di Milano-Bicocca",
+          "ror": "01ynf4891"
+        },
+        {
+          "name": "INFN, Sezione di Milano-Bicocca",
+          "ror": "03xejxm22"
+        }
+      ],
+      "orcid": "0000-0002-5127-4461"
+    },
+    {
+      "name": "Michele Caselle",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Turin & INFN Turin",
+          "ror": "048tbm396"
+        }
+      ],
+      "orcid": "0000-0001-5488-142X"
+    },
+    {
+      "name": "Costanza Conti",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica, Università di Firenze",
+          "ror": "04jr1s763"
+        }
+      ],
+      "orcid": "0000-0001-6878-7784"
+    },
+    {
+      "name": "Roberto Contino",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica dell’Università di Roma Sapienza and INFN Sezione di Roma I",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0002-1031-6565"
+    },
+    {
+      "name": "Leonardo Cosmai",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Bari",
+          "ror": "022hq6c49"
+        }
+      ],
+      "orcid": "0000-0002-7090-6225"
+    },
+    {
+      "name": "Francesca Cuteri",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0002-9339-8892"
+    },
+    {
+      "name": "Luigi Del Debbio",
+      "affiliation": [
+        {
+          "name": "Higgs Centre for Theoretical Physics, School of Physics & Astronomy, The University of Edinburgh",
+          "ror": "01nrxwf90"
+        }
+      ],
+      "orcid": "0000-0003-4246-3305"
+    },
+    {
+      "name": "Massimo D’Elia",
+      "affiliation": [
+        {
+          "name": "Università di Pisa and INFN Sezione di Pisa",
+          "ror": "05symbg58"
+        }
+      ],
+      "orcid": "0000-0003-4341-9357"
+    },
+    {
+      "name": "Petros Dimopoulos",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Scienze Matematiche, Fisiche e Informatiche, Università di Parma and INFN, Gruppo Collegato di Parma",
+          "ror": "02k7wn190"
+        }
+      ],
+      "orcid": "0000-0002-8660-714X"
+    },
+    {
+      "name": "Francesco Di Renzo",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Scienze Matematiche, Fisiche e Informatiche, Università di Parma and INFN, Gruppo Collegato di Parma",
+          "ror": "02k7wn190"
+        }
+      ],
+      "orcid": "0000-0003-3640-2960"
+    },
+    {
+      "name": "Tetyana Galatyuk",
+      "affiliation": [
+        {
+          "name": "GSI Helmholtzzentrum für Schwerionenforschung GmbH",
+          "ror": "02k8cbn47"
+        },
+        {
+          "name": "Technische Universität Darmstadt",
+          "ror": "05n911h24"
+        }
+      ],
+      "orcid": "0000-0003-2753-307X"
+    },
+    {
+      "name": "Jana N. Guenther",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Wuppertal University",
+          "ror": "00613ak93"
+        }
+      ],
+      "orcid": "0000-0003-1406-2029"
+    },
+    {
+      "name": "Rachel Houtz",
+      "affiliation": [
+        {
+          "name": "Institute for Particle Physics Phenomenology, Durham University",
+          "ror": "01v29qb04"
+        }
+      ],
+      "orcid": "0000-0001-9238-4184"
+    },
+    {
+      "name": "Frithjof Karsch",
+      "affiliation": [
+        {
+          "name": "Fakultät für Physik, Universität Bielefeld",
+          "ror": "02hpadn98"
+        }
+      ],
+      "orcid": "0000-0001-9994-5597"
+    },
+    {
+      "name": "Andrey Yu. Kotov",
+      "affiliation": [
+        {
+          "name": "Jülich Supercomputing Centre, Forschungszentrum Jülich",
+          "ror": "02zmk8084"
+        }
+      ],
+      "orcid": "0000-0001-7618-2830"
+    },
+    {
+      "name": "Maria Paola Lombardo",
+      "affiliation": [
+        {
+          "name": "INFN Sezione di Firenze",
+          "ror": "02vv5y108"
+        }
+      ],
+      "orcid": "0000-0002-3524-3390"
+    },
+    {
+      "name": "Biagio Lucini",
+      "affiliation": [
+        {
+          "name": "Department of Mathematics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0001-8974-8266"
+    },
+    {
+      "name": "Lorenzo Maio",
+      "affiliation": [
+        {
+          "name": "Università di Pisa and INFN Sezione di Pisa",
+          "ror": "05symbg58"
+        }
+      ],
+      "orcid": "0000-0001-5267-4064"
+    },
+    {
+      "name": "Marco Panero",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Turin & INFN Turin",
+          "ror": "048tbm396"
+        }
+      ],
+      "orcid": "0000-0001-9477-3749"
+    },
+    {
+      "name": "Jan M. Pawlowski",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0003-0003-7180"
+    },
+    {
+      "name": "Andrea Pelissetto",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica dell’Università di Roma Sapienza and INFN Sezione di Roma I",
+          "ror": "05eva6s33"
+        }
+      ],
+      "orcid": "0000-0002-3633-0496"
+    },
+    {
+      "name": "Owe Philipsen",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität",
+          "ror": "04cvxnb49"
+        }
+      ],
+      "orcid": "0000-0003-2046-7292"
+    },
+    {
+      "name": "Antonio Rago",
+      "affiliation": [
+        {
+          "name": "Centre for Mathematical Sciences, Plymouth University",
+          "ror": "008n7pv89"
+        },
+        {
+          "name": "Theory Department, CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1192-5538"
+    },
+    {
+      "name": "Claudia Ratti",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Houston",
+          "ror": "048sx0r50"
+        }
+      ],
+      "orcid": "0000-0002-8335-567X"
+    },
+    {
+      "name": "Sinead Ryan",
+      "affiliation": [
+        {
+          "name": "School of Mathematics, Trinity College",
+          "ror": "02tyrky19"
+        }
+      ],
+      "orcid": "0000-0003-0811-7038"
+    },
+    {
+      "name": "Francesco Sannino",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica “Ettore Pancini”, Università degli studi di Napoli “Federico II” & INFN Napoli",
+          "ror": "05290cv24"
+        }
+      ],
+      "orcid": "0000-0003-2361-5326"
+    },
+    {
+      "name": "Chihiro Sasaki",
+      "affiliation": [
+        {
+          "name": "Institute of Theoretical Physics, University of Wroclaw",
+          "ror": "00yae6e25"
+        },
+        {
+          "name": "International Institute for Sustainability with Knotted Chiral Meta Matter (SKCM2), Hiroshima University",
+          "ror": "03t78wx29"
+        }
+      ],
+      "orcid": "0000-0003-4612-3375"
+    },
+    {
+      "name": "Philipp Schicho",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität",
+          "ror": "04cvxnb49"
+        },
+        {
+          "name": "Department of Physics and Helsinki Institute of Physics, University of Helsinki",
+          "ror": "040af2s02"
+        }
+      ],
+      "orcid": "0000-0001-5869-7611"
+    },
+    {
+      "name": "Christian Schmidt",
+      "affiliation": [
+        {
+          "name": "Fakultät für Physik, Universität Bielefeld",
+          "ror": "02hpadn98"
+        }
+      ],
+      "orcid": "0000-0002-9071-4757"
+    },
+    {
+      "name": "Sipaz Sharma",
+      "affiliation": [
+        {
+          "name": "Fakultät für Physik, Universität Bielefeld",
+          "ror": "02hpadn98"
+        }
+      ],
+      "orcid": "0000-0001-6916-2233"
+    },
+    {
+      "name": "Olga Soloveva",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Johann Wolfgang Goethe-Universität",
+          "ror": "04cvxnb49"
+        },
+        {
+          "name": "Helmholtz Research Academy Hessen for FAIR (HFHF),GSI Helmholtz Center for Heavy Ion Physics",
+          "ror": "02k8cbn47"
+        }
+      ],
+      "orcid": "0000-0002-8833-4384"
+    },
+    {
+      "name": "Marianna Sorba",
+      "affiliation": [
+        {
+          "name": "SISSA and INFN Trieste",
+          "ror": "004fze387"
+        }
+      ],
+      "orcid": "0000-0002-7582-0121"
+    },
+    {
+      "name": "Uwe-Jens Wiese",
+      "affiliation": [
+        {
+          "name": "Albert Einstein Center for Fundamental Physics, Institute for Theoretical Physics, Bern University",
+          "ror": "02k7v4d05"
+        }
+      ],
+      "orcid": "0000-0002-5503-5126"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100047__2301.04382.pdf"
+  ]
+}

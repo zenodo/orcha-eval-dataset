@@ -1,0 +1,106 @@
+{
+  "doi": null,
+  "title": "Quality of the spare triple-GEM detectors",
+  "publication_date": "2017-11-03",
+  "language": "English",
+  "abstract": "Triple-GEM chambers equip the inner region of the M1 muon station in the LHCb experiment. To provide spare detectors in case of problems with the operating chambers, new detectors have been assembled at the INFN Frascati National Laboratories. This note summarizes the results of the quality tests performed at the end of the production procedure.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Rosario Lenci",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0009-0009-2417-6653"
+    },
+    {
+      "name": "Giuseppe Papalino",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0009-0007-9015-8547"
+    },
+    {
+      "name": "Emiliano Paoletti",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Luigi Pasquali",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Davide Pinci",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Roma",
+          "ror": "009wnjh50"
+        }
+      ],
+      "orcid": "0000-0002-7224-9708"
+    },
+    {
+      "name": "Carmelo Piscitelli",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Roma",
+          "ror": "009wnjh50"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marco Poli Lener",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0001-7867-1232"
+    },
+    {
+      "name": "Adalberto Sciubba",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Roma",
+          "ror": "009wnjh50"
+        }
+      ],
+      "orcid": "0000-0002-3301-9176"
+    },
+    {
+      "name": "Edischer Tskhadadze",
+      "affiliation": [
+        {
+          "name": "INFN, Laboratori Nazionali di Frascati",
+          "ror": "049jf1a25"
+        }
+      ],
+      "orcid": "0000-0002-6071-3104"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100028__LHCb-PUB-2017-021.pdf"
+  ]
+}

@@ -4,6 +4,19 @@
   "publication_date": "2025",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    },
+    {
+      "funder_name": "European Union - Next Generation EU, Mission 4 Component 1",
+      "grant_number": "I53D23001070006"
+    }
+  ],
   "authors": [
     {
       "name": "Simone Rossi Tisbeni",

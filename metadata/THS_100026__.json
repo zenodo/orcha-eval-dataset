@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Crystal-based Positron Sources: the e+BOOST experiment",
+  "publication_date": "2025-02-20",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Giorgio Zuccalà",
+      "affiliation": [
+        {
+          "name": "Università degli Studi dell'Insubria",
+          "ror": "00s409261"
+        }
+      ],
+      "orcid": "0009-0007-6973-8045"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100026__CERN-THESIS-2025-003.pdf"
+  ]
+}

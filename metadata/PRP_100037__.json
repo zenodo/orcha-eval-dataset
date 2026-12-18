@@ -1,0 +1,73 @@
+{
+  "doi": null,
+  "title": "Rotating Central Charge Membranes",
+  "publication_date": "2021-04-12",
+  "language": "English",
+  "abstract": "In this work we obtain dynamical solutions of the bosonic sector of the supermembrane theory with central charges formulated on M9 × T 2 , denoted by MIM2. The theory with this condition corresponds to a supermembrane with a C− flux. This sector of the M2-brane is very interesting since classically is stable as it does not contain string-like spikes with zero energy and at quantum level has a purely discrete supersymmetric spectrum. We find rotating solutions of the MIM2 equations of motion fulfilling all of the constraints. By showing that the MIM2 mass operator, contains the mass operator discussed in [1], then we show that the rotating solutions previously found in the aforementioned work that also satisfy the topological central charge condition, are solutions of the MIM2. Finally, we find new distinctive rotating membrane solutions that include the presence of a new non-vanishing dynamical scalar field defined on its worldvolume.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U. Antofagasta",
+      "grant_number": "ANT1956"
+    },
+    {
+      "funder_name": "U. Antofagasta",
+      "grant_number": "ANT1955"
+    },
+    {
+      "funder_name": "U. Antofagasta",
+      "grant_number": "SEM18-02"
+    },
+    {
+      "funder_name": "international ICTP project",
+      "grant_number": "NT08"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pedro D. Alvarez",
+      "affiliation": [
+        {
+          "name": "Departamento de Fisica, Universidad de Antofagasta",
+          "ror": "04eyc6d95"
+        }
+      ],
+      "orcid": "0000-0001-8757-1700"
+    },
+    {
+      "name": "Maria Pilar Garcia del Moral",
+      "affiliation": [
+        {
+          "name": "Departamento de Fisica, Universidad de Antofagasta",
+          "ror": "04eyc6d95"
+        }
+      ],
+      "orcid": "0000-0002-3329-2391"
+    },
+    {
+      "name": "J.M. Pena",
+      "affiliation": [
+        {
+          "name": "Departamento de Fisica, Universidad de Antofagasta",
+          "ror": "04eyc6d95"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Raul R. Prado",
+      "affiliation": [
+        {
+          "name": "Departamento de Fisica, Universidad de Antofagasta",
+          "ror": "04eyc6d95"
+        }
+      ],
+      "orcid": "0000-0001-9152-2995"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100037__2101.00239v2.pdf"
+  ]
+}

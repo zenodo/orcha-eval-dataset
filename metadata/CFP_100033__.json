@@ -1,0 +1,76 @@
+{
+  "doi": null,
+  "title": "Deep Learning Application for Direct Measurement of |𝑽𝒕𝒔| in Top Quark Decays from Dileptonic Top Pair Production at the LHC",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "The Cabibbo-Kobayashi-Maskawa (CKM) matrix governs flavor-changing quark interactions, with its element describing the coupling between the top and strange quarks. Although the decay 𝑡 → 𝑠𝑊 has not yet been observed directly, a measurement of |𝑉𝑡𝑠 | can be pursued by identifying strange jets produced in top quark decays. However, the relative rarity of 𝑡 → 𝑠𝑊 compared with the dominant channel 𝑡 → 𝑏𝑊, coupled with the similarity of strange jets to other light-flavor jets, presents a significant experimental challenge. In this study, we explore the feasibility of measuring |𝑉𝑡𝑠 | in dileptonic top-quark pair events. We introduce DiSaJa (Self-Attention for Jet Assignment with dilepton events), a deep learning model based on self-attention, designed to exploit both full event topology and detailed jet properties. By capturing the relationships among particles in an event, as well as the inherent characteristics of jets themselves, DiSaJa demonstrates a powerful capacity to distinguish strange jets from top quark decays. We then present the model’s projected performance for measuring |𝑉𝑡𝑠 | by identifying jets originating from 𝑡 → 𝑠𝑊.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Jeewon Heo",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Seoul",
+          "ror": "05en5nh73"
+        }
+      ],
+      "orcid": "0000-0003-4463-4104"
+    },
+    {
+      "name": "Woojin Jang",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Seoul",
+          "ror": "05en5nh73"
+        }
+      ],
+      "orcid": "0000-0002-1571-9072"
+    },
+    {
+      "name": "Jason Sang Hun Lee",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Seoul",
+          "ror": "05en5nh73"
+        }
+      ],
+      "orcid": "0000-0002-2153-1519"
+    },
+    {
+      "name": "Youn Jung Roh",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Seoul",
+          "ror": "05en5nh73"
+        }
+      ],
+      "orcid": "0009-0002-9335-9903"
+    },
+    {
+      "name": "Ian J. Watson",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Seoul",
+          "ror": "05en5nh73"
+        }
+      ],
+      "orcid": "0000-0003-2141-3413"
+    },
+    {
+      "name": "Sengjin Yang",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Kyung Hee University",
+          "ror": "01zqcg218"
+        }
+      ],
+      "orcid": "0000-0001-6905-6553"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100033__LHCP2025_174.pdf"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "doi": null,
+  "title": "Bootstrapping BPS spectra of 5d/6d field theories",
+  "publication_date": "2021-02-10",
+  "language": "English",
+  "abstract": "We propose a systematic approach to computing the BPS spectra of any 5d/6d supersymmetric quantum field theory in Coulomb phases, which admits either gauge theory descriptions or geometric descriptions, based on the Nakajima-Yoshioka’s blowup equations. We provide a significant generalization of the blowup equation approach in terms of both properly quantized magnetic fluxes on the blowup Cˆ 2 and the effective prepotential for 5d/6d field theories on the Omega background which is uniquely determined by the Chern-Simons couplings on their Coulomb branches. We employ our method to compute BPS spectra of all rank-1 and rank-2 5d Kaluza-Klein (KK) theories descending from 6d N = (1, 0) superconformal field theories (SCFTs) compactified on a circle with/without twist. We also discuss various 5d SCFTs and KK theories of higher ranks, which include a few exotic cases such as new rank-1 and rank-2 5d SCFTs engineered with frozen singularity as well as the 5d SU(3)8 gauge theory currently having neither a brane web nor a smooth shrinkable geometric description. The results serve as non-trivial checks for a large class of non-trivial dualities among 5d theories and also as independent evidences for the existence of certain exotic theories.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "POSCO Science Fellowship of POSCO TJ Park Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Research Foundation of Korea (NRF)",
+      "grant_number": "2018R1D1A1B07042934"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Hee-Cheol Kim",
+      "affiliation": [
+        {
+          "name": "Department of Physics, POSTECH",
+          "ror": "04xysgw12"
+        },
+        {
+          "name": "Asia Pacific Center for Theoretical Physics",
+          "ror": "011hxwn54"
+        }
+      ],
+      "orcid": "0000-0001-7839-9902"
+    },
+    {
+      "name": "Minsung Kim",
+      "affiliation": [
+        {
+          "name": "Department of Physics, POSTECH",
+          "ror": "04xysgw12"
+        }
+      ],
+      "orcid": "0000-0002-5424-1390"
+    },
+    {
+      "name": "Sung-Soo Kim",
+      "affiliation": [
+        {
+          "name": "School of Physics, University of Electronic Science and Technology of China",
+          "ror": "04qr3zq92"
+        }
+      ],
+      "orcid": "0000-0001-7977-193X"
+    },
+    {
+      "name": "Ki-Hong Lee",
+      "affiliation": [
+        {
+          "name": "Asia Pacific Center for Theoretical Physics",
+          "ror": "011hxwn54"
+        }
+      ],
+      "orcid": "0000-0003-0069-0980"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100035__2101.00023v2.pdf"
+  ]
+}

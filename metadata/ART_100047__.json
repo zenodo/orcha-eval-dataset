@@ -1,0 +1,197 @@
+{
+  "doi": "10.1088/1361-6471/ab3f7c",
+  "issn": [
+    {
+      "value": "0954-3899",
+      "type": "print"
+    },
+    {
+      "value": "1361-6471",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of Physics G: Nuclear and Particle Physics",
+    "volume": "46",
+    "issue": "11",
+    "article_number": "115008"
+  },
+  "title": "Physics potential of an experiment using LHC neutrinos",
+  "publication_date": "2019-10-11",
+  "language": "English",
+  "abstract": "Neutrinos are abundantly produced in the LHC. Flavour composition and energy reach of the neutrino flux from proton–proton collisions depend on the pseudorapidity η. At large η, energies can exceed the TeV, with a sizeable contribution of the τ flavour. A dedicated detector could intercept this intense neutrino flux in the forward direction, and measure the interaction cross section on nucleons in the unexplored energy range from a few hundred GeV to a few TeV. The high energies of neutrinos result in a larger νN interaction cross section, and the detector size can be relatively small. Machine backgrounds vary rapidly while moving along and away from the beam line. Four locations were considered as hosts for a neutrino detector: the CMS quadrupole region (25 m from CMS Interaction Point (IP)), UJ53 and UJ57 (90 and 120 m from CMS IP), RR53 and RR57 (240 m from CMS IP), TI18 (480 m from ATLAS IP). The potential sites are studied on the basis of (a) expectations for neutrino interaction rates, flavour composition and energy spectrum, (b) predicted backgrounds and in situ measurements, performed with a nuclear emulsion detector and radiation monitors. TI18 emerges as the most favourable location. Already with 150 fb−1 expected in LHC Run3, a small detector in TI18 could measure, for the first time and with good precision, the highenergy νN cross section for all neutrino flavours.",
+  "keywords": [
+    "LHC neutrinos",
+    "TeV neutrino",
+    "LHC forward physics",
+    "neutrino experiment at LHC"
+  ],
+  "license": "Creative Commons Attribution 3.0 licence",
+  "copyright": "2019 IOP Publishing Ltd",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Noemi Beni",
+      "affiliation": [
+        {
+          "name": "Hungarian Academy of Sciences, Inst. for Nuclear Research (ATOMKI)",
+          "ror": "006vxbq87"
+        }
+      ],
+      "orcid": "0000-0002-3185-7889"
+    },
+    {
+      "name": "Matteo Brucoli",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1441-0743"
+    },
+    {
+      "name": "Salvatore Buontempo",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Napoli",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0001-9526-556X"
+    },
+    {
+      "name": "Vittorio Domenico Cafaro",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Bologna and Dipartimento di Fisica dell’ Università, Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0009-0002-1544-0634"
+    },
+    {
+      "name": "Gaetano Marco Dallavalle",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Bologna and Dipartimento di Fisica dell’ Università, Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0002-8614-0420"
+    },
+    {
+      "name": "Salvatore Danzeca",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5517-521X"
+    },
+    {
+      "name": "Giovanni De Lellis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Dipartimento di Fisica E. Pancini, Università Federico II",
+          "ror": "05290cv24"
+        },
+        {
+          "name": "INFN sezione di Napoli",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0001-5862-1174"
+    },
+    {
+      "name": "Antonia Di Crescenzo",
+      "affiliation": [
+        {
+          "name": "Dipartimento di Fisica E. Pancini, Università Federico II",
+          "ror": "05290cv24"
+        },
+        {
+          "name": "INFN sezione di Napoli",
+          "ror": "015kcdd40"
+        }
+      ],
+      "orcid": "0000-0003-4276-8512"
+    },
+    {
+      "name": "Valentina Giordano",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Bologna and Dipartimento di Fisica dell’ Università, Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0001-8865-5930"
+    },
+    {
+      "name": "Cristina Guandalini",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Bologna and Dipartimento di Fisica dell’ Università, Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0009-0006-9129-3137"
+    },
+    {
+      "name": "Dragoslav Lazic",
+      "affiliation": [
+        {
+          "name": "Boston University, Department of Physics",
+          "ror": "05qwgg493"
+        }
+      ],
+      "orcid": "0000-0002-4032-5876"
+    },
+    {
+      "name": "Sergio Lo Meo",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Bologna and Dipartimento di Fisica dell’ Università, Bologna",
+          "ror": "04j0x0h93"
+        },
+        {
+          "name": "ENEA Research Centre E. Clementel",
+          "ror": "023q8n217"
+        }
+      ],
+      "orcid": "0000-0003-3249-9208"
+    },
+    {
+      "name": "Francesco Luigi Navarria",
+      "affiliation": [
+        {
+          "name": "INFN sezione di Bologna and Dipartimento di Fisica dell’ Università, Bologna",
+          "ror": "04j0x0h93"
+        }
+      ],
+      "orcid": "0000-0001-7961-4889"
+    },
+    {
+      "name": "Zoltan Szillasi",
+      "affiliation": [
+        {
+          "name": "Hungarian Academy of Sciences, Inst. for Nuclear Research (ATOMKI)",
+          "ror": "006vxbq87"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8703-6238"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100047__Beni_2019_J._Phys._G__Nucl._Part._Phys._46_115008.pdf"
+  ]
+}

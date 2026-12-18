@@ -1,0 +1,89 @@
+{
+  "doi": null,
+  "title": "Down Type Isosinglet Quarks in ATLAS",
+  "publication_date": "2013-04-10",
+  "language": "English",
+  "abstract": "We evaluate the discovery reach of the ATLAS experiment for down type isosinglet quarks, D, using both their neutral and charged decay channels, namely the process pp → DD¯ + X with subsequent decays resulting in 2ℓ + 2j + ETmiss, 3ℓ + 2j + ETmiss and 2ℓ + 4j final states. The integrated luminosity required for observation of a heavy quark is estimated for a mass range between 600 and 1000 GeV using the combination of results from different search channels.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "NSERC/Canada",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Marie Curie Early Stage Research Training Fellowship of the European Community’s Sixth Framework Programme",
+      "grant_number": "MEST-CT-2005-020238"
+    },
+    {
+      "funder_name": "Turkish State Planning Committee",
+      "grant_number": "DPT2002K-120250"
+    },
+    {
+      "funder_name": "U.S. Department of Energy",
+      "grant_number": "DE FG0291ER40679"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Rashid Mehdiyev",
+      "affiliation": [
+        {
+          "name": "Université de Montréal, Département de Physique",
+          "ror": "0161xgx34"
+        },
+        {
+          "name": "Institute of Physics, Academy of Sciences",
+          "ror": "006m4q736"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andrzej Siodmok",
+      "affiliation": [
+        {
+          "name": "Jagiellonian University, Physics Department",
+          "ror": "03bqmcz70"
+        },
+        {
+          "name": "CERN, Physics Department",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9614-7856"
+    },
+    {
+      "name": "Saleh Sultansoy",
+      "affiliation": [
+        {
+          "name": "Institute of Physics, Academy of Sciences",
+          "ror": "006m4q736"
+        },
+        {
+          "name": "TOBB University of Economics and Technology, Physics Department",
+          "ror": "03ewx7v96"
+        }
+      ],
+      "orcid": "0000-0003-2340-748X"
+    },
+    {
+      "name": "Gokhan Unel",
+      "affiliation": [
+        {
+          "name": "CERN, Physics Department",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "University of California at Irvine, Physics Department",
+          "ror": "04gyf1771"
+        }
+      ],
+      "orcid": "0000-0002-3274-6531"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100037__arXiv_0711.1116.pdf"
+  ]
+}

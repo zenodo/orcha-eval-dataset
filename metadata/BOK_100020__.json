@@ -1,0 +1,62 @@
+{
+  "doi": "10.1007/978-3-031-71723-9",
+  "title": "Single-Event Effects, from Space to Accelerator Environments",
+  "subtitle": "Analysis, Prediction and Hardening by Design",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Editor(s) (if applicable) and The Author(s) 2025",
+  "funding": [
+    {
+      "funder_name": "CERN",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Ygor Aguiar",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4416-2610"
+    },
+    {
+      "name": "Frederic Wrobel",
+      "affiliation": [
+        {
+          "name": "University of Montpellier",
+          "ror": "051escj72"
+        }
+      ],
+      "orcid": "0000-0002-2437-1223"
+    },
+    {
+      "name": "Jean-Luc Autran",
+      "affiliation": [
+        {
+          "name": "University of Rennes",
+          "ror": "015m7wh34"
+        }
+      ],
+      "orcid": "0000-0001-9893-014X"
+    },
+    {
+      "name": "Ruben Garcia Alia",
+      "affiliation": [
+        {
+          "name": "CERN–European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8030-1804"
+    }
+  ],
+  "file_paths": [
+    "files/Book/BOK_100020__978-3-031-71723-9.pdf"
+  ]
+}

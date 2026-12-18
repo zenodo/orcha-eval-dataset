@@ -20,6 +20,27 @@
   "publication_date": "2023-12-08",
   "language": "English",
   "abstract": "The matrix element (ME) calculation in any Monte Carlo physics event generator is an ideal fit for implementing data parallelism with lockstep processing on GPUs and vector CPUs. For complex physics processes where the ME calculation is the computational bottleneck of event generation workflows, this can lead to large overall speedups by efficiently exploiting these hardware architectures, which are now largely underutilized in HEP. In this paper, we present the status of our work on the reengineering of the MadGraph5_aMC@NLO event generator at the time of the ACAT2022 conference. The progress achieved since our previous publication in the ICHEP2022 proceedings [1] is discussed, for our implementations of the ME calculations in vectorized C++, in CUDA, and in the SYCL framework, as well as in their integration into the existing MadEvent framework. The outlook towards a first alpha release of the software supporting QCD LO processes usable by the LHC experiments is also discussed.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence.",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "DOE Office of Science User Facility",
+      "grant_number": "DE-AC02-06CH11357"
+    },
+    {
+      "funder_name": "Joint Laboratory for System Evaluation (JLSE) at Argonne National Laboratory",
+      "grant_number": null
+    },
+    {
+      "funder_name": "CINECA",
+      "grant_number": "ISCRA-C project MG5A100"
+    },
+    {
+      "funder_name": "Julich Supercomputing Centre at Forschungszentrum Julich",
+      "grant_number": "PRACE-DEV-2022D01-022"
+    }
+  ],
   "authors": [
     {
       "name": "Andrea Valassi",

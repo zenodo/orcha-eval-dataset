@@ -1,0 +1,73 @@
+{
+  "doi": null,
+  "title": "Automated visual inspection of silicon detectors in CMS experiment",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "In the CMS experiment at CERN, Geneva, a large number of HGCAL sensor modules are fabricated in advanced laboratories around the world. Each sensor module contains about 700 checkpoints for visual inspection thus making it almost impossible to carry out such inspection manually. As artificial intelligence is more and more widely used in manufacturing, traditional detection technologies are gradually being intelligent. In order to more accurately evaluate the checkpoints, we propose to use deep learning-based object detection techniques to detect manufacturing defects in testing large numbers of modules automatically.",
+  "keywords": [
+    "Automated visual inspection",
+    "CMS",
+    "Object Detection",
+    "CMM",
+    "Yolov4-tiny",
+    "VGG16"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Nupur Giri",
+      "affiliation": [
+        {
+          "name": "Dept. of Computer Engineering, Vivekanand Institute of Technology",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0001-5749-9146"
+    },
+    {
+      "name": "Shashikant Dugad",
+      "affiliation": [
+        {
+          "name": "Dept. of High Energy Physics, Tata Institute of Fundamental Research",
+          "ror": "03ht1xw27"
+        }
+      ],
+      "orcid": "0009-0008-1407-5296"
+    },
+    {
+      "name": "Amit Chhabria",
+      "affiliation": [
+        {
+          "name": "B.E. Computer Engineering, Vivekanand Institute of Technology",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-2768-2729"
+    },
+    {
+      "name": "Rashmi Manwani",
+      "affiliation": [
+        {
+          "name": "B.E. Computer Engineering, Vivekanand Institute of Technology",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Priyanka Asrani",
+      "affiliation": [
+        {
+          "name": "B.E. Computer Engineering, Vivekanand Institute of Technology",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100045__2206.02572.pdf"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "doi": "10.1103/PhysRevResearch.2.043219",
+  "issn": [
+    {
+      "value": "2643-1564",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review Research",
+    "volume": "2",
+    "issue": "4",
+    "article_number": "043219"
+  },
+  "title": "Non-Abelian gauged fracton matter field theory: Sigma models, superfluids, and vortices",
+  "publication_date": "2020-11-12",
+  "language": "English",
+  "abstract": "By gauging a higher-moment polynomial degree global symmetry and a discrete charge conjugation (i.e., particle-hole) symmetry coupled to matter fields (two symmetries mutually noncommutative), we derive a class of higher-rank tensor non-Abelian gauge field theory with dynamically gauged fractonic matter fields: Non-Abelian gauged fractons interact with a hybrid class of higher-rank (symmetric or generic nonsymmetric) tensor gauge theory and antisymmetric tensor topological field theory, generalizing work by Wang and Xu (arXiv:1909.13879) and by Wang, Xu, and Yau (arXiv:1911.01804). We also apply a quantum phase transition similar to that between insulator and superfluid/superconductivity [U(1) symmetry disordered phase described by a topological gauge theory or a disordered sigma model vs U(1) global/gauge symmetry-breaking ordered phase described by a sigma model with a U(1) target space underlying Goldstone modes]: We can regard our tensor gauge theories as disordered phases, and we transition to their ordered phases by deriving sigma models in continuum field theories. While one low energy theory is captured by degrees of freedom of rotor or scalar modes, another side of low energy theory has vortices and superfluids; we explore non-Abelian vortices (two types of vortices mutually interacting noncommutatively beyond an ordinary group structure) and their Cauchy-Riemann relation.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "NSF",
+      "grant_number": "PHY-1606531"
+    },
+    {
+      "funder_name": "Institute for Advanced Study",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "DMS1607871"
+    },
+    {
+      "funder_name": "Center for Mathematical Sciences and Applications at Harvard University",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Juven C. Wang",
+      "affiliation": [
+        {
+          "name": "Center of Mathematical Sciences and Applications, Harvard University",
+          "ror": "03vek6s52"
+        },
+        {
+          "name": "School of Natural Sciences, Institute for Advanced Study",
+          "ror": "00f809463"
+        }
+      ],
+      "orcid": "0000-0001-9396-9010"
+    },
+    {
+      "name": "Shing-Tung Yau",
+      "affiliation": [
+        {
+          "name": "Center of Mathematical Sciences and Applications, Harvard University",
+          "ror": "03vek6s52"
+        },
+        {
+          "name": "Department of Mathematics, Harvard University",
+          "ror": "03vek6s52"
+        },
+        {
+          "name": "Department of Physics, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": "0000-0003-3394-2187"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100066__PhysRevResearch.2.043219.pdf"
+  ]
+}

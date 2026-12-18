@@ -4,6 +4,19 @@
   "publication_date": "2021-09-08",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy (DOE)",
+      "grant_number": "DE-AC02-07CH11359"
+    },
+    {
+      "funder_name": "Fermi Research Alliance, LLC (FRA)",
+      "grant_number": "DE-AC02-07CH11359"
+    }
+  ],
   "authors": [
     {
       "name": "The MicroBooNE Collaboration",

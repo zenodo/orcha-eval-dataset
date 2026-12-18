@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Vergleich von Vertexalgorithmen zur Messung der Oszillationsfrequenz von B0S Mesonen mit dem ATLAS Detektor am LHC",
+  "publication_date": "2007-02",
+  "language": "German",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Harald Dür",
+      "affiliation": [
+        {
+          "name": "Universität Innsbruck",
+          "ror": "054pv6659"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100036__dipl_hd.pdf"
+  ]
+}

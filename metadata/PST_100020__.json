@@ -1,0 +1,70 @@
+{
+  "doi": null,
+  "title": "Future Robotic Residents in Experimental Caverns",
+  "publication_date": null,
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Luca Bernardi",
+      "affiliation": [
+        {
+          "name": "CERN European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0004-2337-1776"
+    },
+    {
+      "name": "Francesco Mazzei",
+      "affiliation": [
+        {
+          "name": "CERN European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "University of Rome Tor Vergata",
+          "ror": "025rrx658"
+        }
+      ],
+      "orcid": "0000-0003-4888-1428"
+    },
+    {
+      "name": "Paolo Francesco Scaramuzzino",
+      "affiliation": [
+        {
+          "name": "CERN European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2328-2640"
+    },
+    {
+      "name": "Corrado Gargiulo",
+      "affiliation": [
+        {
+          "name": "CERN European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-4753-577X"
+    },
+    {
+      "name": "Lorenzo Teofili",
+      "affiliation": [
+        {
+          "name": "CERN European Organization for Nuclear Research",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3297-717X"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100020__EP-R&D_Day_24_Poster.pdf"
+  ]
+}

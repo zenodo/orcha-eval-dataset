@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Calorimeter based vertexing for the ATLAS Next Generation Trigger",
+  "publication_date": "2025-08-11",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN openlab",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Rafail Athanasios Giannoulakis",
+      "affiliation": [
+        {
+          "name": "Aristotle University of Thessaloniki",
+          "ror": "02j61yw88"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100042__CalorimeterBasedVertexing.pdf"
+  ]
+}

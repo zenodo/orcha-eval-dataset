@@ -1,0 +1,72 @@
+{
+  "doi": "10.1088/1757-899X/1344/1/012075",
+  "issn": [
+    {
+      "value": "1757-8981",
+      "type": "print"
+    },
+    {
+      "value": "1757-899X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IOP Conference Series: Materials Science and Engineering",
+    "volume": "1344",
+    "issue": "1",
+    "article_number": "012075"
+  },
+  "title": "Operation experience with a 1.8 K refrigeration unit during the 2024 LHC physics run at CERN",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "More than 6’000 hours of nominal cryogenic conditions were provided for the LHC (Large Hadron Collider) physics run during 2024, allowing to reach a record integrated luminosity of 124 inverse femtobarns. The cryogenic system availability during this year was of 96.5% (target 95% to 98%). Out of the total downtime, 80% came from a series of events that led to five trips of the same 1.8 K refrigeration unit. To ensure that a high level of availability is kept as the equipment ages and the luminosity of the machine increases, all failure cases as well as its effects have been thoroughly analyzed. The results together with new consolidation measures aiming at further increasing the reliability and availability to physics are presented.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Boyan Naydenov",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0006-3313-7267"
+    },
+    {
+      "name": "Laurent Delprat",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0907-6576"
+    },
+    {
+      "name": "Pezzetti Marco",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8046-6761"
+    },
+    {
+      "name": "Benjamin Bradu",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2245-5028"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100038__Naydenov_2026_IOP_Conf._Ser.__Mater._Sci._Eng._1344_012075.pdf"
+  ]
+}

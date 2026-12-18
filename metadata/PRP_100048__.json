@@ -1,0 +1,387 @@
+{
+  "doi": null,
+  "title": "Light-quark connected intermediate-window contributions to the muon g − 2 hadronic vacuum polarization from lattice QCD",
+  "publication_date": "2023-06-28",
+  "language": "English",
+  "abstract": "We present a lattice-QCD calculation of the light-quark connected contribution to window observables associated with the leading-order hadronic vacuum polarization contribution to the anomalous magnetic moment of the muon, aµHVP,LO. We employ the MILC Collaboration’s isospin-symmetric QCD gauge-field ensembles, which contain four flavors of dynamical highly-improved-staggered quarks with four lattice spacings between a ≈ 0.06–0.15 fm and close-to-physical quark masses. We consider several effective-field-theory-based schemes for finite-volume and other lattice corrections and combine the results via Bayesian model averaging to obtain robust estimates of the associated systematic uncertainties. After unblinding, our final results for the intermediate and “W2” windows are all,Wµ (conn.) = 206.6(1.0) × 10−10 and all,W2µ (conn.) = 100.7(3.2) × 10−10, respectively.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "USQCD Collaboration",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Office of Science of the U.S. Department of Energy",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Extreme Science and Engineering Discovery Environment (XSEDE) supercomputer Stampede 2 at the Texas Advanced Computing Center (TACC)",
+      "grant_number": "TG-MCA93S002"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "ACI-1548562"
+    },
+    {
+      "funder_name": "Lilly Endowment, Inc., through its support for the Indiana University Pervasive Technology Institute",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "CNS-0521433"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "ACI-1532235"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "ACI-1532236"
+    },
+    {
+      "funder_name": "University of Colorado Boulder",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Colorado State University",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "OCI-0725070"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "ACI-1238993"
+    },
+    {
+      "funder_name": "state of Illinois",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BEIS and STFC",
+      "grant_number": "ST/P002307/1"
+    },
+    {
+      "funder_name": "BEIS and STFC",
+      "grant_number": "ST/R002452/1"
+    },
+    {
+      "funder_name": "BEIS and STFC",
+      "grant_number": "ST/R00689X/1"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-SC0010005"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-SC0010120"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-SC0011090"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-SC0021006"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-SC0015655"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Funding Opportunity Announcement Scientific Discovery through Advanced Computing: High Energy Physics",
+      "grant_number": "LAB 22-2580"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "PHY17-19626"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "PHY20-13064"
+    },
+    {
+      "funder_name": "National Science Foundation Graduate Research Fellowship",
+      "grant_number": "DGE 2040434"
+    },
+    {
+      "funder_name": "Simons Foundation under their Simons Fellows in Theoretical Physics program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Universities Research Association Visiting Scholarship",
+      "grant_number": "20-S-12"
+    },
+    {
+      "funder_name": "Universities Research Association Visiting Scholarship",
+      "grant_number": "21-S-05"
+    },
+    {
+      "funder_name": "SRA (Spain)",
+      "grant_number": "PID2019-106087GB-C21 / 10.13039/501100011033"
+    },
+    {
+      "funder_name": "Junta de Andalucía (Spain)",
+      "grant_number": "FQM-101"
+    },
+    {
+      "funder_name": "Junta de Andalucía (Spain)",
+      "grant_number": "A-FQM-467-UGR18"
+    },
+    {
+      "funder_name": "Junta de Andalucía (Spain)",
+      "grant_number": "P18-FR-4314"
+    },
+    {
+      "funder_name": "AEI (Spain)",
+      "grant_number": "RYC2020-030244-I / AEI / 10.13039/501100011033"
+    },
+    {
+      "funder_name": "UK Science and Technology Facilities Council",
+      "grant_number": "ST/T000945/1"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, HEP User Facility managed by Fermi Research Alliance, LLC (FRA)",
+      "grant_number": "DE-AC02-07CH11359"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Alexei Bazavov",
+      "affiliation": [
+        {
+          "name": "Department of Computational Mathematics, Science and Engineering, and Department of Physics and Astronomy, Michigan State University",
+          "ror": "05hs6h993"
+        }
+      ],
+      "orcid": "0000-0003-2141-1901"
+    },
+    {
+      "name": "Christine Davies",
+      "affiliation": [
+        {
+          "name": "SUPA, School of Physics and Astronomy, University of Glasgow",
+          "ror": "026efkc57"
+        }
+      ],
+      "orcid": "0000-0003-2884-0514"
+    },
+    {
+      "name": "Carleton DeTar",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Utah",
+          "ror": "03r0ha626"
+        }
+      ],
+      "orcid": "0000-0002-0216-6771"
+    },
+    {
+      "name": "Aida X. El-Khadra",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Illinois",
+          "ror": "047426m28"
+        },
+        {
+          "name": "Illinois Center for Advanced Studies of the Universe, University of Illinois",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0001-9105-8213"
+    },
+    {
+      "name": "María Elvira Gámiz Sánchez",
+      "affiliation": [
+        {
+          "name": "CAFPE and Departamento de Física Teórica y del Cosmos, Universidad de Granada",
+          "ror": "04njjy449"
+        }
+      ],
+      "orcid": "0000-0001-5125-2687"
+    },
+    {
+      "name": "Steven Gottlieb",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Indiana University",
+          "ror": "02k40bc56"
+        }
+      ],
+      "orcid": "0000-0001-5712-0466"
+    },
+    {
+      "name": "William Jay",
+      "affiliation": [
+        {
+          "name": "Center for Theoretical Physics, Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-5918-222X"
+    },
+    {
+      "name": "Hwancheol Jeong",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Indiana University",
+          "ror": "02k40bc56"
+        }
+      ],
+      "orcid": "0000-0002-9544-6421"
+    },
+    {
+      "name": "Andreas Kronfeld",
+      "affiliation": [
+        {
+          "name": "Theory Division, Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0003-2716-1149"
+    },
+    {
+      "name": "Shaun Lahert",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Illinois",
+          "ror": "047426m28"
+        },
+        {
+          "name": "Illinois Center for Advanced Studies of the Universe, University of Illinois",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0001-6084-5855"
+    },
+    {
+      "name": "Gerard Lepage",
+      "affiliation": [
+        {
+          "name": "Laboratory for Elementary-Particle Physics, Cornell University",
+          "ror": "05bnh6r87"
+        }
+      ],
+      "orcid": "0000-0003-3846-4129"
+    },
+    {
+      "name": "Michael Lynch",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Illinois",
+          "ror": "047426m28"
+        },
+        {
+          "name": "Illinois Center for Advanced Studies of the Universe, University of Illinois",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andrew Lytle",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Illinois",
+          "ror": "047426m28"
+        },
+        {
+          "name": "Illinois Center for Advanced Studies of the Universe, University of Illinois",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0001-7027-8364"
+    },
+    {
+      "name": "Paul B. Mackenzie",
+      "affiliation": [
+        {
+          "name": "Theory Division, Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0002-8575-9336"
+    },
+    {
+      "name": "Craig McNeile",
+      "affiliation": [
+        {
+          "name": "Centre for Mathematical Sciences, University of Plymouth",
+          "ror": "008n7pv89"
+        }
+      ],
+      "orcid": "0000-0003-0305-2028"
+    },
+    {
+      "name": "Ethan Neil",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Colorado",
+          "ror": "02ttsq026"
+        }
+      ],
+      "orcid": "0000-0002-4915-3951"
+    },
+    {
+      "name": "Curtis Peterson",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Colorado",
+          "ror": "02ttsq026"
+        }
+      ],
+      "orcid": "0000-0002-3650-9971"
+    },
+    {
+      "name": "Gaurav Sinha Ray",
+      "affiliation": [
+        {
+          "name": "Centre for Mathematical Sciences, University of Plymouth",
+          "ror": "008n7pv89"
+        }
+      ],
+      "orcid": "0000-0003-1956-7659"
+    },
+    {
+      "name": "James Simone",
+      "affiliation": [
+        {
+          "name": "Theory Division, Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0001-8515-3337"
+    },
+    {
+      "name": "Ruth S. Van de Water",
+      "affiliation": [
+        {
+          "name": "Theory Division, Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0002-8895-1008"
+    },
+    {
+      "name": "Alejandro Vaquero Avilés-Casco",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Utah",
+          "ror": "03r0ha626"
+        },
+        {
+          "name": "Departmento de Física Teórica, Universidad de Zaragoza",
+          "ror": "012a91z28"
+        }
+      ],
+      "orcid": "0000-0002-9626-5200"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100048__2301.08274v3.pdf"
+  ]
+}

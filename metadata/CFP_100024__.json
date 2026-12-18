@@ -1,0 +1,105 @@
+{
+  "doi": null,
+  "title": "Sigma terms of the baryon octet in Nf = 2 + 1 QCD with Wilson quarks",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "A lot of progress has been made in the direct determination of nucleon sigma terms. Using similar methods, we consider the sigma terms of the other octet baryons as well. These are determined on CLS gauge field ensembles employing the Lüscher-Weisz gluon action and the Sheikholeslami-Wohlert fermion action with Nf = 2 + 1. The ensembles have pion masses ranging from 410 MeV down to the physical value and lattice spacings covering a range between 0.098 fm and 0.039 fm. We present some preliminary results for the pion and strange sigma terms and compare to indirect determinations. To do so, we discuss multi-state fits to tackle the well-known problem of excited state contamination comparing the ratio and summation methods also including priors.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft (DFG) through the Research Training Group “GRK 2149: Strong and Weak Interactions – from Hadrons to Dark Matter”",
+      "grant_number": "GRK 2149"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie grant agreement (ITN EuroPLEx)",
+      "grant_number": "813942"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie grant agreement (STRONG-2020)",
+      "grant_number": "824093"
+    },
+    {
+      "funder_name": "German Research Foundation (DFG)",
+      "grant_number": "CO 758/1-1"
+    },
+    {
+      "funder_name": "John von Neumann Institute for Computing (NIC)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "SFB/TRR 55",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Helmholtz Data Federation (HDF)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pia Leonie Jones Petrak",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Westfälische Wilhelms-Universität Münster",
+          "ror": "00pd74e08"
+        }
+      ],
+      "orcid": "0000-0003-2593-0418"
+    },
+    {
+      "name": "Gunnar Bali",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Regensburg",
+          "ror": "01eezs655"
+        }
+      ],
+      "orcid": "0000-0003-0242-5857"
+    },
+    {
+      "name": "Sara Collins",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Regensburg",
+          "ror": "01eezs655"
+        }
+      ],
+      "orcid": "0000-0003-0979-7602"
+    },
+    {
+      "name": "Jochen Heitger",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Westfälische Wilhelms-Universität Münster",
+          "ror": "00pd74e08"
+        }
+      ],
+      "orcid": "0000-0001-5181-9145"
+    },
+    {
+      "name": "Daniel Jenkins",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Regensburg",
+          "ror": "01eezs655"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Simon Weishäupl",
+      "affiliation": [
+        {
+          "name": "Institut für Theoretische Physik, Universität Regensburg",
+          "ror": "01eezs655"
+        }
+      ],
+      "orcid": "0000-0002-1026-470X"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100024__LATTICE2022_112.pdf"
+  ]
+}

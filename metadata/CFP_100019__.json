@@ -1,0 +1,122 @@
+{
+  "doi": "10.1145/3689050.3708393",
+  "title": "Embodied Ideation, Toolkits, and Sketching",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "Movement-based design foregrounds the moving and sentient body, fostering holistic engagement with the surrounding physical, material, and sociospatial contexts. Over the years, this approach has yielded multiple methodologies, tools, and exemplars to support body-based ideation. In this studio, we explore tools that facilitate embodied thinking and the creative processes of designing with, through, and for the body. In particular, we focus on: i) embodied ideation tools, kits, and technology probes to prompt ideation; ii) sketching and other documentation techniques to materialize ephemeral embodied action during ideation. We will bring tools and techniques to engage with both aspects, and we will invite participants to bring their own, which can be physical or technological, low or high-fidelity. This hands-on studio will provide a space to collectively engage in embodied ideation and sketching; exploring, analysing, and engaging deeply with the available objects and methods. The studio will culminate in a rich set of visual material and an annotated portfolio, which will be shared with the broader community, fostering connections among designers interested in movement-based and tangible design.",
+  "keywords": [
+    "Movement-based Design",
+    "Body-based Design",
+    "Soma Design",
+    "Toolkit",
+    "Technology Probes",
+    "Embodied Sketching",
+    "Body Perception",
+    "Body Movement",
+    "Multisensory Feedback",
+    "Biofeedback",
+    "Ideation",
+    "Bodystorming",
+    "Bodystorming Basket",
+    "Ideation Props",
+    "Ideation Probes",
+    "Sketching"
+  ],
+  "license": null,
+  "copyright": "2025 Copyright held by the owner/author(s).",
+  "funding": [
+    {
+      "funder_name": "Madrid Government (Comunidad de Madrid, Spain) under the Multiannual Agreement with Universidad Carlos III de Madrid in the line of “Research Funds for Beatriz Galindo Fellowships”",
+      "grant_number": "MOVINTPLAYLAB-CM-UC3M 2021/00050/001"
+    },
+    {
+      "funder_name": "V PRICIT (Regional Programme of Research and Technological Innovation)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Research Council under the European Union Horizon 2020 research and innovation programme (project BODYinTRANSIT)",
+      "grant_number": "101002711"
+    },
+    {
+      "funder_name": "Spanish Agencia Estatal de Investigación",
+      "grant_number": "PID2019-105579RB-I00/AEI/10.13039/501100011033"
+    },
+    {
+      "funder_name": "Spanish Agencia Estatal de Investigación",
+      "grant_number": "Programa I3"
+    }
+  ],
+  "authors": [
+    {
+      "name": "José Manuel Vega-Cebrián",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering Universidad Carlos III de Madrid",
+          "ror": "03ths8210"
+        }
+      ],
+      "orcid": "0000-0002-2013-2954"
+    },
+    {
+      "name": "Andreas Lindegren",
+      "affiliation": [
+        {
+          "name": "EECS KTH Royal Institute of Technology",
+          "ror": "026vcq606"
+        }
+      ],
+      "orcid": "0009-0008-3096-4472"
+    },
+    {
+      "name": "Mafalda Gamboa",
+      "affiliation": [
+        {
+          "name": "Interaction Design, CSE Chalmers University of Technology, University of Gothenburg",
+          "ror": "040wg7k59"
+        }
+      ],
+      "orcid": "0000-0002-7777-3349"
+    },
+    {
+      "name": "Ana Tajadura-Jiménez",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering Universidad Carlos III de Madrid",
+          "ror": "03ths8210"
+        },
+        {
+          "name": "UCL Interaction Centre University College London",
+          "ror": "02jx3x895"
+        }
+      ],
+      "orcid": "0000-0003-3166-3512"
+    },
+    {
+      "name": "Ylva Fernaeus",
+      "affiliation": [
+        {
+          "name": "EECS KTH Royal Institute of Technology",
+          "ror": "026vcq606"
+        },
+        {
+          "name": "Umeå Institute of Design",
+          "ror": "05kb8h459"
+        }
+      ],
+      "orcid": "0000-0002-3972-9689"
+    },
+    {
+      "name": "Elena Márquez Segura",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science and Engineering Universidad Carlos III de Madrid",
+          "ror": "03ths8210"
+        }
+      ],
+      "orcid": "0000-0002-3124-2286"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100019__Embodied Ideation Toolkits and Sketching.pdf"
+  ]
+}

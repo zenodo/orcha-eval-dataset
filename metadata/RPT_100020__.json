@@ -1,0 +1,267 @@
+{
+  "doi": "10.23731/CYRM-2025-007",
+  "title": "The DEFT facility",
+  "subtitle": "An accelerator for very-high-energy electron FLASH radiotherapy Technical design report",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "The design of an accelerator facility capable of delivering FLASH radiotherapy to large, deep-seated tumours is presented. The facility, called DEFT (Deep Electron Flash Therapy), produces 140 MeV electrons and is capable of treating tumours located at depths of up to 25 cm. It can deliver sufficient electron intensity to treat tumours up to 20 cm in diameter in less than 0.1 s with doses of 20 to 30 Gy. The full facility, including the electron source, accelerator, and beam delivery system, is described along with extensive performance simulations.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2025",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Maria Elena Angoletta",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jeremie Bauche",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0031-3595"
+    },
+    {
+      "name": "Olivier Brunner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sergio Calatroni",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2769-8029"
+    },
+    {
+      "name": "Roberto Corsini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0934-8199"
+    },
+    {
+      "name": "Jean-Marc Cravero",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2173-4279"
+    },
+    {
+      "name": "Steffen Doebert",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8053-2466"
+    },
+    {
+      "name": "Jose Antonio Ferreira Somoza",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0060-4050"
+    },
+    {
+      "name": "Maria Carmen Giordano",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6976-8224"
+    },
+    {
+      "name": "Eduardo Granados",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6549-9303"
+    },
+    {
+      "name": "Alexej Grudiev",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9759-2572"
+    },
+    {
+      "name": "Raúl Key",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0490-5144"
+    },
+    {
+      "name": "Andrea Latina",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0256-418X"
+    },
+    {
+      "name": "Thibaut Lefevre",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2976-5811"
+    },
+    {
+      "name": "Stephane Burger",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-9851-3064"
+    },
+    {
+      "name": "Michal Krupa",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0093-2249"
+    },
+    {
+      "name": "Alexander Malyzhenkov",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-0380-9816"
+    },
+    {
+      "name": "Pablo Martinez-Reviriego",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2524-6184"
+    },
+    {
+      "name": "Carlo Rossi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9105-1406"
+    },
+    {
+      "name": "Steinar Stapnes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0254-8198"
+    },
+    {
+      "name": "Igor Syratchev",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7938-8607"
+    },
+    {
+      "name": "Ping Wang",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5297-0063"
+    },
+    {
+      "name": "Markus Widorski",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7117-7602"
+    },
+    {
+      "name": "Benjamin Woolley",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5658-1682"
+    },
+    {
+      "name": "Walter Wuensch",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7378-5345"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100020__266-281-PB.pdf"
+  ]
+}

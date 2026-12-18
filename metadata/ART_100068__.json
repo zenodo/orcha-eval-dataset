@@ -1,0 +1,76 @@
+{
+  "doi": "10.3390/app10041534",
+  "issn": [
+    {
+      "value": "2076-3417",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Applied Sciences",
+    "volume": "10",
+    "issue": "4",
+    "article_number": "1534"
+  },
+  "title": "An Overview of the Origins and Effectiveness of Commercial Fitness Equipment and Sectoral Corporate Settings: A Critical Review of Literature",
+  "publication_date": "2020-02-24",
+  "language": "English",
+  "abstract": "Research Question: Fitness equipment is a worldwide ever-growing phenomenon and its usage is nowadays popular both in human routines and academic investigations. Research Methods: This paper is a literature review aiming fitness equipment in relation to all the available findings connected to the complete product life-cycle phases. Results and Findings: Manufacturing industries, which are active realities of the sector, have not been a major concern for sport researchers within the production applicability sub-field. Past root hypotheses, the current state of the art and future guideline applications are addressed. Selected articles were categorised chronologically, by journal, by geographic area and, extensively, by content. Five thematic areas were included: (1) historical background, (2) creation stages, (3) product features, (4) innovation paths and (5) sectoral environments and marketing processes. Implications: By means of the provided findings, there is an opportunity to widen approaches to study fitness equipment that could be extended to the sector’s enterprise applications and methods of work.",
+  "keywords": [
+    "fitness equipment",
+    "fitness industry",
+    "life-cycle approach",
+    "literature review",
+    "manufacturing industries",
+    "product design",
+    "product development"
+  ],
+  "license": "Creative Commons Attribution (CC BY) license",
+  "copyright": "2020 by the authors",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Silvio Addolorato",
+      "affiliation": [
+        {
+          "name": "IGOID Research Group, University of Castilla-La Mancha",
+          "ror": "05r78ng12"
+        }
+      ],
+      "orcid": "0000-0002-0136-0716"
+    },
+    {
+      "name": "Jerónimo García-Fernández",
+      "affiliation": [
+        {
+          "name": "Physical Education and Sport Department, University of Seville",
+          "ror": "03yxnpp24"
+        }
+      ],
+      "orcid": "0000-0001-6574-9758"
+    },
+    {
+      "name": "Leonor Gallardo",
+      "affiliation": [
+        {
+          "name": "IGOID Research Group, University of Castilla-La Mancha",
+          "ror": "05r78ng12"
+        }
+      ],
+      "orcid": "0000-0002-6296-6121"
+    },
+    {
+      "name": "Jorge Fernando García Unanue",
+      "affiliation": [
+        {
+          "name": "IGOID Research Group, University of Castilla-La Mancha",
+          "ror": "05r78ng12"
+        }
+      ],
+      "orcid": "0000-0002-1741-5566"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100068__applsci-10-01534-with-cover.pdf"
+  ]
+}

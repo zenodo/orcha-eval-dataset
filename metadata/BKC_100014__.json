@@ -1,0 +1,70 @@
+{
+  "doi": null,
+  "title": "Systems and Design for Creativity",
+  "publication_date": "2022",
+  "language": "Spanish",
+  "abstract": "La creatividad ha evolucionado desde la concepción clásica del genio hasta el actual consenso de que es una habilidad humana que puede ser desarrollada. Es importante reconocer que la creatividad está presente en nuestras acciones diarias y en nuestras contribuciones al desarrollo de la humanidad. Cada uno de nosotros nace con la capacidad creativa, pero es nuestra responsabilidad desarrollarla y activarla cada día con libertad y decisión. Los descubrimientos alcanzados por la ciencia de la creatividad no dejan de ser sorprendentes; un ejemplo sería el advertir que la inestabilidad emocional, más allá de un inconveniente, representa un periodo que bien gestionado se convierte en el portal a la sensibilidad creativa y está el camino a la relación armónica entre los aspectos que definen la personalidad (Stein,1953). La creatividad es un caso especial de evolución cultural (Csikszentmihalyi M., 1996-1998). La creatividad es el máximo recurso del que disponemos no solo para evolucionar como especie, sino también para sustentar y mejorar el medio en el que existimos (Toynbee, 1964). La creatividad es útil y necesaria para el buen desarrollo de todos los aspectos relacionados con la actividad diaria, es también el poder que mantiene el progreso y la forma más elevada de evolución humana (Urban K. K., 1995). Dentro del triángulo de la creatividad: individuo, campo, y ámbito; lo que parece definitorio es la capacidad de la persona para sacar provecho a un aparente desajuste distinguido en el entorno (Gardner, 1999).",
+  "keywords": [
+    "creativity",
+    "design",
+    "systems"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Maria Celeste Sanches",
+      "affiliation": [
+        {
+          "name": "Universidad Nebrija",
+          "ror": "03tzyrt94"
+        }
+      ],
+      "orcid": "0000-0002-0533-4793"
+    },
+    {
+      "name": "Ruth Maribel León Morán",
+      "affiliation": [
+        {
+          "name": "Tecnológico de Monterrey",
+          "ror": "03ayjn504"
+        }
+      ],
+      "orcid": "0000-0001-8079-1698"
+    },
+    {
+      "name": "Roberto Iñiguez Flores",
+      "affiliation": [
+        {
+          "name": "Tecnológico de Monterrey",
+          "ror": "03ayjn504"
+        }
+      ],
+      "orcid": "0000-0003-1486-8735"
+    },
+    {
+      "name": "Bernabé Hernandis",
+      "affiliation": [
+        {
+          "name": "Universitat Politècnica de València",
+          "ror": "01460j859"
+        }
+      ],
+      "orcid": "0000-0002-5697-6382"
+    },
+    {
+      "name": "Miguel-Ángel Agustín-Fonfría",
+      "affiliation": [
+        {
+          "name": "Universitat Politècnica de València",
+          "ror": "01460j859"
+        }
+      ],
+      "orcid": "0000-0002-9803-502X"
+    }
+  ],
+  "file_paths": [
+    "files/Book_chapter/BKC_100014__Sanches et al. - 2022 - Systems and Design for Creativity.pdf"
+  ]
+}

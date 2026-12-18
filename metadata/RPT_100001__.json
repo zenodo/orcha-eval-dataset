@@ -4,6 +4,10 @@
   "publication_date": "2026-06-29",
   "language": "German",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Leyla Jael Castro",
@@ -49,7 +53,7 @@
       "name": "Oliver Koepler",
       "affiliation": [
         {
-          "name": " TIB - Leibniz Informationszentrum Technik und Naturwissenschaften",
+          "name": "TIB - Leibniz Informationszentrum Technik und Naturwissenschaften",
           "ror": "04aj4c181"
         }
       ],

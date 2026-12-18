@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Binary Neural-Networks for FPGAs",
+  "publication_date": "2025-04-11",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN openlab",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Maria Mastoreka",
+      "affiliation": [
+        {
+          "name": "Aristotle University of Thessaloniki (AUTH)",
+          "ror": "02j61yw88"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100039__Binary_Neural_Networks_for_FPGAs Mastoreka Maria, OpenLab Lightning Talks.pdf"
+  ]
+}

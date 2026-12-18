@@ -1,0 +1,63 @@
+{
+  "doi": null,
+  "title": "The optical depth including Lorentz invariance violation energy threshold shifts",
+  "publication_date": "2019-01-10",
+  "language": "English",
+  "abstract": "Lorentz invariance violation (LIV) introduced as a generic modification to particle dispersion relations can change the photon energy threshold of pair-production, which modifies the expected gamma-ray flux from astrophysical sources. In this work, we review this phenomenon and explore its consequences through the derived effects in the optical depth. Then, by looking for subluminal LIV signatures in TeV gamma-ray spectra, we present stringent limits to the LIV energy scale at leading order n=1 and 2. And finally, we present the predicted flux of GZK-photons including LIV, in the astrophysical scenario which best describes UHECR data.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": [
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2015/15897-1"
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2016/24943-0"
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2017/03680-3"
+    },
+    {
+      "funder_name": "National Laboratory for Scientific Computing (LNCC/MCTI, Brazil)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Humberto Martínez-Huerta",
+      "affiliation": [
+        {
+          "name": "Instituto de Física de São Carlos, Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0001-7714-0704"
+    },
+    {
+      "name": "Rodrigo Guedes Lang",
+      "affiliation": [
+        {
+          "name": "Instituto de Física de São Carlos, Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0003-0492-5628"
+    },
+    {
+      "name": "Vitor de Souza",
+      "affiliation": [
+        {
+          "name": "Instituto de Física de São Carlos, Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0003-0865-233X"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100012__1901.03205v1.pdf"
+  ]
+}

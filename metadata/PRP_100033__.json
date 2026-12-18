@@ -1,0 +1,73 @@
+{
+  "doi": null,
+  "title": "Large-Charge Limit of AdS Boson Stars with Mixed Boundary Conditions",
+  "publication_date": "2021-03-25",
+  "language": "English",
+  "abstract": "It was recently shown that charged AdS boson stars can reproduce the universal structure of the lowest scaling dimension in the subsector of a CFT with fixed large global U(1) charge Q. Using the model consisting of Einstein-Maxwell gravity with a negative cosmological constant, coupled to a U(1)-charged conformally massless scalar with the fourth-order self interaction, we construct a class of charged AdS boson star solutions in the large Q limit, where the scalar field obeys a mixed boundary condition, parameterized by k that interpolates between the Neumann and Dirichlet boundary conditions corresponding to k = 0 and ∞ respectively. By varying k, we numerically read off the k dependence of the leading coefficient c3/2(k) ≡ limQ→∞ M/Q3/2. We find that c3/2(k) is a monotonously increasing function which grows linearly when k is sufficiently small. When k → ∞, c3/2(k) approaches the maximal value at a decreasing rate given by k−3/2. We also obtain a close form expression that fits the numerical data for the entire range of k within 10−4 accuracy.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "NSFC (National Natural Science Foundation of China)",
+      "grant_number": "12075166"
+    },
+    {
+      "funder_name": "NSFC (National Natural Science Foundation of China)",
+      "grant_number": "11675144"
+    },
+    {
+      "funder_name": "NSFC (National Natural Science Foundation of China)",
+      "grant_number": "11875200"
+    },
+    {
+      "funder_name": "NSFC (National Natural Science Foundation of China)",
+      "grant_number": "11935009"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shi-Fa Guo",
+      "affiliation": [
+        {
+          "name": "Center for Joint Quantum Studies and Department of Physics, School of Science, Tianjin University",
+          "ror": "012tb2g32"
+        }
+      ],
+      "orcid": "0000-0002-9044-3870"
+    },
+    {
+      "name": "Hai-Shan Liu",
+      "affiliation": [
+        {
+          "name": "Center for Joint Quantum Studies and Department of Physics, School of Science, Tianjin University",
+          "ror": "012tb2g32"
+        }
+      ],
+      "orcid": "0000-0001-8688-4115"
+    },
+    {
+      "name": "Hong Lu",
+      "affiliation": [
+        {
+          "name": "Center for Joint Quantum Studies and Department of Physics, School of Science, Tianjin University",
+          "ror": "012tb2g32"
+        }
+      ],
+      "orcid": "0000-0001-7100-2466"
+    },
+    {
+      "name": "Yi Pang",
+      "affiliation": [
+        {
+          "name": "Center for Joint Quantum Studies and Department of Physics, School of Science, Tianjin University",
+          "ror": "012tb2g32"
+        }
+      ],
+      "orcid": "0000-0002-8226-3730"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100033__2101.00017v2.pdf"
+  ]
+}

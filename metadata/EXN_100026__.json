@@ -1,0 +1,56 @@
+{
+  "doi": null,
+  "title": "A study on Scintillating Fiber tracker optimisation for the LHCb upgrade",
+  "publication_date": "2017-09-22",
+  "language": "English",
+  "abstract": "New tracking stations made from scintillating fibres are designed as a part of the LHCb Upgrade to provide the tracking capabilities in the data-taking environment foreseen after Run II. Due to the higher track multiplicity and higher total integrated radiation dose, larger inefficiencies are found in the simulation compared to the current tracker. This note presents the optimisation studies and proposals which would improve the reconstruction efficiency in the three stations of the scintillating fiber tracker.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Alessio Piucci",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institute, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andrea Mogini",
+      "affiliation": [
+        {
+          "name": "LPNHE",
+          "ror": "01hg8p552"
+        }
+      ],
+      "orcid": "0009-0001-4905-7951"
+    },
+    {
+      "name": "Sevda Esen",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institute, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0003-2437-8078"
+    },
+    {
+      "name": "Thomas Nikodem",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institute, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100026__LHCb-PUB-2017-016.pdf"
+  ]
+}

@@ -4,6 +4,15 @@
   "publication_date": "2026-05-26",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Mateusz Fila",
@@ -23,7 +32,7 @@
           "ror": "04pznsd21"
         }
       ],
-      "orcid": "null"
+      "orcid": null
     },
     {
       "name": "Andrea Bocci",

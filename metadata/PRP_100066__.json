@@ -1,0 +1,177 @@
+{
+  "doi": null,
+  "title": "Localization and coherent control of 25 nuclear spins in Silicon Carbide",
+  "publication_date": "2025-12-23",
+  "language": "English",
+  "abstract": "Optically addressable spin defects are excellent candidate platform for quantum sensing and quantum network. Nuclear spins coupled to color centers naturally enable long lived quantum memories and local qubits registers. To fully leverage this potential precise characterization of the surrounding nuclear-spin environment augmented with refined DFT models is required. In this work, we report angstrom-level 3D localization of 25 nuclear spins around a single V2 center in 4H Silicon Carbide. Utilizing specially placed robust nuclear memory as a highly efficient readout ancilla for readout, we apply correlation based spectroscopy and by selecting multi-spin chains up to length four, we access and characterize extended nuclear spin cluster. Using the coupling map we reconstruct their couplings to the central electron spin and neighboring nuclei. This work paves the way towards advanced quantum register applications on Silicon Carbide platform.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Commission through the QuantERA project InQuRe",
+      "grant_number": "731473"
+    },
+    {
+      "funder_name": "European Commission through the QuantERA project InQuRe",
+      "grant_number": "101017733"
+    },
+    {
+      "funder_name": "European Union’s Horizon Europe research and innovation program through the SPINUS project",
+      "grant_number": "101135699"
+    },
+    {
+      "funder_name": "German ministry of education and research for the project InQuRe (BMBF)",
+      "grant_number": "16KIS1639K"
+    },
+    {
+      "funder_name": "European Commission for the Quantum Technology Flagship project QIA",
+      "grant_number": "101080128"
+    },
+    {
+      "funder_name": "European Commission for the Quantum Technology Flagship project QIA",
+      "grant_number": "101102140"
+    },
+    {
+      "funder_name": "German ministry of education and research for the project QR.X (BMBF)",
+      "grant_number": "16KISQ013"
+    },
+    {
+      "funder_name": "Baden-Württemberg Stiftung for the project SPOC",
+      "grant_number": "QT-6"
+    },
+    {
+      "funder_name": "project Spinning (BMBF)",
+      "grant_number": "13N16219"
+    },
+    {
+      "funder_name": "German Research Foundation (DFG)",
+      "grant_number": "GRK2642"
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "grant_number": "202005444"
+    },
+    {
+      "funder_name": "Knut and Alice Wallenberg Foundation",
+      "grant_number": "KAW 2018.0071"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pierre Kuna",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0009-0008-8206-8514"
+    },
+    {
+      "name": "Erik Hesselmeier",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-4560-1745"
+    },
+    {
+      "name": "Phillip Schillinger",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Felix Gloistein",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0009-0004-7694-9543"
+    },
+    {
+      "name": "István Takács",
+      "affiliation": [
+        {
+          "name": "Eötvös Loránd University",
+          "ror": "01jsq2704"
+        },
+        {
+          "name": "MTA–ELTE Lendület “Momentum” NewQubit Research Group, Pázmány Péter",
+          "ror": "01jsq2704"
+        }
+      ],
+      "orcid": "0009-0001-1730-7573"
+    },
+    {
+      "name": "Viktor Ivády",
+      "affiliation": [
+        {
+          "name": "Eötvös Loránd University",
+          "ror": "01jsq2704"
+        },
+        {
+          "name": "MTA–ELTE Lendület “Momentum” NewQubit Research Group, Pázmány Péter",
+          "ror": "01jsq2704"
+        }
+      ],
+      "orcid": "0000-0003-0111-5101"
+    },
+    {
+      "name": "Wolfgang Knolle",
+      "affiliation": [
+        {
+          "name": "Department of Sensoric Surfaces and Functional Interfaces, Leibniz-Institute of Surface Engineering (IOM)",
+          "ror": "04vx4mk32"
+        }
+      ],
+      "orcid": "0000-0003-4455-6898"
+    },
+    {
+      "name": "Jawad Ul Hassan",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chemistry and Biology, Linköping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0001-9537-2226"
+    },
+    {
+      "name": "Joerg Wrachtrup",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart",
+          "ror": "04vnq7t77"
+        },
+        {
+          "name": "Max Planck Institute for solid state physics",
+          "ror": "005bk2339"
+        }
+      ],
+      "orcid": "0000-0003-3328-9093"
+    },
+    {
+      "name": "Vadim Vorobyov",
+      "affiliation": [
+        {
+          "name": "3rd Institute of Physics, IQST, and Research Center SCoPE, University of Stuttgart",
+          "ror": "04vnq7t77"
+        }
+      ],
+      "orcid": "0000-0002-6784-4932"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100066__SPINUS 2512.20281v1.pdf"
+  ]
+}

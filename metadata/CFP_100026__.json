@@ -1,0 +1,211 @@
+{
+  "doi": null,
+  "title": "Recent Results from the FASTSUM Collaboration",
+  "publication_date": "2022",
+  "language": "English",
+  "abstract": "The Fastsum Collaboration has developed a comprehensive research programme in thermal QCD using 2 + 1 flavour, anisotropic ensembles. In this talk, we summarise some of our recent results including thermal hadron spectrum calculations using our “Generation 2L” ensembles which have pion masses of 239(1) MeV. These include open charm mesons and charm baryons. We also summarise our work using the Backus Gilbert approach to determining the spectral function of the NRQCD bottomonium system. Finally, we review our determination of the interquark potential in the same system, but using our “Generation 2” ensembles which have heavier pion masses of 384(4) MeV.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "STFC",
+      "grant_number": "ST/T000813/1"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea, funded by the Korean government (MEST)",
+      "grant_number": "NRF-2021R1A2C1092701"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea, funded by the Korean government (MEST)",
+      "grant_number": "NRF-2021K1A3A1A16096820"
+    },
+    {
+      "funder_name": "Swansea University Research Excellence Scholarship (SURES)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BEIS capital funding via STFC",
+      "grant_number": "ST/R00238X/1"
+    },
+    {
+      "funder_name": "BEIS capital funding via STFC",
+      "grant_number": "ST/K000373/1"
+    },
+    {
+      "funder_name": "BEIS capital funding via STFC",
+      "grant_number": "ST/R002363/1"
+    },
+    {
+      "funder_name": "STFC DiRAC Operations",
+      "grant_number": "ST/R001006/1"
+    },
+    {
+      "funder_name": "STFC DiRAC Operations",
+      "grant_number": "ST/R001014/1"
+    },
+    {
+      "funder_name": "PRACE",
+      "grant_number": "2015133079"
+    },
+    {
+      "funder_name": "PRACE",
+      "grant_number": "2018194714"
+    },
+    {
+      "funder_name": "PRACE",
+      "grant_number": "2019214714"
+    },
+    {
+      "funder_name": "PRACE",
+      "grant_number": "2020214714"
+    },
+    {
+      "funder_name": "Swansea Academy for Advanced Computing",
+      "grant_number": null
+    },
+    {
+      "funder_name": "European Regional Development Fund (ERDF) via Welsh Government",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Christopher Allton",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0003-0795-124X"
+    },
+    {
+      "name": "Gert Aarts",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        },
+        {
+          "name": "European Centre for Theoretical Studies in Nuclear Physics and Related Areas (ECT*) Fondazione Bruno Kessler",
+          "ror": "01gzye136"
+        }
+      ],
+      "orcid": "0000-0002-6038-3782"
+    },
+    {
+      "name": "Ryan Bignell",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0001-8401-1345"
+    },
+    {
+      "name": "Timothy Burns",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0002-7201-6437"
+    },
+    {
+      "name": "Sergio Chaves",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Simon Hands",
+      "affiliation": [
+        {
+          "name": "Department of Mathematical Sciences, University of Liverpool",
+          "ror": "04xs57h96"
+        }
+      ],
+      "orcid": "0000-0001-5720-7852"
+    },
+    {
+      "name": "Benjamin Jäger",
+      "affiliation": [
+        {
+          "name": "CP3-Origins & Danish IAS, Department of Mathematics and Computer Science, University of Southern Denmark",
+          "ror": "03yrrjy16"
+        }
+      ],
+      "orcid": "0000-0003-2930-609X"
+    },
+    {
+      "name": "Seyong Kim",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Sejong University",
+          "ror": "00aft1q37"
+        }
+      ],
+      "orcid": "0000-0002-2102-7398"
+    },
+    {
+      "name": "Maria Paola Lombardo",
+      "affiliation": [
+        {
+          "name": "INFN, Sezione di Firenze",
+          "ror": "02vv5y108"
+        }
+      ],
+      "orcid": "0000-0002-3524-3390"
+    },
+    {
+      "name": "Ben Page",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0001-8222-8372"
+    },
+    {
+      "name": "Sinead Ryan",
+      "affiliation": [
+        {
+          "name": "School of Mathematics, Trinity College Dublin",
+          "ror": "02tyrky19"
+        }
+      ],
+      "orcid": "0000-0003-0811-7038"
+    },
+    {
+      "name": "Jon-Ivar Skullerud",
+      "affiliation": [
+        {
+          "name": "Department of Theoretical Physics, National University of Ireland Maynooth",
+          "ror": "048nfjm95"
+        }
+      ],
+      "orcid": "0000-0002-8255-0043"
+    },
+    {
+      "name": "Thomas Spriggs",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Swansea University",
+          "ror": "053fq8t95"
+        }
+      ],
+      "orcid": "0000-0001-7513-6437"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100026__LATTICE2022_198.pdf"
+  ]
+}

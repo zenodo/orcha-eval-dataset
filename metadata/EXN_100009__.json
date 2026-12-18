@@ -1,0 +1,96 @@
+{
+  "doi": null,
+  "title": "Optimizing Demanding I/O Applications The HL-LHC ATLAS Readout Case Study (May 2026)",
+  "publication_date": "2026-07-06",
+  "language": "English",
+  "abstract": "The ATLAS detector at the High-Luminosity LHC will output 5 TB/s over 15 000 optical links. The Readout system must ingest, aggregate, and distribute these data using custom FPGA-based “FELIX” PCIe cards and the Data Handler software, hosted by the same server platform. In this work we evaluate the performance of this I/O-intensive workload and show that achieving peak throughput depends critically on CPU architecture and cache locality. We report on unexpected or counterintuitive software optimizations that significantly improved performance, and we demonstrate how tuning the Linux kernel and NIC parameters can improve the performance of TCP/IP transfers. In addition to TCP/IP, we discuss the deployment of RDMA over Converged Ethernet and identify two challenges. Finally, we highlight how container orchestration provides effective resource isolation in this demanding environment.",
+  "keywords": [
+    "ATLAS",
+    "Data Acquisition",
+    "FELIX",
+    "Readout"
+  ],
+  "license": "CC-BY-4.0 license",
+  "copyright": "2026 CERN for the benefit of the ATLAS Collaboration",
+  "funding": [
+    {
+      "funder_name": "Next Generation Triggers project",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Matias Bonaventura",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6086-6672"
+    },
+    {
+      "name": "Yoann Heitz",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0004-5171-4385"
+    },
+    {
+      "name": "Serguei Kolos",
+      "affiliation": [
+        {
+          "name": "University of California, Irvine",
+          "ror": "04gyf1771"
+        }
+      ],
+      "orcid": "0000-0001-5811-755X"
+    },
+    {
+      "name": "Carlo Alberto Gottardo",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-0348-0364"
+    },
+    {
+      "name": "Pozo Astigarraga Mikel Eukeni",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3069-3077"
+    },
+    {
+      "name": "Jonas Roemer",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Vesa Simola",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-6436-5311"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100009__ATL-DAQ-PROC-2026-008.pdf"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "doi": "10.1007/JHEP03(2026)125",
+  "issn": [
+    {
+      "value": "1029-8479",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of High Energy Physics",
+    "volume": "2026",
+    "issue": "3",
+    "article_number": "125"
+  },
+  "title": "Trigonometric continuous-variable gates and hybrid quantum simulations of the sine-Gordon model",
+  "publication_date": "2026-03-12",
+  "language": "English",
+  "abstract": "Hybrid qubit-qumode quantum computing platforms provide a natural setting for simulating interacting bosonic quantum field theories. However, existing continuous-variable gate constructions rely predominantly on polynomial functions of canonical quadratures. In this work, we introduce a complementary universality paradigm based on trigonometric continuous-variable gates, which enable a Fourier-like representation of bosonic operators and are particularly well suited for periodic and non-perturbative interactions. We present an ancilla-based framework for implementing trigonometric gates with arguments given by arbitrary Hermitian functions of qumode quadratures. The protocol yields unitary gates deterministically, and non-unitary gates through probabilistic post-selection. As a concrete application, we develop a hybrid qubit-qumode quantum simulation of the lattice sine-Gordon model. Using these gates, we prepare ground states via quantum imaginary-time evolution, simulate real-time dynamics, compute time-dependent vertex two-point correlation functions, and extract quantum kink profiles under topological boundary conditions. Our results demonstrate that trigonometric continuous-variable gates provide a physically natural framework for simulating interacting field theories on near-term hybrid quantum hardware, while establishing a parallel route to universality beyond polynomial gate constructions. We expect that the trigonometric gates introduced here to find broader applications, including quantum simulations of condensed matter systems, quantum chemistry, and biological models.",
+  "keywords": [
+    "Algorithms and Theoretical Developments",
+    "Correlation Functions",
+    "Lattice Quantum Field Theory",
+    "Nonperturbative Effects"
+  ],
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": "The Authors",
+  "funding": [
+    {
+      "funder_name": "DOE ASCR funding under the Quantum Computing Application Teams Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF award",
+      "grant_number": "DGE-2152168"
+    },
+    {
+      "funder_name": "DOE Office of Nuclear Physics, Quantum Horizons Program",
+      "grant_number": "DE-SC0023687"
+    },
+    {
+      "funder_name": "DOE, Office of Science, Office of Nuclear Physics, Early Career Program",
+      "grant_number": "DE-SC0024358"
+    },
+    {
+      "funder_name": "DOE, Office of Science, Office of Nuclear Physics, Early Career Program",
+      "grant_number": "DE-SC0025881"
+    },
+    {
+      "funder_name": "DOE, Office of Science, Office of Nuclear Physics",
+      "grant_number": "DE-FG88ER41450"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, National Quantum Information Science Research Centers, Co-design Center for Quantum Advantage (C2QA)",
+      "grant_number": "DE-SC0012704"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "1531492"
+    },
+    {
+      "funder_name": "Major Research Instrumentation award",
+      "grant_number": "2215987"
+    },
+    {
+      "funder_name": "Empire State Development’s Division of Science, Technology and Innovation (NYSTAR) program",
+      "grant_number": "C210148"
+    },
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Tommaso Rainaldi",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Stony Brook University",
+          "ror": "05qghxh33"
+        }
+      ],
+      "orcid": "0000-0002-8342-6765"
+    },
+    {
+      "name": "Victor Ale",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Tennessee",
+          "ror": "020f3ap87"
+        }
+      ],
+      "orcid": "0000-0001-8425-5550"
+    },
+    {
+      "name": "Matt Grau",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Old Dominion University, Norfolk",
+          "ror": "04zjtrb98"
+        }
+      ],
+      "orcid": "0000-0002-2684-6923"
+    },
+    {
+      "name": "Dmitri Kharzeev",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Stony Brook University",
+          "ror": "05qghxh33"
+        },
+        {
+          "name": "Energy and Photon Sciences Directorate, Condensed Matter and Materials Sciences Division, Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        }
+      ],
+      "orcid": "0000-0002-3811-6952"
+    },
+    {
+      "name": "Enrique Rico Ortega",
+      "affiliation": [
+        {
+          "name": "CERN, Theoretical Physics Department",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4414-6821"
+    },
+    {
+      "name": "Felix Ringer",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Stony Brook University",
+          "ror": "05qghxh33"
+        }
+      ],
+      "orcid": "0000-0002-5939-3510"
+    },
+    {
+      "name": "Pubasha Shome",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, Stony Brook University",
+          "ror": "05qghxh33"
+        }
+      ],
+      "orcid": "0009-0009-8870-2915"
+    },
+    {
+      "name": "George Siopsis",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Tennessee",
+          "ror": "020f3ap87"
+        }
+      ],
+      "orcid": "0000-0002-1466-2772"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100051__JHEP03(2026)125.pdf"
+  ]
+}

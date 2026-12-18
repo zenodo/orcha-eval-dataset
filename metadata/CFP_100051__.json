@@ -1,0 +1,37 @@
+{
+  "doi": "10.1051/epjconf/202532000054",
+  "issn": [
+    {
+      "value": "2100-014X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "EPJ Web of Conferences",
+    "volume": "320",
+    "article_number": "00054"
+  },
+  "title": "Dual readout with capillary tubes – status and prospects",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "This paper discusses the ongoing development and testing of dual-readout fiber-based calorimeter demonstrators. An overview of the existing prototype will be presented, along with details on the assembly and integration strategies of the High-Resolution Highly-Granular Dual-Readout Demonstrator (HiDRa). A concise yet informative summary of simulation results and a perspective on upcoming beam tests will be discussed.",
+  "keywords": null,
+  "license": "Creative Commons Attribution License 4.0",
+  "copyright": "The Authors",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Nicolo Valle",
+      "affiliation": [
+        {
+          "name": "INFN, Pavia",
+          "ror": "01st30669"
+        }
+      ],
+      "orcid": "0000-0003-4041-4788"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100051__epjconf_calor2024_00054.pdf"
+  ]
+}

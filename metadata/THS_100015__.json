@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Searches for the Supersymmetric Partner of the Top Quark",
+  "publication_date": "2018-08-24",
+  "language": "English",
+  "abstract": "Astrophysical observations suggest the existence of physics beyond the Standard Model (SM) to explain the composition and evolution of the universe. Supersymmetry (SUSY) is one of the leading theoretical frameworks addressing many of the shortcomings of the SM. In particular, supersymmetric particles can stabilize the Higgs boson mass against large radiative corrections, while the lightest supersymmetric particle provides a compelling dark matter candidate. This thesis presents a search for the direct production of top squark pairs decaying into final states with jets and missing transverse momentum using the ATLAS detector at the Large Hadron Collider. No evidence for the existence of top squarks, charginos, or neutralinos is observed in 36.1 fb⁻¹ of proton-proton collision data recorded in 2015 and 2016 at a centre-of-mass energy of √s = 13 TeV. Top squark masses up to 1 TeV are excluded at the 95% confidence level, depending on the neutralino mass. Sensitivity studies using boosted decision trees and artificial neural networks indicate that the analysis approaches the maximum achievable sensitivity with the full Run 2 dataset. The same experimental signature is also interpreted in simplified dark matter models with spin-0 mediators. Mediator masses below 50 GeV are excluded at the 95% confidence level for a 1 GeV weakly interacting massive particle (WIMP), assuming universal couplings. For scalar mediators, the results are translated into limits on the spin-independent dark matter–nucleon scattering cross section and compared with direct-detection experiments. The top squark search results are further reinterpreted as the first collider constraints on scalar dark energy models coupled to Standard Model matter. In addition, the thesis studies the performance of muon reconstruction and identification in the ATLAS detector and evaluates the performance of Monitored Drift Tube chambers under High-Luminosity LHC background conditions using 4.0 fb⁻¹ of proton-proton collision data collected in 2016 and 2017 at √s = 13 TeV.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Nicolas Maximilian Köhler",
+      "affiliation": [
+        {
+          "name": "Technical University of Munich, Department of Physics",
+          "ror": "02kkvpp62"
+        },
+        {
+          "name": "Max-Planck-Institute for Physics (Werner-Heisenberg-Institut)",
+          "ror": "0079jjr10"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100015__CERN-THESIS-2018-144.pdf"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "doi": null,
+  "title": "Using AI for Efficient Statistical Inference of Lattice Correlators Across Mass Parameters",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "Lattice QCD is notorious for its computational expense. Modern lattice simulations require large-scale computational resources to handle the large number of Dirac operator inversions used to construct correlation functions. Machine learning (ML) techniques that can increase, at the analysis level, the information inferred from the correlation functions would therefore be beneficial. We apply supervised learning to infer two-point lattice correlation functions at different target masses. Our work proposes a new method for separating data into training and bias correction subsets for efficient uncertainty estimation. We also benchmark our ML models against a simple ratio method.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "Copyright owned by the author(s)",
+  "funding": [
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science",
+      "grant_number": "DE-SC0015655"
+    },
+    {
+      "funder_name": "University of Illinois Graduate College Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Sloan Scholarship through the Alfred P. Sloan Foundation’s University Center of Exemplary Mentoring",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Octavio Vega",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Illinois Center for Advanced Studies of the Universe University of Illinois Urbana-Champaign",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0002-4360-8126"
+    },
+    {
+      "name": "Andrew Lytle",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Illinois Center for Advanced Studies of the Universe University of Illinois Urbana-Champaign",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0001-7027-8364"
+    },
+    {
+      "name": "Jiayu Shen",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Illinois Center for Advanced Studies of the Universe University of Illinois Urbana-Champaign",
+          "ror": "047426m28"
+        },
+        {
+          "name": "Global Technology Applied Research JPMorganChase",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-2949-4038"
+    },
+    {
+      "name": "Aida X. El-Khadra",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Illinois Center for Advanced Studies of the Universe University of Illinois Urbana-Champaign",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0001-9105-8213"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100030__LATTICE2024_420.pdf"
+  ]
+}

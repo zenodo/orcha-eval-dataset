@@ -1,0 +1,99 @@
+{
+  "doi": null,
+  "title": "AIE4ML: An End-to-End Framework for Compiling Neural Networks for the Next Generation of AMD AI Engines",
+  "publication_date": "2026-01-09",
+  "language": "English",
+  "abstract": "Efficient AI inference on AMD’s Versal AI Engine (AIE) is challenging due to tightly coupled VLIW execution, explicit datapaths, and local memory management. Prior work focused on first-generation AIE kernel optimizations, without tackling full neural network execution across the 2D array. In this work, we present AIE4ML, the first comprehensive framework for converting AI models automatically into optimized firmware targeting the AIE-ML generation devices, also with forward compatibility for the newer AIE-MLv2 architecture. At the single-kernel level, we attain performance close to the architectural peak. At the graph and system levels, we provide a structured parallelization method that can scale across the 2D AIE-ML fabric and exploit its dedicated memory tiles to stay entirely on-chip throughout the model execution. As a demonstration, we designed a generalized and highly efficient linear-layer implementation with intrinsic support for fused bias addition and ReLU activation. Also, as our framework necessitates the generation of multi-layer implementations, our approach systematically derives deterministic, compact, and topology-optimized placements tailored to the physical 2D grid of the device through a novel graph placement and search algorithm. Finally, the framework seamlessly accepts quantized models imported from high-level tools such as hls4ml or PyTorch while preserving bit-exactness. In layer scaling benchmarks, we achieve up to 98.6% efficiency relative to the single-kernel baseline, utilizing 296 of 304 AIE tiles (97.4%) of the device with entirely on-chip data movement. With evaluations across real-world model topologies, we demonstrate that AIE4ML delivers GPU-class throughput under microsecond latency constraints, making it a practical companion for ultra-low-latency environments such as trigger systems in particle physics experiments.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF2023-004"
+    },
+    {
+      "funder_name": "US Department of Energy (DOE)",
+      "grant_number": "DE-AC02-76SF00515"
+    },
+    {
+      "funder_name": "German Federal Ministry for Research, Technology and Space (BMFTR)",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Dimitrios Danopoulos",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9327-5983"
+    },
+    {
+      "name": "Enrico Lupi",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-0329-8075"
+    },
+    {
+      "name": "Chang Sun",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Sebastian Dittmeier",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Heidelberg University",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0002-5172-7520"
+    },
+    {
+      "name": "Michael Kagan",
+      "affiliation": [
+        {
+          "name": "SLAC National Accelerator Laboratory",
+          "ror": "05gzmn429"
+        }
+      ],
+      "orcid": "0000-0002-3386-6869"
+    },
+    {
+      "name": "Vladimir Loncar",
+      "affiliation": [
+        {
+          "name": "Institute of Physics Belgrade",
+          "ror": "02qsmb048"
+        }
+      ],
+      "orcid": "0000-0003-3651-0232"
+    },
+    {
+      "name": "Maurizio Pierini",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1939-4268"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100053__2512.15946.pdf"
+  ]
+}

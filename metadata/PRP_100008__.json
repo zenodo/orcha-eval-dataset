@@ -4,6 +4,39 @@
   "publication_date": "2025-10-14",
   "language": "English",
   "abstract": "Krylov quantum diagonalization methods have emerged as a promising use case for quantum computers. However, many existing implementations rely on controlled operations, which pose challenges to near-term quantum hardware. We introduce a novel protocol, termed Krylov Time Reversal (KTR), that circumvents these bottlenecks by leveraging time-reversal symmetry in Hamiltonian evolution. Using symmetric time dynamics, we show that it is possible to recover real-valued Krylov matrix elements, which significantly reduces the circuit depth and enhances compatibility with shallow quantum architectures. Furthermore, the protocol’s structure indirectly reduces the total evolution time, benefiting both near-term and long-term architectures. We validate our method through numerical simulations on paradigmatic Hamiltonians exhibiting time-reversal symmetry, including the transverse-field Ising model and a lattice gauge theory, demonstrating accurate spectral estimation and favorable circuit constructions.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "IKUR Strategy under the collaboration agreement between the Ikerbasque Foundation and UPV/EHU on behalf of the Department of Education of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "BasQ strategy of the Department of Science, Universities, and Innovation of the Basque Government",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MCIN/AEI/10.13039/501100011033 and “ERDF A way of making Europe”",
+      "grant_number": "PID2021-126273NBI00"
+    },
+    {
+      "funder_name": "Basque Government",
+      "grant_number": "IT1470-22"
+    },
+    {
+      "funder_name": "EU via QuantERA project T-NiSQ funded by MCIN/AEI/10.13039/501100011033 and by the European Union “NextGenerationEU”/PRTR",
+      "grant_number": "PCI2022-132984"
+    },
+    {
+      "funder_name": "Ministry of Economic Affairs and Digital Transformation of the Spanish Government through the QUANTUM ENIA project, called Quantum Spain project, and by the European Union through the Recovery, Transformation, and Resilience Plan – NextGenerationEU within the framework of the Digital Spain 2026 Agenda",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
   "authors": [
     {
       "name": "Nicola Mariella",

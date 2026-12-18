@@ -1,0 +1,74 @@
+{
+  "doi": null,
+  "title": "Report from LHC MD 6863: Amplitude Detuning Corrections from Feed-Down",
+  "publication_date": "2023-04-26",
+  "language": "English",
+  "abstract": "Report of the MD6863 performed on the 24th and 25th of June 2022 to establish new corrections for the dodecapole correctors in LHC IP1 and IP5 to mitigate feed-down effects of high-order errors to amplitude detuning. While very tight in timing, the MD was fruitful and not only yield a plethora of amplitude detuning measurement data, but also already a new correction which has been calculated online.",
+  "keywords": [
+    "LHC",
+    "MD",
+    "amplitude detuning",
+    "high-order",
+    "feed-down",
+    "dodecapole correction",
+    "nonlinear correction"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Joschua Dilly",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7864-5448"
+    },
+    {
+      "name": "Maël Le Garrec",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8146-2340"
+    },
+    {
+      "name": "Ewen Hamish Maclean",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1578-5176"
+    },
+    {
+      "name": "Leon van Riesen-Haupt",
+      "affiliation": [
+        {
+          "name": "EPFL - École Polytechnique Fédérale de Lausanne",
+          "ror": "02s376052"
+        }
+      ],
+      "orcid": "0000-0003-0941-1917"
+    },
+    {
+      "name": "Rogelio Tomas Garcia",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9857-1703"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100030__MD6863.pdf"
+  ]
+}

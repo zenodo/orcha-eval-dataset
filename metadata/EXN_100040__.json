@@ -1,0 +1,95 @@
+{
+  "doi": null,
+  "title": "ATLAS sensitivity to Wtb anomalous couplings in top quark decays",
+  "publication_date": "2007-12-14",
+  "language": "English",
+  "abstract": "We study the sensitivity of the ATLAS experiment to Wtb anomalous couplings in top pair production with semileptonic decay, pp → tt¯ → W+bW−¯b with one of the W bosons decaying leptonically and the other hadronically. Several observables are examined, including the W helicity fractions and new quantities recently introduced, such as the ratios of helicity fractions and some angular asymmetries defined in the W rest frame. The dependence on anomalous couplings of all these observables has been previously obtained. In this work we show that some of the new observables also have smaller systematic uncertainties than the helicity fractions, with a dependence on anomalous couplings similar or stronger than for helicity fractions. Consequently, their measurement can significantly improve the limits on anomalous couplings. Moreover, the most sensitive measurements can be combined. In this case, the precision achieved in the determination of Wtb anomalous couplings can be of a few percent in the semileptonic channel alone.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "MEC",
+      "grant_number": null
+    },
+    {
+      "funder_name": "MEC",
+      "grant_number": "FPA2006-05294"
+    },
+    {
+      "funder_name": "Junta de Andalucía",
+      "grant_number": "FQM 101"
+    },
+    {
+      "funder_name": "Junta de Andalucía",
+      "grant_number": "FQM 437"
+    },
+    {
+      "funder_name": "European Community’s Marie-Curie Research Training Network",
+      "grant_number": "MRTN-CT-2006-035505"
+    },
+    {
+      "funder_name": "Fundação para a Ciência e a Tecnologia",
+      "grant_number": "SFRH/BD/13936/2003"
+    },
+    {
+      "funder_name": "Fundação para a Ciência e a Tecnologia",
+      "grant_number": "SFRH/BD/18762/2004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "J. A. Aguilar–Saavedra",
+      "affiliation": [
+        {
+          "name": "Departamento de Física Teórica y del Cosmos and CAFPE, Universidad de Granada",
+          "ror": "04njjy449"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "J. Carvalho",
+      "affiliation": [
+        {
+          "name": "LIP - Departamento de Física, Universidade de Coimbra",
+          "ror": "00qsh5z35"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "N. Castro",
+      "affiliation": [
+        {
+          "name": "LIP - Departamento de Física, Universidade de Coimbra",
+          "ror": "00qsh5z35"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "A. Onofre",
+      "affiliation": [
+        {
+          "name": "LIP - Departamento de Física, Universidade de Coimbra",
+          "ror": "00qsh5z35"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "F. Veloso",
+      "affiliation": [
+        {
+          "name": "LIP - Departamento de Física, Universidade de Coimbra",
+          "ror": "00qsh5z35"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100040__sn-atlas-2007-064.pdf"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "doi": "10.1051/epjconf/202533701252",
+  "issn": [
+    {
+      "value": "2100-014X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "EPJ Web of Conferences",
+    "volume": "337",
+    "article_number": "01252"
+  },
+  "title": "The new hardware trigger processor at NA62 experiment: Status of the System and First Results",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": "The NA62 experiment is designed to study rare and ultra-rare kaon decays using a decay-in-flight technique. The Trigger and Data Acquisition (TDAQ) system of NA62 is multi-level, making it critically dependent on the performance of the inter-level network. To manage the huge amount of data produced by the detectors, three levels of triggers are employed. The first level L0TP, implemented using an FPGA device, has been in operation since the start of data taking in 2016. In order to increase the efficiency of the system and implement additional algorithms, an upgraded system (L0TP+) was developed starting in 2018. This upgrade avails itself of a high-end FPGA available on the market, offering more computing power, larger local memory and higher transmission bandwidth. We have planned tests for a new trigger algorithm that implements quadrant-based logic for the veto systems. This new approach is expected to improve the main trigger efficiency by several percent. Extensive tests were conducted using a parasitic setup that included a set of Network TAPs and a commodity server, allowing for proficient comparison of trigger decisions on an event-by-event basis. The experience gained from this parasitic mode operation can be leveraged for the next data-taking period as a development setup to implement additional features, thereby accelerating the TDAQ upgrade. After the testing period, the new system has been adopted as the online processor since 2023. Preliminary results on the efficiency of the new system will be reported. Integration with the new AI-based FPGA-RICH system, which performs online partial particle identification, will also be discussed.",
+  "keywords": null,
+  "license": "Creative Commons Attribution License 4.0",
+  "copyright": "The Authors",
+  "funding": [
+    {
+      "funder_name": "Italian PNRR MUR project",
+      "grant_number": "CUPI53C22001400006-FAIR"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Roberto Ammendola",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "INFN Roma Tor Vergata",
+          "ror": "025rrx658"
+        }
+      ],
+      "orcid": "0000-0003-4501-3289"
+    },
+    {
+      "name": "Andrea Biagioni",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5820-1209"
+    },
+    {
+      "name": "Carlotta Chiarini",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "Sapienza Università",
+          "ror": "02be6w209"
+        }
+      ],
+      "orcid": "0009-0008-1278-7708"
+    },
+    {
+      "name": "Paolo Cretaro",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        }
+      ],
+      "orcid": "0000-0002-2229-149X"
+    },
+    {
+      "name": "Ottorino Frezza",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8277-1877"
+    },
+    {
+      "name": "Francesca Lo Cicero",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-9904-2619"
+    },
+    {
+      "name": "Alessandro Lonardo",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5909-6508"
+    },
+    {
+      "name": "Michele Martinelli",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        }
+      ],
+      "orcid": "0000-0002-2585-3005"
+    },
+    {
+      "name": "Pierpaolo Perticaroli",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0005-7516-9235"
+    },
+    {
+      "name": "Roberto Piandani",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Univ. Autonoma de San Luis Potosi",
+          "ror": "000917t60"
+        }
+      ],
+      "orcid": "0000-0003-2226-8924"
+    },
+    {
+      "name": "Luca Pontisso",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7137-5254"
+    },
+    {
+      "name": "Mauro Raggi",
+      "affiliation": [
+        {
+          "name": "Sapienza Università",
+          "ror": "02be6w209"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7448-9481"
+    },
+    {
+      "name": "Cristian Rossi",
+      "affiliation": [
+        {
+          "name": "Sapienza Università",
+          "ror": "02be6w209"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Francesco Simula",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7955-1491"
+    },
+    {
+      "name": "Matteo Turisini",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        }
+      ],
+      "orcid": "0000-0002-5422-1891"
+    },
+    {
+      "name": "Piero Vicini",
+      "affiliation": [
+        {
+          "name": "INFN Roma1",
+          "ror": "005ta0471"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4379-4563"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100052__epjconf_chep2025_01252.pdf"
+  ]
+}

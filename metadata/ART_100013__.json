@@ -16,6 +16,23 @@
   "publication_date": "2026-03-02",
   "language": "English",
   "abstract": "In this study, we employ hydroforming technology to develop a 1.3 GHz one-cell Nb/Cu full-seamless cavity to reduce cost and improve performance. Superconducting radiofrequency (SRF) cavities made of pure niobium are expensive because of the material’s high cost and the complex manufacturing process, which involves electron beam welding. To overcome these challenges, extensive research has been conducted on using copper substrates coated with niobium, leveraging hydroforming to eliminate welding and seams, thereby reducing cost and simplifying production. The hydroforming process involves expanding oxygen-free copper tubes in two steps, followed by vacuum annealing to recover elongation. This method exhibited high productivity, with forming times of 51 and 78 s for the two steps. However, the process introduced surface roughness, compromising optimal rf performance. Following hydroforming, the cavities were coated with niobium via high-power impulse magnetron sputtering. This coating method ensured excellent film adhesion and can withstand high-pressure water rinsing. We conducted rf measurements of the cavities, achieving an accelerating gradient of 12 MV=m at 4.2 K. The quality factor was slightly below requirements, attributed to surface roughness from the hydroforming process. The maximum accelerating gradient reached 15.7 MV=m at 1.85 K with no field emission. We demonstrate the advantages of full-seamless cavities, including reduced manufacturing costs, high reproducibility, and the elimination of welding seams that can introduce defects. However, challenges such as surface roughness and its impact on the rf performance must still be addressed. This study makes a significant contribution to the development of cost-effective, high-performance SRF cavities for coating studies.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": "American Physical Society",
+  "funding": [
+    {
+      "funder_name": "Amada Foundation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "KEK Mechanical Engineering Center",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Innovation Center for Applied Superconducting Accelerators",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Masashi Yamanaka",
@@ -165,7 +182,7 @@
           "ror": "01ggx4157"
         }
       ],
-      "orcid": "000-0002-1183-9675"
+      "orcid": "0000-0002-1183-9675"
     },
     {
       "name": "Akira Yamamoto",

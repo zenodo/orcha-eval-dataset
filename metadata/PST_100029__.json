@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Charge-dependent curvature bias corrections using a pseudomass method",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Keira Farmer",
+      "affiliation": [
+        {
+          "name": "University of Edinburgh",
+          "ror": "01nrxwf90"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2364-2877"
+    }
+  ],
+  "file_paths": [
+    "files/Poster/PST_100029__Poster-2023-1125.pdf"
+  ]
+}

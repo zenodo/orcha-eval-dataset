@@ -1,0 +1,126 @@
+{
+  "doi": null,
+  "title": "Study of ttb¯ ¯b and ttW¯ background modelling for ttH¯ analyses",
+  "publication_date": "2022-12-15",
+  "language": "English",
+  "abstract": "This note presents Monte Carlo generator comparisons of the tt̄bb̄ and tt̄W processes at particle level. The aim is to compare the modelling of important backgrounds to tt̄H measurements in multilepton final states and in the tt̄H (H → bb̄) decay channel and the treatment of the associated theory uncertainties for a combination of the full Run-2 tt̄H results from ATLAS and CMS. As a first step, modelling and theory uncertainties as used in ATLAS and CMS are compared in the relevant analysis regions. Significant differences in the treatment of systematic uncertainties between the experiments have been observed in tt̄bb̄ and tt̄W. As a first step, ATLAS and CMS agreed on a common reference value of the inclusive tt̄W cross section, to allow direct comparisons between experiments.",
+  "keywords": null,
+  "license": "CC-BY-4.0 license",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Lars Ferencz",
+      "affiliation": [
+        {
+          "name": "DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0001-5489-1759"
+    },
+    {
+      "name": "Kirill Grevtsov",
+      "affiliation": [
+        {
+          "name": "DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0003-2704-6028"
+    },
+    {
+      "name": "Judith Katzy",
+      "affiliation": [
+        {
+          "name": "DESY",
+          "ror": "01js2sh04"
+        }
+      ],
+      "orcid": "0000-0003-3121-395X"
+    },
+    {
+      "name": "Andrea Knue",
+      "affiliation": [
+        {
+          "name": "Universitat Freiburg",
+          "ror": "022fs9h90"
+        }
+      ],
+      "orcid": "0000-0002-1559-9285"
+    },
+    {
+      "name": "Jan van der Linden",
+      "affiliation": [
+        {
+          "name": "KIT",
+          "ror": "04t3en479"
+        }
+      ],
+      "orcid": "0000-0002-7174-781X"
+    },
+    {
+      "name": "Josh McFayden",
+      "affiliation": [
+        {
+          "name": "University of Sussex",
+          "ror": "00ayhx656"
+        }
+      ],
+      "orcid": "0000-0001-9273-2564"
+    },
+    {
+      "name": "Gianna Moenig",
+      "affiliation": [
+        {
+          "name": "University of Sussex",
+          "ror": "00ayhx656"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Emanuel Pfeffer",
+      "affiliation": [
+        {
+          "name": "KIT",
+          "ror": "04t3en479"
+        }
+      ],
+      "orcid": "0009-0009-1748-974X"
+    },
+    {
+      "name": "Andrej Saibel",
+      "affiliation": [
+        {
+          "name": "Instituto de Fısica Corpuscular,Consejo Superior de Investigaciones Científicas",
+          "ror": "017xch102"
+        }
+      ],
+      "orcid": "0000-0002-9932-7622"
+    },
+    {
+      "name": "Matthias Schröder",
+      "affiliation": [
+        {
+          "name": "Universität Hamburg",
+          "ror": "00g30e956"
+        }
+      ],
+      "orcid": "0000-0001-8058-9828"
+    },
+    {
+      "name": "Joshuha Thomas-Wilsker",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "03v8tnc06"
+        }
+      ],
+      "orcid": "0000-0003-1293-4153"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100029__LHCHWG-2022-003.pdf"
+  ]
+}

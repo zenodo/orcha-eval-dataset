@@ -1,0 +1,91 @@
+{
+  "doi": null,
+  "title": "Pushing Matrix-Vector Multiplication Performance on AMD AI Engines for Low-Latency Edge Inference",
+  "publication_date": "2025",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation through the CERN Next Generation Triggers project",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Dimitrios Danopoulos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9327-5983"
+    },
+    {
+      "name": "Roope Oskari Niemi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0006-1753-1248"
+    },
+    {
+      "name": "Enrico Lupi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0007-0329-8075"
+    },
+    {
+      "name": "Anastasiia Petrovych",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0001-1741-7174"
+    },
+    {
+      "name": "Sebastian Dittmeier",
+      "affiliation": [
+        {
+          "name": "Heidelberg University",
+          "ror": "04rcqnp59"
+        }
+      ],
+      "orcid": "0000-0002-5172-7520"
+    },
+    {
+      "name": "Michael Kagan",
+      "affiliation": [
+        {
+          "name": "SLAC National Accelerator Laboratory",
+          "ror": "05gzmn429"
+        }
+      ],
+      "orcid": "0000-0002-3386-6869"
+    },
+    {
+      "name": "Vladimir Lončar",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3651-0232"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100055__fastML_2025_dimitrios_danopoulos.pdf"
+  ]
+}

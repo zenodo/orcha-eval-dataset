@@ -1,0 +1,142 @@
+{
+  "doi": null,
+  "title": "Charaterization of the first prototype IHEP-NDL LGAD sensor",
+  "publication_date": "2019-12-31",
+  "language": "English",
+  "abstract": "The timing measurement of charged particles using silicon detector is widely used in synchrotron source as X-ray detectors, in time-of-ﬂight mass spectrometer and especially in large collider experiment. To reduce the drastically event pile-up of high-luminosity large hadron collider (HL-LHC), a new concept of 4-dimension detector including timing and positon has been proposed. One of the candidates for the 4-dimension detector is a new kind of silicon detector called Low Gain Avalanche Diode (LGAD). In China, Institute of High Energy Physics (IHEP) Chinese Academic Science cooperated with Novel Device Laboratory (NDL) at Beijing Normal University have fabricated a series of LGAD sensors. The characterization of the ﬁrst prototype of IHEP-NDL sensors is presented including leakage current and sensor capacitance measurement. A test system for the time resolution of jitter term using pico-second laser and fast sampling rate oscilloscope is also setup, and the time resolution of 10 ps can be achieved with these sensors.",
+  "keywords": [
+    "Silicon detector",
+    "LGAD sensor",
+    "time resolution",
+    "pico-second laser"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "State Key Laboratory of Particle Detection and Electronics in IHEP",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Yuzhen Yang",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        }
+      ],
+      "orcid": "0000-0002-6770-8236"
+    },
+    {
+      "name": "Suyu Xiao",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        },
+        {
+          "name": "University of Chinese Academy of Sciences",
+          "ror": "05qbk4x57"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Yunyun Fan",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        }
+      ],
+      "orcid": "0000-0001-7868-3858"
+    },
+    {
+      "name": "Dejun Han",
+      "affiliation": [
+        {
+          "name": "Novel Device Laboratory, Beijing Normal University",
+          "ror": "022k4wk35"
+        }
+      ],
+      "orcid": "0000-0002-7776-2359"
+    },
+    {
+      "name": "Zhijun Liang",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        },
+        {
+          "name": "State Key Laboratory of Particle Detection and Electronics",
+          "ror": "0303gny42"
+        }
+      ],
+      "orcid": "0000-0002-5269-7378"
+    },
+    {
+      "name": "Baohua Qi",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        }
+      ],
+      "orcid": "0000-0002-4177-6812"
+    },
+    {
+      "name": "Liaoshan Shi",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        }
+      ],
+      "orcid": "0000-0001-9532-5075"
+    },
+    {
+      "name": "Yuhang Tan",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        },
+        {
+          "name": "University of Chinese Academy of Sciences",
+          "ror": "05qbk4x57"
+        }
+      ],
+      "orcid": "0009-0007-6989-1672"
+    },
+    {
+      "name": "Xingan Zhang",
+      "affiliation": [
+        {
+          "name": "Novel Device Laboratory, Beijing Normal University",
+          "ror": "022k4wk35"
+        }
+      ],
+      "orcid": "0009-0005-3757-6171"
+    },
+    {
+      "name": "Xin Shi",
+      "affiliation": [
+        {
+          "name": "Institute of High Energy Physics, Chinese Academy of Sciences",
+          "ror": "034t30j35"
+        },
+        {
+          "name": "State Key Laboratory of Particle Detection and Electronics",
+          "ror": "0303gny42"
+        }
+      ],
+      "orcid": "0000-0001-9910-9345"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100030__1912.13211v1.pdf"
+  ]
+}

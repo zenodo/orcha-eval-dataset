@@ -1,0 +1,124 @@
+{
+  "doi": "10.1007/JHEP11(2020)016",
+  "issn": [
+    {
+      "value": "1029-8479",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Journal of High Energy Physics",
+    "volume": "2020",
+    "issue": "11",
+    "article_number": "16"
+  },
+  "title": "Modular invariance in superstring theory from N=4 super-Yang-Mills",
+  "publication_date": "2020-11-06",
+  "language": "English",
+  "abstract": "We study the four-point function of the lowest-lying half-BPS operators in the N = 4 SU(N) super-Yang-Mills theory and its relation to the flat-space four-graviton amplitude in type IIB superstring theory. We work in a large-N expansion in which the complexified Yang-Mills coupling τ is fixed. In this expansion, non-perturbative instanton contributions are present, and the SL(2, Z) duality invariance of correlation functions is manifest. Our results are based on a detailed analysis of the sphere partition function of the mass-deformed SYM theory, which was previously computed using supersymmetric localization. This partition function determines a certain integrated correlator in the undeformed N = 4 SYM theory, which in turn constrains the four-point correlator at separated points. In a normalization where the two-point functions are proportional to N2 − 1 and are independent of τ and ¯τ , we find that the terms of order √ N and 1/ √ N in the large N expansion of the four-point correlator are proportional to the non-holomorphic Eisenstein series E( 3 2 , τ, τ¯) and E( 5 2 , τ, τ¯), respectively. In the flat space limit, these terms match the corresponding terms in the type IIB S-matrix arising from R4 and D4R4 contact interactions, which, for the R4 case, represents a check of AdS/CFT at finite string coupling. Furthermore, we present striking evidence that these results generalize so that, at order N 1 2 −m with integer m ≥ 0, the expansion of the integrated correlator we study is a linear sum of non-holomorphic Eisenstein series with half-integer index, which are manifestly SL(2, Z) invariant.",
+  "keywords": [
+    "1/N Expansion",
+    "AdS-CFT Correspondence",
+    "Conformal Field Theory",
+    "Scattering Amplitudes"
+  ],
+  "license": "Creative Commons Attribution License (CC-BY 4.0)",
+  "copyright": "The Authors",
+  "funding": [
+    {
+      "funder_name": "Zuckerman STEM Leadership Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "STFC",
+      "grant_number": "ST/L000385/1"
+    },
+    {
+      "funder_name": "Leverhulme Emeritus Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "PHY1820651"
+    },
+    {
+      "funder_name": "Simons Foundation",
+      "grant_number": "488653"
+    },
+    {
+      "funder_name": "US NSF",
+      "grant_number": "PHY-1620059"
+    },
+    {
+      "funder_name": "Royal Society University Research Fellowship",
+      "grant_number": "UF160350"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "PHY-1607611"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shai Chester",
+      "affiliation": [
+        {
+          "name": "Department of Particle Physics and Astrophysics, Weizmann Institute of Science",
+          "ror": "0316ej306"
+        }
+      ],
+      "orcid": "0000-0001-8803-1511"
+    },
+    {
+      "name": "Michael B. Green",
+      "affiliation": [
+        {
+          "name": "School of Physics and Astronomy, Queen Mary University of London",
+          "ror": "026zzn846"
+        },
+        {
+          "name": "DAMTP",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Silviu Pufu",
+      "affiliation": [
+        {
+          "name": "Joseph Henry Laboratories, Princeton University",
+          "ror": "00hx57361"
+        }
+      ],
+      "orcid": "0000-0001-8316-9589"
+    },
+    {
+      "name": "Yifan Wang",
+      "affiliation": [
+        {
+          "name": "Joseph Henry Laboratories, Princeton University",
+          "ror": "00hx57361"
+        },
+        {
+          "name": "Center of Mathematical Sciences and Applications and Jefferson Physical Laboratory, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": "0000-0001-9965-9777"
+    },
+    {
+      "name": "Congkao Wen",
+      "affiliation": [
+        {
+          "name": "School of Physics and Astronomy, Queen Mary University of London",
+          "ror": "026zzn846"
+        }
+      ],
+      "orcid": "0000-0002-5174-1576"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100053__JHEP11(2020)016.pdf"
+  ]
+}

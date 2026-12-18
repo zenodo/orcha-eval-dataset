@@ -1,0 +1,142 @@
+{
+  "doi": "10.1088/1757-899X/1344/1/012076",
+  "issn": [
+    {
+      "value": "1757-8981",
+      "type": "print"
+    },
+    {
+      "value": "1757-899X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IOP Conference Series: Materials Science and Engineering",
+    "volume": "1344",
+    "issue": "1",
+    "article_number": "012076"
+  },
+  "title": "LBNF/DUNE Liquid Argon Roadmap",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "Underground Research Facility (SURF) and supported by the Long-Baseline Neutrino Facility (LBNF), DUNE relies on nearly 75,000 tonnes of ultrapure liquid argon (LAr) housed in state-of-the-art cryostats. Transporting such vast quantities of LAr to its destination a mile underground in Lead, SD, is a logistical and engineering challenge. The process begins with securing large quantities of liquid argon from suppliers located far from the site, with major sources situated near Houston, TX and Chicago, IL. The receiving facility, located atop a mountain with steep, often snow-covered access roads, provides limited maneuverability for trucks and can only handle two deliveries simultaneously. The facility serves as an entry point for argon to the greater LBNF cryogenic system. It is furnished with truck unloading stations, limited buffer storage of some 280 tonnes capacity, and vaporizers. The last are crucial for converting liquid argon into gas for transfer down the Ross Shaft, eliminating the need for cryogens in the vertical pipeline. These constraints, along with other operational factors, cap the delivery rate at 70 tonnes per day. Once underground, the argon is purified and recondensed before filling the cryostats. This roadmap outlines the integrated supply chain and cryogenic systems that enable the delivery of LAr to support DUNE's groundbreaking physics research.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Matt Maciazka",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Mark Adamowski",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0009-5122-3785"
+    },
+    {
+      "name": "Johan Bremer",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5439-8953"
+    },
+    {
+      "name": "John Campbell",
+      "affiliation": [
+        {
+          "name": "Intelligas Consulting J.R. Campbell & Associates, Inc",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Michael Delaney",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Roza Doubnik",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0009-0008-8081-8705"
+    },
+    {
+      "name": "Caroline Fabre",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1074-0104"
+    },
+    {
+      "name": "David Montanari",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0000-0002-2893-5620"
+    },
+    {
+      "name": "Trevor Nichols",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": "0009-0009-4420-5415"
+    },
+    {
+      "name": "Adrien Parchet",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Ian Young",
+      "affiliation": [
+        {
+          "name": "Fermi National Accelerator Laboratory",
+          "ror": "020hgte69"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100036__Maciazka_2026_IOP_Conf._Ser.__Mater._Sci._Eng._1344_012076.pdf"
+  ]
+}

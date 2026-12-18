@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Measurement of the production cross section of jets in association with a Z boson in 8 TeV proton-proton collisions with the ATLAS detector",
+  "publication_date": "2016-12",
+  "language": "English",
+  "abstract": "This thesis presents measurements of the production cross sections of jets in association with a Z boson in proton-proton collisions at √s = 8 TeV using an integrated luminosity of 20.3 fb⁻¹ recorded by the ATLAS experiment at the Large Hadron Collider. Inclusive and differential Z/γ* (→ e⁺e⁻) + jets cross sections are measured for jets with transverse momentum pT > 30 GeV and rapidity |y| < 4.4. Z boson candidates are identified through their decay into electron pairs. To probe the modelling of Z/γ* + jets production by Monte Carlo generators in regions of high transverse momentum relevant for Higgs boson studies and searches for new physics, events with either pT(Z) > 300 GeV or leading-jet pT > 300 GeV are investigated. Four observables sensitive to the event topology are measured for both the standard event selection and the high-pT regions. The results are unfolded to particle level and compared with matrix-element calculations from the Alpgen+Pythia and Sherpa Monte Carlo generators interfaced with parton showers. The measurements show that Sherpa provides a significantly better description of Z/γ* + jets production in high-pT regions of phase space than Alpgen+Pythia.",
+  "keywords": null,
+  "license": null,
+  "copyright": "Rodger Mantifel, 2016",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Rodger Mantifel",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "ror": "01pxwe438"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100010__2016_Mantifel_PhD_Atlas_Z.pdf"
+  ]
+}

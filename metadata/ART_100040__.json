@@ -1,0 +1,163 @@
+{
+  "doi": "10.1016/j.omx.2021.100103",
+  "issn": [
+    {
+      "value": "2590-1478",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Optical Materials: X",
+    "volume": "12",
+    "article_number": "100103"
+  },
+  "title": "(INVITED) Ultraviolet cross-luminescence in ternary chlorides of alkali and alkaline-earth metals",
+  "publication_date": "2021-10-09",
+  "language": "English",
+  "abstract": "After the discovery of a cross-luminescence (CL) in BaF2 in 1982, a large number of CL scintillators were investigated. However, no CL scintillator superior to BaF2 has been discovered, and the research of CL scintillators has subsided. Recent technological development in medical imaging and high-energy physics created a new demand for ultra-fast scintillators further supported by the development of UV-sensitive semiconductor photodetectors. As a consequence, renewed interest in CL scintillators appeared. To satisfy the requirements of fast timing applications high photo-detection efficiency, e. i. a good spectral match between the scintillator and photodetector must be achieved. Cesium-based ternary chlorides could provide a red-shift (~1.5 eV) of CL towards the sensitive region of the photodetector (PMT or SiPM) while keeping light output and timing characteristics comparable to BaF2.",
+  "keywords": [
+    "Cross-luminescence",
+    "Auger-free luminescence",
+    "Core-valence luminescence",
+    "Alkaline-earth halides",
+    "Crystal growth",
+    "Vertical Bridgman method"
+  ],
+  "license": "CC BY-NC-ND license",
+  "copyright": "2021 The Authors",
+  "funding": [
+    {
+      "funder_name": "Crystal Clear Collaboration",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Operational Programme Research, Development and Education financed by European Structural and Investment Funds",
+      "grant_number": "SOLID21 CZ.02.1.01/0.0/0.0/16_019/0000760"
+    },
+    {
+      "funder_name": "Czech Ministry of Education, Youth and Sports",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Vojtěch Vaněček",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        },
+        {
+          "name": "FNSPE, Czech Technical University in Prague",
+          "ror": "03kqpb082"
+        }
+      ],
+      "orcid": "0000-0001-9730-9570"
+    },
+    {
+      "name": "Juraj Páterek",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        },
+        {
+          "name": "FNSPE, Czech Technical University in Prague",
+          "ror": "03kqpb082"
+        }
+      ],
+      "orcid": "0000-0003-4914-9351"
+    },
+    {
+      "name": "Robert Král",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        }
+      ],
+      "orcid": "0000-0002-4519-6030"
+    },
+    {
+      "name": "Romana Kučerková",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        }
+      ],
+      "orcid": "0000-0001-9441-0681"
+    },
+    {
+      "name": "Vladimir Babin",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        }
+      ],
+      "orcid": "0000-0003-3072-2242"
+    },
+    {
+      "name": "Jan Rohlicek",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        }
+      ],
+      "orcid": "0000-0001-6913-2667"
+    },
+    {
+      "name": "Roberto Calà",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "University of Milano-Bicocca",
+          "ror": "01ynf4891"
+        }
+      ],
+      "orcid": "0000-0001-5254-311X"
+    },
+    {
+      "name": "Nicolaus Kratochwil",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "University of Vienna",
+          "ror": "03prydq77"
+        }
+      ],
+      "orcid": "0000-0001-5297-1878"
+    },
+    {
+      "name": "Etiennette Auffray",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8540-1097"
+    },
+    {
+      "name": "Martin Nikl",
+      "affiliation": [
+        {
+          "name": "FZU, Institute of Physics of the Czech Academy of Sciences",
+          "ror": "02yhj4v17"
+        }
+      ],
+      "orcid": "0000-0002-2378-208X"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100040__1-s2.0-S2590147821000322-main.pdf"
+  ]
+}

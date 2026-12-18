@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "GEOMETRY FROM DONALDSON-THOMAS INVARIANTS",
+  "publication_date": "2020-07-08",
+  "language": "English",
+  "abstract": "We introduce geometric structures on the space of stability conditions of a three-dimensional Calabi-Yau category which encode the Donaldson-Thomas invariants of the category. We explain in detail a close analogy between these structures, which we call Joyce structures, and Frobenius structures. In the second half of the paper we give explicit calculations of Joyce structures in three interesting classes of examples.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Tom Bridgeland",
+      "affiliation": [
+        {
+          "name": "University of Sheffield",
+          "ror": "05krs5044"
+        }
+      ],
+      "orcid": "0000-0001-5120-006X"
+    }
+  ],
+  "file_paths": [
+    "files/Book_chapter/BKC_100011__1912.06504v2.pdf"
+  ]
+}

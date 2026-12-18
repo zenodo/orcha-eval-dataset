@@ -1,0 +1,149 @@
+{
+  "doi": null,
+  "title": "Towards 6G: Architectural Innovations and Challenges in the ORIGAMI Framework",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "As research in mobile networks is already transitioning from 5G to 6G, we identify a set of fundamental barriers in the current 5G architecture that limit efficient and global operations. We propose innovative architectural solutions that can remove such barriers and lay the foundation for 6G systems. Specifically, we introduce three novel architectural components: the Global Service-Based Architecture (GSBA), the Compute Continuum Layer (CCL), and the Zero-Trust Layer (ZTL). These components collectively aim to enhance network efficiency, security, and scalability, addressing the dynamic and demanding needs of future mobile networks. Furthermore, we discuss the integration of Network Intelligence (NI) that exploits the aforementioned architectural innovations to ensure global operations and services. Ultimately, our proposed vision entails a more adaptive, secure, and intelligent network architecture, setting the groundwork for the next generation of mobile networks.",
+  "keywords": [
+    "6G",
+    "mobile network architectures",
+    "network intelligence",
+    "global mobile services",
+    "compute continuum"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Smart Networks and Services Joint Undertaking (SNS JU) under the European Union’s Horizon Europe research and innovation programme",
+      "grant_number": "101139270"
+    },
+    {
+      "funder_name": "MCIU/AEI/10.13039/501100011033 and the European Union “NextGenerationEU”/PRTR",
+      "grant_number": "JDC2022-050266-I"
+    },
+    {
+      "funder_name": "Regional Government of Madrid and the EU “NextGenerationEU”/PRTR",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Livia Elena Chatzieleftheriou",
+      "affiliation": [
+        {
+          "name": "IMDEA Networks Institute",
+          "ror": "04mm9fg30"
+        }
+      ],
+      "orcid": "0000-0002-8786-2337"
+    },
+    {
+      "name": "Marco Gramaglia",
+      "affiliation": [
+        {
+          "name": "Universidad Carlos III de Madrid (UC3M)",
+          "ror": "03ths8210"
+        }
+      ],
+      "orcid": "0000-0001-9494-1853"
+    },
+    {
+      "name": "Andres Garcia-Saavedra",
+      "affiliation": [
+        {
+          "name": "NEC Laboratories Europe GmbH",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-2005-2222"
+    },
+    {
+      "name": "Steffen Gebert",
+      "affiliation": [
+        {
+          "name": "EMnify GmbH",
+          "ror": null
+        }
+      ],
+      "orcid": "0009-0008-5376-0288"
+    },
+    {
+      "name": "Gines Garcia Aviles",
+      "affiliation": [
+        {
+          "name": "i2CAT Foundation",
+          "ror": "02rkks755"
+        }
+      ],
+      "orcid": "0000-0001-6987-3350"
+    },
+    {
+      "name": "Stefan Geissler",
+      "affiliation": [
+        {
+          "name": "University of Wurzburg",
+          "ror": "00fbnyb24"
+        }
+      ],
+      "orcid": "0000-0002-1783-8454"
+    },
+    {
+      "name": "Marco Fiore",
+      "affiliation": [
+        {
+          "name": "IMDEA Networks Institute",
+          "ror": "04mm9fg30"
+        }
+      ],
+      "orcid": "0000-0002-0772-9967"
+    },
+    {
+      "name": "Paul Patras",
+      "affiliation": [
+        {
+          "name": "Net AI Tech Ltd",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-1037-0158"
+    },
+    {
+      "name": "Andra Lutu",
+      "affiliation": [
+        {
+          "name": "Telefonica Research",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0001-7361-1257"
+    },
+    {
+      "name": "Dimitris Tsolkas",
+      "affiliation": [
+        {
+          "name": "National and Kapodistrian University of Athens",
+          "ror": "04gnjpq42"
+        },
+        {
+          "name": "Fogus Innovations and services P.C",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-0301-3950"
+    },
+    {
+      "name": "Arifur Rahman",
+      "affiliation": [
+        {
+          "name": "IS-Wireless, Poland",
+          "ror": "012k7ag19"
+        }
+      ],
+      "orcid": "0009-0001-2452-3880"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100050__Towards_6G_Architectural_Innovations_and_Challenges_in_the_ORIGAMI_Framework.pdf"
+  ]
+}

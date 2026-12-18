@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Fluid Dispensing on 2S Modules in the CMS Phase2 Upgrade",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "The upcoming High-Luminosity phase of the Large Hadron Collider (HL-LHC) presents unprecedented challenges for the CMS experiment, necessitating significant detector upgrades. A critical component of this effort is the Phase-2 Tracker Upgrade, which includes the deployment of 2S silicon strip detector modules for precise charged particle tracking. The mechanical stability and electrical performance of these modules rely on highly controlled adhesive applications during assembly. This thesis focuses on the optimization of fluid dispensing processes for 2S module construction. A detailed analysis of existing dispensing methods reveals limitations in precision and reproducibility, particularly in Kapton strip gluing and wire bond encapsulation. To address these challenges, extensive hardware evaluations were conducted, leading to refinements in cartridge selection, tip geometries, and dispensing parameters. Additionally, a custom dispensing device was designed, constructed, and integrated into the assembly workflow to improve accuracy and reliability. Experimental validation demonstrated substantial improvements in dispensing consistency, reducing adhesive mass variations and enhancing process efficiency. These findings contribute to the refinement of module production techniques, ensuring the high-quality assembly of tracking detectors essential for the success of the CMS Phase-2 Upgrade.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Lennart Wilde",
+      "affiliation": [
+        {
+          "name": "Faculty of Mathematics, Computer Science and Physics, Physics Institute III B, RWTH Aachen University",
+          "ror": "04xfq0f34"
+        }
+      ],
+      "orcid": "0009-0000-5948-1361"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100035__Wilde_Lennart_Master_Thesis.pdf"
+  ]
+}

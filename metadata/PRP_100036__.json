@@ -1,0 +1,46 @@
+{
+  "doi": null,
+  "title": "Islands in Linear Dilaton Black Holes",
+  "publication_date": "2021-03-28",
+  "language": "English",
+  "abstract": "We derive a novel four-dimensional black hole with planar horizon that asymptotes to the linear dilaton background. The usual growth of its entanglement entropy before Page’s time is established. After that, emergent islands modify to a large extent the entropy, which becomes finite and is saturated by its Bekenstein-Hawking value in accordance with the finiteness of the von Neumann entropy of eternal black holes. We demonstrate that viewed from the string frame, our solution is the two-dimensional Witten black hole with two additional free bosons. We generalize our findings by considering a general class of linear dilaton black hole solutions at a generic point along the σ-model renormalization group (RG) equations. For those, we observe that the entanglement entropy is “running” i.e. it is changing along the RG flow with respect to the two-dimensional worldsheet length scale. At any fixed moment before Page’s time the aforementioned entropy increases towards the infrared (IR) domain, whereas the presence of islands leads the running entropy to decrease towards the IR at later times. Finally, we present a four-dimensional charged black hole that asymptotes to the linear dilaton background as well. We compute the associated entanglement entropy for the extremal case and we find that an island is needed in order for it to follow the Page curve.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Georgios Karananas",
+      "affiliation": [
+        {
+          "name": "Arnold Sommerfeld Center Ludwig-Maximilians-Universitat Munchen",
+          "ror": "05591te55"
+        }
+      ],
+      "orcid": "0000-0001-7762-3159"
+    },
+    {
+      "name": "Alexandros Kehagias",
+      "affiliation": [
+        {
+          "name": "Physics Division National Technical University of Athens",
+          "ror": "03cx6bg69"
+        }
+      ],
+      "orcid": "0000-0001-6080-6215"
+    },
+    {
+      "name": "John Taskas",
+      "affiliation": [
+        {
+          "name": "Physics Division National Technical University of Athens",
+          "ror": "03cx6bg69"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100036__2101.00024v2.pdf"
+  ]
+}

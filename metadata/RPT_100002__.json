@@ -1,23 +1,17 @@
 {
   "doi": "10.5281/zenodo.18873034",
-  "titles": [
-    {
-      "spanish_title": "JÓVENES Y VIOLENCIAS"
-    },
-    {
-      "basque_title": "GAZTEAK ETA BORTIZKERIAK"
-    }
-  ],
+  "title": "JÓVENES Y VIOLENCIAS",
+  "title_basque": "GAZTEAK ETA BORTIZKERIAK",
   "publication_date": "2018-03",
-  "languages": [
-    {
-      "first_language": "Spanish"
-    },
-    {
-      "second_language": "Basque"
-    }
+  "language": [
+    "Spanish",
+    "Basque"
   ],
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Rubén Lasheras",

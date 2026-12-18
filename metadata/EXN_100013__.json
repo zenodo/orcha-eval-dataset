@@ -1,0 +1,74 @@
+{
+  "doi": null,
+  "title": "Availability Targets Scaled According to Assurance Complexity in the FCC-ee",
+  "publication_date": "2023-11",
+  "language": "English",
+  "abstract": "The Future Circular Collider (FCC) is the leading proposal for the next generation of energy-frontier particle accelerators. Its first stage, the FCC-ee, schedules 185 days to physics each year, of which 80% must be spent at nominal parameters if integrated luminosity goals are to be reached. For comparison, the Large Hadron Collider (LHC) was available for 77% of the physics production in Run 2, 2016-2018. The additional challenges in maintaining the FCC-ee, like its size, complexity, and ambitious technical objectives, make availability a significant risk to its physics deliverables. This paper presents a heuristic methodology to break down the global 80% availability requirement into the FCC-ee's main constituent systems. This quantifies availability targets that scale with the complexity (or “difficulty”) of assuring availability. The contributions are threefold: First, this provides a benchmark against which to assess the severity of the FCC-ee availability challenge and the risk to availability from each system. Second, the presented methodology provides a platform to translate changes in one system's availability to that of the FCC-ee overall, which is applicable in numerous future studies. Third, the methodology is generally applicable to any future machine for which concrete and detailed designs are unavailable and may be re-utilized in numerous engineering applications.",
+  "keywords": [
+    "Future Circular Collider",
+    "FCC",
+    "FCC-ee",
+    "Complexity",
+    "Reliability",
+    "Availability",
+    "Targets by System"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "John W. Heron",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2956-1683"
+    },
+    {
+      "name": "Lukas Felsberger",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8383-8770"
+    },
+    {
+      "name": "Daniel Wollmann",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8584-1567"
+    },
+    {
+      "name": "Jan Uythoven",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-4578-8408"
+    },
+    {
+      "name": "Felix Rodriguez-Mateos",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100013__CERN-ACC-NOTE-2023-0020.pdf"
+  ]
+}

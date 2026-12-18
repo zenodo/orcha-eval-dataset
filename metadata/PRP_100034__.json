@@ -1,0 +1,63 @@
+{
+  "doi": null,
+  "title": "BMS algebra from residual gauge invariance in light-cone gravity",
+  "publication_date": "2021-11-09",
+  "language": "English",
+  "abstract": "We analyze the residual gauge freedom in gravity, in four dimensions, in the light-cone gauge, in a formulation where unphysical fields are integrated out. By checking the invariance of the light-cone Hamiltonian, we obtain a set of residual gauge transformations, which satisfy the BMS algebra realized on the two physical fields in the theory. Hence, the BMS algebra appears as a consequence of residual gauge invariance in the bulk and not just at the asymptotic boundary. We highlight the key features of the light-cone BMS algebra and discuss its connection with the quadratic form structure of the Hamiltonian.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "ERC Advanced Grant “High-Spin-Grav”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "FNRS-Belgium",
+      "grant_number": "FRFC PDRT.1025.14"
+    },
+    {
+      "funder_name": "FNRS-Belgium",
+      "grant_number": "IISN 4.4503.15"
+    },
+    {
+      "funder_name": "Solvay Family",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Sudarshan Ananth",
+      "affiliation": [
+        {
+          "name": "Indian Institute of Science Education and Research",
+          "ror": "028qa3n13"
+        }
+      ],
+      "orcid": "0000-0001-9687-8392"
+    },
+    {
+      "name": "Lars Brink",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chalmers University of Technology",
+          "ror": "040wg7k59"
+        }
+      ],
+      "orcid": "0000-0002-8703-2034"
+    },
+    {
+      "name": "Sucheta Majumdar",
+      "affiliation": [
+        {
+          "name": "Université Libre de Bruxelles and International Solvay Institutes",
+          "ror": "01r9htc13"
+        }
+      ],
+      "orcid": "0000-0002-0323-0691"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100034__2101.00019v2.pdf"
+  ]
+}

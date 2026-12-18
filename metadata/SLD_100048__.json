@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Novel Ideas for Next-Generation Triggers (NGT) and DAQ at the HL-LHC",
+  "publication_date": "2025-05-01",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Eric & Wendy Schmidt Fund for Strategic Innovation",
+      "grant_number": "SIF-2023-004"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Mateusz Zarucki",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-1510-5772"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100048__NGT-Corfu2025-FA_01.05.2025_Zarucki.pdf"
+  ]
+}

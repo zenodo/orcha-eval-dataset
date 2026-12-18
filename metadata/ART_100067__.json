@@ -1,0 +1,101 @@
+{
+  "doi": "10.1103/PhysRevX.10.021033",
+  "issn": [
+    {
+      "value": "2160-3308",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review X",
+    "volume": "10",
+    "issue": "2",
+    "article_number": "021033"
+  },
+  "title": "Deconfined Critical Point in a Doped Random Quantum Heisenberg Magnet",
+  "publication_date": "2020-05-12",
+  "language": "English",
+  "abstract": "We describe the phase diagram of electrons on a fully connected lattice with random hopping, subject to a random Heisenberg spin exchange interaction between any pair of sites and a constraint of no double occupancy. A perturbative renormalization group analysis yields a critical point with fractionalized excitations at a nonzero critical value pc of the hole doping p away from the half-filled insulator. We compute the renormalization group to two loops, but some exponents are obtained to all loop order. We argue that the critical point pc is flanked by confining phases: a disordered Fermi liquid with carrier density 1 þ p for p>pc and a metallic spin glass with carrier density p for p>c. Additional evidence for the critical behavior is obtained from a large-M analysis of a model which extends the SU(2) spin symmetry to SUðMÞ. We discuss the relationship of the vicinity of this deconfined quantum critical point to key aspects of cuprate phenomenology.",
+  "keywords": [
+    "Condensed Matter Physics"
+  ],
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "DMR-1664842"
+    },
+    {
+      "funder_name": "U.S. Department of Energy",
+      "grant_number": "DE-SC0019030"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Darshan G. Joshi",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": "0000-0001-6754-6591"
+    },
+    {
+      "name": "Chenyuan Li",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": "0000-0001-8566-1462"
+    },
+    {
+      "name": "Grigory Tarnopolsky",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": "0000-0002-4324-8669"
+    },
+    {
+      "name": "Antoine Georges",
+      "affiliation": [
+        {
+          "name": "Center for Computational Quantum Physics, Flatiron Institute",
+          "ror": "00sekdz59"
+        },
+        {
+          "name": "Collège de France",
+          "ror": "04ex24z53"
+        },
+        {
+          "name": "CPHT, CNRS, École Polytechnique",
+          "ror": "05hy3tk52"
+        },
+        {
+          "name": "DQMP, Universite de Geneve",
+          "ror": "01swzsf04"
+        }
+      ],
+      "orcid": "0000-0001-9479-9682"
+    },
+    {
+      "name": "Subir Sachdev",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Harvard University",
+          "ror": "03vek6s52"
+        }
+      ],
+      "orcid": "0000-0002-2432-7070"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100067__PhysRevX.10.021033.pdf"
+  ]
+}

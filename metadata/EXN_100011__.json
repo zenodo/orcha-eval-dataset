@@ -1,0 +1,30 @@
+{
+  "doi": null,
+  "title": "Searches for strong production of supersymmetric particles at ATLAS",
+  "publication_date": "2026-07-07",
+  "language": "English",
+  "abstract": "Supersymmetry (SUSY) provides elegant solutions to several problems in the Standard Model, and searches for SUSY particles are an important component of the LHC physics program. Naturalness arguments favour supersymmetric partners of the gluons and third-generation quarks with masses light enough to be produced at the LHC. This talk will present the latest results of searches conducted by the ATLAS experiment which target gluino and squark production, including stop and sbottom, in a variety of decay modes within RPC SUSY.",
+  "keywords": null,
+  "license": "CC-BY-4.0 license",
+  "copyright": "2026 CERN for the benefit of the ATLAS Collaboration",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Francesco Giuseppe Gravili",
+      "affiliation": [
+        {
+          "name": "INFN Unit of Lecce",
+          "ror": "00qrf6g60"
+        },
+        {
+          "name": "University of Salento, Department of Mathematics and Physics",
+          "ror": "03fc1k060"
+        }
+      ],
+      "orcid": "0000-0003-2422-5960"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100011__ATL-PHYS-PROC-2026-032.pdf"
+  ]
+}

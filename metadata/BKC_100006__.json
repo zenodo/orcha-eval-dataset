@@ -4,6 +4,10 @@
   "publication_date": null,
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "J. Fernando Galindo",
@@ -27,6 +31,6 @@
     }
   ],
   "file_paths": [
-    "files/Book_chapter/BKC_100006__Capítulo 12.pdf"
+    "files/Book_chapter/BKC_100006__Capítulo 12.pdf"
   ]
 }

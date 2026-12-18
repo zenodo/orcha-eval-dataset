@@ -1,0 +1,47 @@
+{
+  "doi": null,
+  "title": "ISOLDE summer student report Commissioning of the MULTIPAC detectors",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "The MULTIPAC project, located at the ISOLDE experimental hall at CERN, aims to revolutionize the measurement of magnetic properties in materials. Most of today’s technology relies on magnetic components. To create more efficient components, better magnetic materials must be discovered and studied. To achieve this, the MULTIPAC project has developed a unique construction capable of performing vibrating sample magnetometry (VSM) and perturbed angular correlation spectroscopy (PAC). The combination of these two methods will allow the investigation of local and macroscopic magnetic properties in materials. The VSM aspect of the MULTIPAC project is already operational, while the PAC spectroscopy is currently in the construction phase. For this purpose, the detectors have been built and tested.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Summer Student Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Federal Ministry of Education and Research (BMBF)",
+      "grant_number": "05K16PGA"
+    },
+    {
+      "funder_name": "Federal Ministry of Education and Research (BMBF)",
+      "grant_number": "05K22PGA"
+    },
+    {
+      "funder_name": "Federal Ministry of Education and Research (BMBF)",
+      "grant_number": "05K22PGB"
+    },
+    {
+      "funder_name": "European Union’s Horizon Europe Framework research and innovation programme",
+      "grant_number": "101057511"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Björn Dörschel",
+      "affiliation": [
+        {
+          "name": "University of Duisburg-Essen",
+          "ror": "04mz5ra38"
+        }
+      ],
+      "orcid": "0009-0007-7181-8992"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100027__ISOLDE summer student report Comissioning of the MULTIPAC detectors.pdf"
+  ]
+}

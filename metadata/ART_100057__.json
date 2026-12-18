@@ -1,0 +1,107 @@
+{
+  "doi": "10.1103/PhysRevD.101.075020",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "101",
+    "issue": "7",
+    "article_number": "075020"
+  },
+  "title": "Effects of heavy Majorana neutrinos on lepton flavor violating processes",
+  "publication_date": "2020-04-10",
+  "language": "English",
+  "abstract": "The observation of lepton flavor violating processes at colliders could be a clear signal of a nonminimal neutrino sector. We define a 5-parameter model with a pair of TeV fermion singlets and arbitrary mixings with the three active neutrino flavors. Then we analyze several flavor violating transitions (l → l0 γ, l0 l00l¯000, or μ − e conversions in nuclei) and Z → ll¯ 0 decays induced by the presence of heavy neutrinos. In particular, we calculate all the one-loop contributions to these processes and present their analytic expressions. We focus on the genuine effects of the heavy Majorana masses, comparing the results in that case with the ones obtained when the two heavy neutrinos define a Dirac field. Finally, we use our results to update the bounds on the heavy-light mixings in the neutrino sector.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Spanish Ministry of Science, Innovation and Universities",
+      "grant_number": "FPA2016-78220-C3-1,2,3-P"
+    },
+    {
+      "funder_name": "Junta de Andalucía",
+      "grant_number": "FQM 101"
+    },
+    {
+      "funder_name": "Junta de Andalucía",
+      "grant_number": "SOMM17/6104/UGR"
+    },
+    {
+      "funder_name": "Conacyt",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Conacyt",
+      "grant_number": "250628"
+    },
+    {
+      "funder_name": "Fondo SEP-Cinvestav",
+      "grant_number": "142"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Gerardo Hernández-Tomé",
+      "affiliation": [
+        {
+          "name": "CAFPE and Departamento de Física Teórica y del Cosmos, Universidad de Granada",
+          "ror": "04njjy449"
+        }
+      ],
+      "orcid": "0000-0003-0193-3489"
+    },
+    {
+      "name": "José Ignacio Illana Calero",
+      "affiliation": [
+        {
+          "name": "CAFPE and Departamento de Física Teórica y del Cosmos, Universidad de Granada",
+          "ror": "04njjy449"
+        }
+      ],
+      "orcid": "0000-0003-0622-311X"
+    },
+    {
+      "name": "Manuel Masip",
+      "affiliation": [
+        {
+          "name": "CAFPE and Departamento de Física Teórica y del Cosmos, Universidad de Granada",
+          "ror": "04njjy449"
+        }
+      ],
+      "orcid": "0000-0002-7750-2514"
+    },
+    {
+      "name": "Gabriel Lopez Castro",
+      "affiliation": [
+        {
+          "name": "Departamento de Física, Centro de Investigación y de Estudios Avanzados del Instituto Politecnico Nacional",
+          "ror": "009eqmr18"
+        }
+      ],
+      "orcid": "0000-0003-3497-4586"
+    },
+    {
+      "name": "Pablo Roig",
+      "affiliation": [
+        {
+          "name": "Departamento de Física, Centro de Investigación y de Estudios Avanzados del Instituto Politecnico Nacional",
+          "ror": "009eqmr18"
+        }
+      ],
+      "orcid": "0000-0002-6612-7157"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100057__PhysRevD.101.075020.pdf"
+  ]
+}

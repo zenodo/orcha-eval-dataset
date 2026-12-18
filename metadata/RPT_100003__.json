@@ -4,6 +4,10 @@
   "publication_date": "2026-06-30",
   "language": "Spanish",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
   "authors": [
     {
       "name": "Sofía Pérez-Calahorra",
@@ -17,6 +21,6 @@
     }
   ],
   "file_paths": [
-    "files/Reports/RPT_100003__Análogos de GLP-1 y fin de la ecónomia del deseo.pdf"
+    "files/Reports/RPT_100003__Análogos de GLP-1 y fin de la ecónomia del deseo.pdf"
   ]
 }

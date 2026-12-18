@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Search for top-antitop quark resonances with the ATLAS detector at the Large Hadron Collider",
+  "publication_date": "2014-03",
+  "language": "English",
+  "abstract": "The intriguing nature of the top quark, by far the heaviest particle in the Standard Model, has motivated the development of many theoretical extensions that predict the existence of new massive particles decaying into top-antitop quark pairs. The production of these hypothetical particles in proton-proton collisions at the Large Hadron Collider would appear as a resonance in the otherwise smooth invariant mass distribution of top-antitop quark pairs. This thesis presents a search for such a heavy resonance in the semileptonic final state using 4.6 fb⁻¹ of proton-proton collision data collected at a centre-of-mass energy of √s = 7 TeV. Novel techniques specifically designed to identify the decay products of highly energetic top quarks are developed and employed. No evidence for resonant top-antitop production is observed. Consequently, 95% credibility level upper limits are set on the production cross section times branching ratio for two benchmark models: a leptophobic Z′ boson from the Topcolor model and a Kaluza-Klein gluon from the Randall-Sundrum model. The Z′ boson is excluded in the mass range 0.8–1.65 TeV, while the Kaluza-Klein gluon is excluded in the mass range 0.8–1.88 TeV. These constraints are more stringent than previous results from other experiments, owing to the high collision energy of the LHC and the dedicated high-energy top-quark identification techniques developed in this work.",
+  "keywords": null,
+  "license": null,
+  "copyright": "Bertrand Chapleau 2014",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Bertrand Chapleau",
+      "affiliation": [
+        {
+          "name": "McGill University",
+          "ror": "01pxwe438"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100009__2014_Chapleau_PhD_Atlas_Top.pdf"
+  ]
+}

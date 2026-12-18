@@ -1,9 +1,18 @@
 {
   "doi": null,
   "title": "COLLIDE-2V 750 Million Dual-View LHC Event Dataset for Low-Latency ML",
-  "publication_date": "null",
+  "publication_date": null,
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Eric A. Moreno",

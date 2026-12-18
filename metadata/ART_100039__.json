@@ -1,0 +1,206 @@
+{
+  "doi": "10.1016/j.mbplus.2020.100053",
+  "issn": [
+    {
+      "value": "2590-0285",
+      "type": "print"
+    }
+  ],
+  "journal": {
+    "title": "Matrix Biology Plus",
+    "volume": "9",
+    "article_number": "100053"
+  },
+  "title": "A glycine substitution in the collagenous domain of Col4a3 in mice recapitulates late onset Alport syndrome",
+  "publication_date": "2021",
+  "language": "English",
+  "abstract": "Alport syndrome (AS) is a severe inherited glomerulopathy caused by mutations in the genes encoding the αchains of type-IV collagen, the most abundant component of the extracellular glomerular basement membrane (GBM). Currently most AS mouse models are knockout models for one of the collagen-IV genes. In contrast, about half of AS patients have missense mutations, with single aminoacid substitutions of glycine being the most common. The only mouse model for AS with a homozygous knockin missense mutation, Col4a3-p.Gly1332Glu, was partly described before by our group. Here, a detailed in-depth description of the same mouse is presented, along with another compound heterozygous mouse that carries the glycine substitution in trans with a knockout allele. Both mice recapitulate essential features of AS, including shorten lifespan by 30–35%, increased proteinuria, increased serum urea and creatinine, pathognomonic alternate GBM thinning and thickening, and podocyte foot process effacement. Notably, glomeruli and tubuli respond differently to mutant collagen-IV protomers, with reduced expression in tubules but apparently normal in glomeruli. However, equally important is the fact that in the glomeruli the mutant α3-chain as well as the normal α4/α5 chains seem to undergo a cleavage at, or near the point of the mutation, possibly by the metalloproteinase MMP-9, producing a 35 kDa C-terminal fragment. These mouse models represent a good tool for better understanding the spectrum of molecular mechanisms governing collagen-IV nephropathies and could be used for pre-clinical studies aimed at better treatments for AS.",
+  "keywords": null,
+  "license": "CC BY-NC-ND license",
+  "copyright": "2021 The Authors",
+  "funding": [
+    {
+      "funder_name": "Alport Syndrome Foundation Inc. (ASF), Pedersen Family and the Kidney Foundation of Canada (KFOC) Funding Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "University of Cyprus",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Cyprus Research and Innovation Foundation",
+      "grant_number": "POST-DOC/0916/0190"
+    },
+    {
+      "funder_name": "Meharry Medical College",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Institute on Minority Health and Health Disparities, National Institutes of Health (Meharry Translational Research Center)",
+      "grant_number": "U54 MD007593"
+    },
+    {
+      "funder_name": "German Research Foundation DFG",
+      "grant_number": "GR 1852/6-1"
+    },
+    {
+      "funder_name": "“Clincial Trials” Programme of the German Ministry of Education and Research BMBF",
+      "grant_number": "01KG1104"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Christoforos Odiatis",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": "0000-0002-9926-5062"
+    },
+    {
+      "name": "Isavella Savva",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Myrtani Pieri",
+      "affiliation": [
+        {
+          "name": "Department of Life and Health Sciences, School of Sciences and Engineering, University of Nicosia",
+          "ror": "04v18t651"
+        }
+      ],
+      "orcid": "0000-0002-8883-4434"
+    },
+    {
+      "name": "Pavlos Ioannou",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": "0000-0003-2659-9261"
+    },
+    {
+      "name": "Petros Petrou",
+      "affiliation": [
+        {
+          "name": "Department of Biochemistry, The Cyprus Institute of Neurology and Genetics",
+          "ror": "01ggsp920"
+        }
+      ],
+      "orcid": "0000-0003-3238-3854"
+    },
+    {
+      "name": "Gregory Papagregoriou",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": "0000-0002-2440-9789"
+    },
+    {
+      "name": "Kyriaki Antoniadou",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Neoklis Makrides",
+      "affiliation": [
+        {
+          "name": "Department of Developmental Functional Genetics, The Cyprus Institute of Neurology and Genetics",
+          "ror": "01ggsp920"
+        }
+      ],
+      "orcid": "0000-0001-8531-0777"
+    },
+    {
+      "name": "Charalambos Stefanou",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": "0000-0002-0615-986X"
+    },
+    {
+      "name": "Danica Galešić Ljubanović",
+      "affiliation": [
+        {
+          "name": "Department for Nephropathology and Electron microscopy, University of Zagreb",
+          "ror": "00mv6sv71"
+        }
+      ],
+      "orcid": "0000-0002-2850-6316"
+    },
+    {
+      "name": "Georgios Nikolaou",
+      "affiliation": [
+        {
+          "name": "Veterinary diagnostic laboratory, Vet ex Machina LTD",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Dorin-Bogdan Borza",
+      "affiliation": [
+        {
+          "name": "Dept. of Microbiology, Immunology and Physiology, Meharry Medical College",
+          "ror": "00k63dq23"
+        }
+      ],
+      "orcid": "0000-0003-4568-279X"
+    },
+    {
+      "name": "Kostas Stylianou",
+      "affiliation": [
+        {
+          "name": "Department of Nephrology, University of Crete Medical School",
+          "ror": "00dr28g20"
+        }
+      ],
+      "orcid": "0000-0003-3678-9421"
+    },
+    {
+      "name": "Oliver Gross",
+      "affiliation": [
+        {
+          "name": "Clinic for Nephrology and Rheumatology, University Medical Center Göttingen",
+          "ror": "021ft0n22"
+        }
+      ],
+      "orcid": "0000-0002-8390-8852"
+    },
+    {
+      "name": "Constantinos Deltas",
+      "affiliation": [
+        {
+          "name": "Center of Excellence in Biobanking and Biomedical Research, Molecular Medicine Research Center, University of Cyprus Medical School",
+          "ror": "02qjrjx09"
+        }
+      ],
+      "orcid": "0000-0001-5549-9169"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100039__1-s2.0-S259002852030034X-main.pdf"
+  ]
+}

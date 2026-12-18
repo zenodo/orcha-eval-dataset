@@ -1,0 +1,59 @@
+{
+  "doi": null,
+  "title": "Barrel muon track reconstruction with deep learning for Level-1 trigger data scouting in the CMS experiment",
+  "subtitle": "CERN Summer School 2023 Report",
+  "publication_date": "2023",
+  "language": "English",
+  "abstract": "In anticipation of the High Luminosity LHC, the CMS Level-1 trigger data scouting system stands to substantially extend the physics reach of the experiment. Utilizing the existing Run-3 data scouting demonstrator as a testbed, this study introduces new methodologies to refine muon track reconstruction processes in the barrel region at the Level-1 trigger. The document reports on three pivotal advancements. Firstly, it offers the initial investigation and validation of trigger muon track segments, termed super-primitives, generated within the trigger chain. Secondly, the study undertakes the validation of the software emulator corresponding to the current muon reconstruction algorithm for the barrel region. Lastly, the study employs machine learning algorithms, specifically engineered for FPGA deployment, to leverage stub-only information for fast, online reconstruction of muon physical parameters. These algorithms yield a slight improvement over standard reconstruction algorithms.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Rocco Ardino",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN, Padova Division",
+          "ror": "00z34yn88"
+        },
+        {
+          "name": "CERN, Experimental Physics Department",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8348-2962"
+    },
+    {
+      "name": "Thomas James",
+      "affiliation": [
+        {
+          "name": "CERN, Experimental Physics Department",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-3727-0202"
+    },
+    {
+      "name": "Nicolò Lai",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Padova",
+          "ror": "00240q980"
+        },
+        {
+          "name": "INFN, Padova Division",
+          "ror": "00z34yn88"
+        }
+      ],
+      "orcid": "0000-0001-9973-6509"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100034__Nicolo_Lai_CERNSummerSchoolReport.pdf"
+  ]
+}

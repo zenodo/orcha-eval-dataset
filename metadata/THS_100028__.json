@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Acceleration of Physics Algorithms on FPGA Platforms to perform Online Analysis within the CMS Phase-2 Level-1 Data Scouting System",
+  "publication_date": "2025-06-18",
+  "language": "English",
+  "abstract": "The upcoming High-Luminosity Large Hadron Collider (HL-LHC) era will present unprecedented computational challenges for particle physics research, with instantaneous luminosities reaching up to 7.5×1034 cm–2s–1 and pile-up of up to 200 simultaneous collisions per bunch crossing. The CMS Phase-2 upgrade introduces the Level-1 Data Scouting (L1DS) system, which proposes to analyze all reconstructed events at the full bunch crossing rate of 40 MHz without preselection, requiring revolutionary approaches to real-time data processing that go beyond traditional CPU-only server architectures. This thesis investigates the feasibility of Field-Programmable Gate Array (FPGA) acceleration for particle physics online analysis algorithms within the L1DS framework. Specically, this work presents the design, implementation, and evaluation of FPGA-based realizations of the W → 3 and W → decay analyses on the AMD Alveo U55C platform. The research investigates whether FPGAs can meaningfully complement and extend CPU-based systems to accommodate additional computational functions and enhance processing capacity for real-time particle physics analysis while maintaining necessary computational precision and algorithmic exibility. The implementation shows the development of modular, scalable hardware functions for fundamental computational primitives, including angular distance calculations, isolation computation, and combinatorial operations. It is demonstrated that through the implementation of iterative optimization cycles, the nal FPGA implementation achieves competitive performance metrics. The results show that the FPGA implementation delivers the best total per-orbit runtime for bulk processing and nearly matches GPU performance levels for analysis kernel execution time. Performance evaluation reveals that the FPGA implementation consumes signicantly less power than the GPU version while utilizing approximately 30% of available computational resources, highlighting substantial energy eciency benets. Additionally, a small library with ROOT-like user interface was developed to generate code for both software and hardware-accelerated analysis execution, enabling seamless comparison and validation between computational approaches. This work provides practical insights into the viability of FPGA acceleration for next-generation trigger and particle physics data acquisition systems, demonstrating that specialized hardware can successfully enhance computational performance for high-energy physics applications while oering energy-ecient alternatives to traditional processing paradigms.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Leah-Louisa Sieder",
+      "affiliation": [
+        {
+          "name": "Technische Universität Dresden",
+          "ror": "042aqky30"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100028__MA_Leah_Sieder.pdf"
+  ]
+}

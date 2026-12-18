@@ -1,0 +1,149 @@
+{
+  "doi": "10.1103/PhysRevD.111.095021",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "111",
+    "issue": "9",
+    "article_number": "095021"
+  },
+  "title": "LHC and HL-LHC bounds on visible and invisible Z0 decays in the B − L model",
+  "publication_date": "2025-05-16",
+  "language": "English",
+  "abstract": "In this work, we use published results by the ATLAS Collaboration collected at LHC Run 2 at a centerof-mass energy of ffiffi s p ¼ 13 TeV with an integrated luminosity of 139 fb−1 to derive lower-mass limits on the Z0 gauge boson associated with the B − L gauge symmetry. Using dilepton data, we find that MZ0 > 4 TeV (6 TeV) for gB−L ¼ 0.1 (gB−L ¼ 0.5) in the absence of invisible decays. Once invisible decays are turned on, these limits are substantially relaxed. Assuming an invisible branching ratio of BRinv ¼ 0.9, the LHC bound is loosened up to MZ0 > 4.8 TeV for gB−L ¼ 0.5. This analysis confirms that the LHC is able to impose stricter constraints than the bounds established by experiments at LEP. We also estimate the projected High-Luminosity LHC bounds at ffiffi s p ¼ 14 TeV and a planned integrated luminosity of L ¼ 3 ab−1 that will probe Z0 masses up to 7.5 TeV.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "ANIDMillennium Science Initiative Program",
+      "grant_number": "ICN2019_044"
+    },
+    {
+      "funder_name": "FONDECYT",
+      "grant_number": "1240216"
+    },
+    {
+      "funder_name": "FONDECYT",
+      "grant_number": "1240066"
+    },
+    {
+      "funder_name": "FONDECYT",
+      "grant_number": "3250068"
+    },
+    {
+      "funder_name": "Simons Foundation",
+      "grant_number": "1023171-RC"
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2018/25225-9"
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2021/01089-1"
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2023/01197-4"
+    },
+    {
+      "funder_name": "ICTP-SAIFR FAPESP",
+      "grant_number": "2021/14335-0"
+    },
+    {
+      "funder_name": "CNPq",
+      "grant_number": "307130/2021-5"
+    },
+    {
+      "funder_name": "PROPESq-UFRN",
+      "grant_number": "758/2023"
+    },
+    {
+      "funder_name": "IIF-FINEP",
+      "grant_number": "213/2024"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Farinaldo S. Queiroz",
+      "affiliation": [
+        {
+          "name": "International Institute of Physics, Universidade Federal do Rio Grande do Norte, Campus Universitário",
+          "ror": "04wn09761"
+        },
+        {
+          "name": "Departamento de Física teórica e Experimental, Universidade Federal do Rio Grande do Norte",
+          "ror": "04wn09761"
+        },
+        {
+          "name": "Millennium Institute for Subatomic Physics at High-Energy Frontier (SAPHIR)",
+          "ror": "00rbe2516"
+        },
+        {
+          "name": "Departamento de Física, Facultad de Ciencias, Universidad de La Serena",
+          "ror": "01ht74751"
+        }
+      ],
+      "orcid": "0000-0002-7141-5532"
+    },
+    {
+      "name": "Jilberto Zamora-Saa",
+      "affiliation": [
+        {
+          "name": "Millennium Institute for Subatomic Physics at High-Energy Frontier (SAPHIR)",
+          "ror": "00rbe2516"
+        },
+        {
+          "name": "Center for Theoretical and Experimental Particle Physics-CTEPP, Facultad de Ciencias Exactas, Universidad Andres Bello",
+          "ror": "01qq57711"
+        }
+      ],
+      "orcid": "0000-0002-5030-7516"
+    },
+    {
+      "name": "Ricardo C. Silva",
+      "affiliation": [
+        {
+          "name": "International Institute of Physics, Universidade Federal do Rio Grande do Norte, Campus Universitário",
+          "ror": "04wn09761"
+        },
+        {
+          "name": "Departamento de Física teórica e Experimental, Universidade Federal do Rio Grande do Norte",
+          "ror": "04wn09761"
+        }
+      ],
+      "orcid": "0009-0009-7834-6902"
+    },
+    {
+      "name": "Yohan Mauricio Oviedo Torres",
+      "affiliation": [
+        {
+          "name": "International Institute of Physics, Universidade Federal do Rio Grande do Norte, Campus Universitário",
+          "ror": "04wn09761"
+        },
+        {
+          "name": "Millennium Institute for Subatomic Physics at High-Energy Frontier (SAPHIR)",
+          "ror": "00rbe2516"
+        },
+        {
+          "name": "Center for Theoretical and Experimental Particle Physics-CTEPP, Facultad de Ciencias Exactas, Universidad Andres Bello",
+          "ror": "01qq57711"
+        }
+      ],
+      "orcid": "0000-0001-9075-8349"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100060__PhysRevD.111.095021.pdf"
+  ]
+}

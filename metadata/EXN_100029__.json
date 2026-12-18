@@ -1,0 +1,46 @@
+{
+  "doi": null,
+  "title": "Low-pT dimuon triggers at LHCb in Run 2",
+  "publication_date": "2017-12-15",
+  "language": "English",
+  "abstract": "The LHCb trigger efficiency for strange hadron decays to final states containing dimuon pairs was substantially improved for Run 2 of the LHC. This note describes the updated strategy, and its impact on the LHCb rare strange physics programme.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Francesco Dettori",
+      "affiliation": [
+        {
+          "name": "University of Liverpool",
+          "ror": "04xs57h96"
+        }
+      ],
+      "orcid": "0000-0003-0256-8663"
+    },
+    {
+      "name": "Diego Martinez Santos",
+      "affiliation": [
+        {
+          "name": "Universidade de Santiago de Compostela",
+          "ror": "030eybx10"
+        }
+      ],
+      "orcid": "0000-0002-6438-4483"
+    },
+    {
+      "name": "Jessica Prisciandaro",
+      "affiliation": [
+        {
+          "name": "Universidade de Santiago de Compostela",
+          "ror": "030eybx10"
+        }
+      ],
+      "orcid": "0000-0001-8260-8068"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100029__LHCb-PUB-2017-023.pdf"
+  ]
+}

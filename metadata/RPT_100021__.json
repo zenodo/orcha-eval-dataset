@@ -1,0 +1,147 @@
+{
+  "doi": "10.23731/CYRM-2025-0011",
+  "title": "Comparative evaluation of future collider options",
+  "subtitle": "Future Colliders Comparative Evaluation Working Group",
+  "publication_date": "2025-12-19",
+  "language": "English",
+  "abstract": "In anticipation of the completion of the High-Luminosity Large Hadron Collider (HL-LHC) programme by the end of 2041, CERN is preparing to launch a new major facility in the mid-2040s. According to the 2020 update of the European Strategy for Particle Physics (ESPP), the highest-priority next collider is an electron–positron Higgs factory, followed in the longer term by a hadron–hadron collider at the highest achievable energy. The CERN directorate established a Future Colliders Comparative Evaluation working group in June 2023. This group brings together project leaders and domain experts to conduct a consistent evaluation of the Future Circular Collider (FCC) and alternative scenarios based on shared assumptions and standardized criteria. This report presents a comparative evaluation of proposed future collider projects submitted as input for the Update of the European Strategy for Particle Physics. These proposals are compared considering main performance parameters, environmental impact and sustainability, technical maturity, cost of construction and operation, required human resources, and realistic implementation timelines. An overview of the international collider projects within a similar timeframe, notably the CEPC in China and the ILC in Japan is also presented, as well as a short review of the status and prospects of new accelerator techniques.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0",
+  "copyright": "CERN, 2025",
+  "funding": null,
+  "authors": [
+    {
+      "name": "Gianluigi Arduini",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5790-5156"
+    },
+    {
+      "name": "Michael Benedikt",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-2848-0742"
+    },
+    {
+      "name": "Fulvio Gianotti",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4666-119X"
+    },
+    {
+      "name": "Karl Jakobs",
+      "affiliation": [
+        {
+          "name": "Universität Freiburg",
+          "ror": "022fs9h90"
+        }
+      ],
+      "orcid": "0000-0001-8885-012X"
+    },
+    {
+      "name": "Mike Lamont",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0715-1763"
+    },
+    {
+      "name": "Roberto Losito",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1660-9932"
+    },
+    {
+      "name": "Malika M. Meddahi",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Joachim Mnich",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7242-8426"
+    },
+    {
+      "name": "Nicolas Mounet",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1433-1017"
+    },
+    {
+      "name": "Daniel Schulte",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5114-9759"
+    },
+    {
+      "name": "Florian Sonnemann",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Steinar Stapnes",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0254-8198"
+    },
+    {
+      "name": "Frank Zimmermann",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-9787-8917"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100021__273-293-PB.pdf"
+  ]
+}

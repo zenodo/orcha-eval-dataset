@@ -16,6 +16,23 @@
   "publication_date": "2026-03-20",
   "language": "English",
   "abstract": "Since 2019, the Extreme Energy Events (EEE) Project has installed three muon detection stations at the Svalbard Islands (78.9◦N latitude), employing scintillator-based detectors. This initiative represents the first systematic effort to monitor cosmic-muons rates at high geomagnetic latitudes beyond the Arctic Circle, with the objective of improving our understanding of cosmic-ray propagation and modulation in polar regions. The present study analyses temporal variations in the muon detection rates over a six-year period (2019–2025), including the study of periodic modulations and underlying trends in the observed rates.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "The Author(s) 2026",
+  "funding": [
+    {
+      "funder_name": "“Enrico Fermi” Historical Museum of Physics, and Research and Study Centre (CREF)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "National Institute for Nuclear Physics (INFN)",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Italian Ministry of University and Research",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Marcello Abbrescia",

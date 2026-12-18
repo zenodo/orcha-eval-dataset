@@ -1,0 +1,115 @@
+{
+  "doi": null,
+  "title": "Exploring the Role of Generative AI in Constructing Knowledge Graphs for Drug Indications with Medical Context",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "The medical context for a drug indication provides crucial information on how the drug can be used in practice. However, the extraction of medical context from drug indications remains poorly explored, as most research concentrates on the recognition of medications and associated diseases. Indeed, most databases cataloging drug indications do not contain their medical context in a machine-readable format. This paper proposes the use of a large language model for constructing DIAMOND-KG, a knowledge graph of drug indications and their medical context. The study (1) examines the change in accuracy and precision in providing additional instruction to the language model, (2) estimates the prevalence of medical context in drug indications, and (3) assesses the quality of DIAMOND-KG against NeuroDKG, a small manually curated knowledge graph. The results reveal that more elaborated prompts improve the quality of extraction of medical context; 71% of indications had at least one medical context; 63.52% of extracted medical contexts correspond to those identified in NeuroDKG. This paper demonstrates the utility of using large language models for specialized knowledge extraction, with a particular focus on extracting drug indications and their medical context. We provide DIAMOND-KG as a FAIR RDF graph supported with an ontology. Openly accessible, DIAMOND-KG may be useful for downstream tasks such as semantic query answering, recommendation engines, and drug repositioning research.",
+  "keywords": [
+    "Knowledge Graph Construction",
+    "LLMs in KGC",
+    "Medical Knowledge Graph"
+  ],
+  "license": "Creative Commons License Attribution 4.0 International (CC BY 4.0)",
+  "copyright": "2024 Copyright for this paper by its authors",
+  "funding": [
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie Actions",
+      "grant_number": "860801"
+    },
+    {
+      "funder_name": "European Union’s Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie Actions",
+      "grant_number": "955569"
+    },
+    {
+      "funder_name": "HEREDITARY Project",
+      "grant_number": "GA 101137074"
+    },
+    {
+      "funder_name": "European Union’s Horizon Europe research and innovation programme",
+      "grant_number": "GA 101137074"
+    },
+    {
+      "funder_name": "Taibah University, Saudi Arabia",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Saudi Arabian Cultural Bureau (SACB) in London",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Reham Alharbi",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, University of Liverpool",
+          "ror": "04xs57h96"
+        }
+      ],
+      "orcid": "0000-0002-8332-3803"
+    },
+    {
+      "name": "Umair Ahmed",
+      "affiliation": [
+        {
+          "name": "School of Science and Technology, University of Camerino",
+          "ror": "0005w8d69"
+        }
+      ],
+      "orcid": "0000-0003-2260-2777"
+    },
+    {
+      "name": "Daniil Dobriy",
+      "affiliation": [
+        {
+          "name": "Institute for Data, Process and Knowledge Management, Vienna University of Economics and Business",
+          "ror": "03yn8s215"
+        }
+      ],
+      "orcid": "0000-0001-5242-302X"
+    },
+    {
+      "name": "Weronika Łajewska",
+      "affiliation": [
+        {
+          "name": "Department of Electrical Engineering and Computer Science, University of Stavanger",
+          "ror": "02qte9q33"
+        }
+      ],
+      "orcid": "0000-0003-2765-2394"
+    },
+    {
+      "name": "Laura Menotti",
+      "affiliation": [
+        {
+          "name": "Department of Information Engineering, University of Padua",
+          "ror": "00240q980"
+        }
+      ],
+      "orcid": "0000-0002-0676-682X"
+    },
+    {
+      "name": "Mohammad Javad Saeedizade",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science, Linköping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0002-9091-7298"
+    },
+    {
+      "name": "Michel Dumontier",
+      "affiliation": [
+        {
+          "name": "Institute of Data Science, Maastricht University",
+          "ror": "02jz4aj89"
+        }
+      ],
+      "orcid": "0000-0003-4727-9435"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100044__SWAT-KG.pdf"
+  ]
+}

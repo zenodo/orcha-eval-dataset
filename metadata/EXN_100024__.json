@@ -1,0 +1,60 @@
+{
+  "doi": null,
+  "title": "Fast neural-net based fake track rejection in the LHCb reconstruction",
+  "publication_date": "2017-12-11",
+  "language": "English",
+  "abstract": "A neural-network-based algorithm to identify fake tracks in the LHCb pattern recognition is presented. The algorithm, called Ghost Probability, retains more than 99% of well-reconstructed tracks while reducing the number of fake tracks by 60%. It is fast enough to fit within the CPU time budget of the software trigger farm, thereby reducing the combinatorics of decay reconstruction, as well as the number of tracks that need to be processed by the particle identification algorithms. As a result, it makes a significant contribution to achieving identical online and offline reconstruction in the LHCb experiment during Run II of the LHC.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Michel De Cian",
+      "affiliation": [
+        {
+          "name": "Physikalisches Institut, Ruprecht-Karls-Universitat Heidelberg",
+          "ror": "038t36y30"
+        }
+      ],
+      "orcid": "0000-0002-1268-9621"
+    },
+    {
+      "name": "Stephen Farry",
+      "affiliation": [
+        {
+          "name": "Oliver Lodge Laboratory, University of Liverpool",
+          "ror": "04xs57h96"
+        }
+      ],
+      "orcid": "0000-0001-5119-9740"
+    },
+    {
+      "name": "Paul Seyfert",
+      "affiliation": [
+        {
+          "name": "Sezione INFN di Milano Bicocca",
+          "ror": "03xejxm22"
+        },
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5419-2763"
+    },
+    {
+      "name": "Sascha Stahl",
+      "affiliation": [
+        {
+          "name": "European Organization for Nuclear Research (CERN)",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8243-400X"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100024__LHCb-PUB-2017-011.pdf"
+  ]
+}

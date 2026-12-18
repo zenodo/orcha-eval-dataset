@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "AFP Silicon Tracker Performance in 2023 data taking",
+  "publication_date": "2023-11-30",
+  "language": "English",
+  "abstract": "This report provides an overview of my work concerning the performance of the Silicon Tracker detector system at ATLAS Forward Protons (AFP), designed to identify protons that remain intact after the collision. A brief description of the AFP detector is presented followed by an explanation of the methods used to estimate the efficiencies of cluster and track reconstruction. Furthermore, the results from the 2023 data are presented.",
+  "keywords": [
+    "Silicon Tracker",
+    "AFP",
+    "Efficiency of Cluster Reconstruction",
+    "Track Efficiency"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Christian Nunziante Tanga",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100024__AFP_SiT_2023_data_taking_tanga.pdf"
+  ]
+}

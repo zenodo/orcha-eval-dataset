@@ -1,0 +1,275 @@
+{
+  "doi": null,
+  "title": "Symmetries and Interactions from Lattice QCD",
+  "publication_date": "2018-12-31",
+  "language": "English",
+  "abstract": "Precision experimental tests of the Standard Model of particle physics (SM) are one of our best hopes for discovering what new physics lies beyond the SM (BSM). Key in the search for new physics is the connection between theory and experiment. Forging this connection for searches involving low-energy hadronic or nuclear environments requires the use of a non-perturbative theoretical tool, lattice QCD. We present two recent lattice QCD calculations by the CalLat collaboration relevant for new physics searches: the nucleon axial coupling, gA, whose precise value as predicted by the SM could help point to new physics contributions to the so-called “neutron lifetime puzzle”, and hadronic matrix elements of short-ranged operators relevant for neutrinoless double beta decay searches.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "LLNL Multiprogrammatic and Institutional Computing program through a Tier 1 Grand Challenge award",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Office of Science of the U.S. Department of Energy",
+      "grant_number": "DE-AC05-00OR22725"
+    },
+    {
+      "funder_name": "NVIDIA Corporation",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DFG and the NSFC through funds provided to the Sino-German CRC 110 “Symmetries and the Emergence of Structure in QCD”",
+      "grant_number": null
+    },
+    {
+      "funder_name": "RIKEN SPDR fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Leverhulme Trust",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science: Office of Nuclear Physics",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science: Office of Advanced Scientific Computing",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Nuclear Physics Double Beta Decay Topical Collaboration",
+      "grant_number": null
+    },
+    {
+      "funder_name": "DOE Early Career Award Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "LLNL Livermore Graduate Scholar Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "U.S. Department of Energy by LLNL",
+      "grant_number": "DEAC52-07NA27344"
+    },
+    {
+      "funder_name": "U.S. Department of Energy by LBNL",
+      "grant_number": "DE-AC02-05CH11231"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "NSF PHY15-15738"
+    },
+    {
+      "funder_name": "National Science Foundation",
+      "grant_number": "NSF PHY-1748958"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Amy Nicholson",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of North Carolina",
+          "ror": "0566a8c54"
+        },
+        {
+          "name": "Department of Physics, University of California, Berkeley",
+          "ror": "01an7q238"
+        }
+      ],
+      "orcid": "0000-0001-7002-0945"
+    },
+    {
+      "name": "Evan Berkowitz",
+      "affiliation": [
+        {
+          "name": "Institut fur Kernphysik and Institute for Advanced Simulation, Forschungszentrum Julich",
+          "ror": "02nv7yv05"
+        }
+      ],
+      "orcid": "0000-0003-1082-1374"
+    },
+    {
+      "name": "Henry Monge-Camacho",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of North Carolina",
+          "ror": "0566a8c54"
+        },
+        {
+          "name": "Department of Physics, The College of William & Mary",
+          "ror": "03hsf0573"
+        },
+        {
+          "name": "Nuclear Science Division Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0002-9257-7813"
+    },
+    {
+      "name": "David Brantley",
+      "affiliation": [
+        {
+          "name": "Department of Physics, The College of William & Mary",
+          "ror": "03hsf0573"
+        },
+        {
+          "name": "Physics Division, Lawrence Livermore National Laboratory",
+          "ror": "041nk4h53"
+        },
+        {
+          "name": "Nuclear Science Division Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0001-8131-3989"
+    },
+    {
+      "name": "Nicolas Garron",
+      "affiliation": [
+        {
+          "name": "Theoretical Physics Division, Department of Mathematical Sciences, University of Liverpool",
+          "ror": "04xs57h96"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Chia Cheng Chang",
+      "affiliation": [
+        {
+          "name": "Interdisciplinary Theoretical and Mathematical Sciences Program (iTHEMS), RIKEN 2-1 Hirosawa",
+          "ror": "01sjwvz98"
+        },
+        {
+          "name": "Department of Physics, University of California, Berkeley",
+          "ror": "01an7q238"
+        },
+        {
+          "name": "Nuclear Science Division Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0002-3790-309X"
+    },
+    {
+      "name": "Enrico Rinaldi",
+      "affiliation": [
+        {
+          "name": "RIKEN BNL Research Center, Brookhaven National Laboratory",
+          "ror": "02ex6cf31"
+        },
+        {
+          "name": "Nuclear Science Division Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0003-4134-809X"
+    },
+    {
+      "name": "Christopher Monahan",
+      "affiliation": [
+        {
+          "name": "Institute for Nuclear Theory, University of Washington",
+          "ror": "00cvxb145"
+        }
+      ],
+      "orcid": "0000-0001-5142-3490"
+    },
+    {
+      "name": "Chris Bouchard",
+      "affiliation": [
+        {
+          "name": "University of Glasgow",
+          "ror": "00vtgdb53"
+        }
+      ],
+      "orcid": "0000-0003-1639-7164"
+    },
+    {
+      "name": "Kate Clark",
+      "affiliation": [
+        {
+          "name": "NVIDIA Corporation, Santa Clara",
+          "ror": "03jdj4y14"
+        }
+      ],
+      "orcid": "0000-0001-5211-2002"
+    },
+    {
+      "name": "Balint Joo",
+      "affiliation": [
+        {
+          "name": "Scientific Computing Group, Thomas Jefferson National Accelerator Facility",
+          "ror": "02vwzrd76"
+        }
+      ],
+      "orcid": "0000-0002-4229-7960"
+    },
+    {
+      "name": "Thorsten Kurth",
+      "affiliation": [
+        {
+          "name": "NERSC Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0003-0832-6198"
+    },
+    {
+      "name": "Brian Tiburzi",
+      "affiliation": [
+        {
+          "name": "Department of Physics, The City College of New York",
+          "ror": "00453a208"
+        },
+        {
+          "name": "Graduate School and University Center, The City University of New York",
+          "ror": "00453a208"
+        }
+      ],
+      "orcid": "0000-0001-8696-2902"
+    },
+    {
+      "name": "Pavlos Vranas",
+      "affiliation": [
+        {
+          "name": "Physics Division, Lawrence Livermore National Laboratory",
+          "ror": "041nk4h53"
+        },
+        {
+          "name": "Nuclear Science Division Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        }
+      ],
+      "orcid": "0000-0002-8497-6283"
+    },
+    {
+      "name": "Andre Walker-Loud",
+      "affiliation": [
+        {
+          "name": "Nuclear Science Division Lawrence Berkeley National Laboratory",
+          "ror": "02jbv0t02"
+        },
+        {
+          "name": "Physics Division, Lawrence Livermore National Laboratory",
+          "ror": "041nk4h53"
+        },
+        {
+          "name": "Department of Physics, University of California, Berkeley",
+          "ror": "01an7q238"
+        }
+      ],
+      "orcid": "0000-0002-4686-3667"
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100011__1812.11127v1.pdf"
+  ]
+}

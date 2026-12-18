@@ -1,0 +1,155 @@
+{
+  "doi": null,
+  "title": "Workshop on Dust Charging and Beam-Dust Interaction in Particle Accelerators",
+  "publication_date": "2023-12-10",
+  "language": "English",
+  "abstract": "The effects of beam-dust interactions have been observed in particle accelerators and have been studied as early as the 1960s. The goal of this workshop was to • Improve understanding of beam-dust interactions in particle accelerators, in particular, of dust-charging and release mechanisms. • Improve understanding of evolution of beam-dust interaction rate as a function of beam and other parameters. • Present modelling work on beam-dust interactions and their consequences. • Present research on dust issues in space applications. • Improve understanding of the behaviour of dust particles in accelerator hardware systems (Vacuum, RF, treated surfaces...) and their consequences. • Improve understanding of mechanisms of dust migration into sensitive devices, such as high field gradient superconducting cavities, and ways to prevent this migration. • Identify synergies between particle-accelerator and space-research communities. • Define next research steps and possible collaborations. The workshop was held at CERN, Geneva, Switzerland, from June 13 to 15, 2023. All presentations given during the workshop can be found on the Indico website. In this report, we document the main conclusions and questions discussed during the workshop.",
+  "keywords": [
+    "Particle accelerators",
+    "dust",
+    "beam-dust interaction",
+    "space research",
+    "nuclear fusion",
+    "vacuum",
+    "surface treatment",
+    "e-cloud"
+  ],
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Milosz Robert Blaszkiewicz",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Lukas Felsberger",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8383-8770"
+    },
+    {
+      "name": "Cedric Hernalsteens",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4038-6246"
+    },
+    {
+      "name": "Jack Heron",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Christoph Obermair",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4116-897X"
+    },
+    {
+      "name": "Guillaume Jonathan Rosaz",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5987-128X"
+    },
+    {
+      "name": "Rudiger Schmidt",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Jan Uythoven",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0009-0008-4578-8408"
+    },
+    {
+      "name": "Christoph Wiesner",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-4082-8892"
+    },
+    {
+      "name": "Daniel Wollmann",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-8584-1567"
+    },
+    {
+      "name": "Mihaly Horanyi",
+      "affiliation": [
+        {
+          "name": "LASP, University of Colorado",
+          "ror": "01fcjzv38"
+        }
+      ],
+      "orcid": "0000-0002-5920-9226"
+    },
+    {
+      "name": "Xu Wang",
+      "affiliation": [
+        {
+          "name": "LASP, University of Colorado",
+          "ror": "01fcjzv38"
+        }
+      ],
+      "orcid": "0000-0001-8472-7079"
+    },
+    {
+      "name": "Philippe Belanger",
+      "affiliation": [
+        {
+          "name": "TRIUMF",
+          "ror": "03kgj4539"
+        }
+      ],
+      "orcid": "0000-0002-3822-3053"
+    }
+  ],
+  "file_paths": [
+    "files/Experiment_note/EXN_100036__Report_Workshop_on_dust_charging_and_beam_dust_interaction_in_particle_accelerators_Version1_0.pdf"
+  ]
+}

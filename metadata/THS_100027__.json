@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Physics with Boson Pairs",
+  "publication_date": "2026-01-12",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Joany Manjarrés Ramos",
+      "affiliation": [
+        {
+          "name": "Université de Toulouse",
+          "ror": "017tgbk05"
+        }
+      ],
+      "orcid": "0000-0003-3896-5222"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100027__HDR-14.pdf"
+  ]
+}

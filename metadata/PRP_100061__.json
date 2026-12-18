@@ -1,0 +1,273 @@
+{
+  "doi": null,
+  "title": "Minute-long quantum coherence enabled by electrical depletion of magnetic noise",
+  "publication_date": null,
+  "language": "English",
+  "abstract": "Integrating solid-state spin defects into classical electronic devices can enable new opportunities for quantum information processing that benefit from existing semiconductor technology. We show, through bias control of an isotopically purified silicon carbide (SiC) p-i-n diode, the depletion of not only electrical noise sources but also magnetic noise sources, resulting in record coherences for SiC electron spin qubits. We also uncover complementary improvements to the relaxation times of nuclear spin registers controllable by the defect, and measure diode-enhanced coherences. These improvements lead to record-long nuclear spin Hahn-echo times on the scale of minutes. These results demonstrate the power of materials control and electronic device integration to create highly coherent solid-state quantum network nodes and processors.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "AFOSR",
+      "grant_number": "FA9550-23-1-0330"
+    },
+    {
+      "funder_name": "AFOSR",
+      "grant_number": "FA9550-22-1-0370"
+    },
+    {
+      "funder_name": "Boeing through the Chicago Quantum Exchange",
+      "grant_number": null
+    },
+    {
+      "funder_name": "NSF",
+      "grant_number": "ECCS-2442352"
+    },
+    {
+      "funder_name": "U.S. Department of Energy, Office of Science, Basic Energy Sciences, Materials Sciences and Engineering Division through Argonne National Laboratory",
+      "grant_number": "DE-AC02-06CH11357"
+    },
+    {
+      "funder_name": "Laboratory Directed Research and Development (LDRD) funding from Argonne National Laboratory, provided by the Director, Office of Science, of the U.S. Department of Energy",
+      "grant_number": "DE-AC02-06CH11357"
+    },
+    {
+      "funder_name": "NSF QuBBE QLCI",
+      "grant_number": "NSF OMA- 2121044"
+    },
+    {
+      "funder_name": "Internationalization Fellowships from the Carlsberg Foundation",
+      "grant_number": "CF20-0475"
+    },
+    {
+      "funder_name": "QuICS Hartree Postdoctoral Fellowship",
+      "grant_number": null
+    },
+    {
+      "funder_name": "KAKENHI",
+      "grant_number": "20H00355"
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "grant_number": "VR 2020-05444"
+    },
+    {
+      "funder_name": "European Union’s HORIZON project SPINUS",
+      "grant_number": "101135699"
+    },
+    {
+      "funder_name": "Vinnova",
+      "grant_number": "2024-00461"
+    },
+    {
+      "funder_name": "Horizon Europe project QRC-4-ESP",
+      "grant_number": "101129663"
+    },
+    {
+      "funder_name": "Horizon Europe project QUEST",
+      "grant_number": "101156088"
+    },
+    {
+      "funder_name": "Knut and Alice Wallenberg Foundation",
+      "grant_number": "KAW 2018.0071"
+    },
+    {
+      "funder_name": "Horizon Europe project QuSPARC",
+      "grant_number": "101186889"
+    },
+    {
+      "funder_name": "UChicago MRSEC",
+      "grant_number": "NSF DMR-2011854"
+    },
+    {
+      "funder_name": "Soft and Hybrid Nanotechnology Experimental (SHyNE) Resource, a node of the National Science Foundation’s National Nanotechnology Coordinated Infrastructure",
+      "grant_number": "NSF ECCS-2025633"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Cyrus Zeledon",
+      "affiliation": [
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0003-2613-451X"
+    },
+    {
+      "name": "Benjamin Pingault",
+      "affiliation": [
+        {
+          "name": "Center for Molecular Engineering and Materials Science Division, Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        },
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0003-1259-2747"
+    },
+    {
+      "name": "Jonathan C. Marcks",
+      "affiliation": [
+        {
+          "name": "Center for Molecular Engineering and Materials Science Division, Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        },
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0002-6162-8091"
+    },
+    {
+      "name": "Mykyta Onizhuk",
+      "affiliation": [
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0003-0434-4575"
+    },
+    {
+      "name": "Yeghishe Tsaturyan",
+      "affiliation": [
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0002-8324-5112"
+    },
+    {
+      "name": "Yu-xin Wang",
+      "affiliation": [
+        {
+          "name": "Joint Center for Quantum Information and Computer Science, University of Maryland",
+          "ror": "02048n894"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Benjamin Soloway",
+      "affiliation": [
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0009-0005-3966-7528"
+    },
+    {
+      "name": "Hiroshi Abe",
+      "affiliation": [
+        {
+          "name": "National Institutes for Quantum and Radiological Science and Technology",
+          "ror": "020rbyg91"
+        }
+      ],
+      "orcid": "0000-0001-9659-8382"
+    },
+    {
+      "name": "Misagh Ghezellou",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chemistry and Biology, Linköping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0002-1969-3324"
+    },
+    {
+      "name": "Jawad Ul Hassan",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chemistry and Biology, Linköping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0001-9537-2226"
+    },
+    {
+      "name": "Takeshi Ohshima",
+      "affiliation": [
+        {
+          "name": "National Institutes for Quantum and Radiological Science and Technology",
+          "ror": "020rbyg91"
+        },
+        {
+          "name": "Department of Materials Science, Tohoku University",
+          "ror": "01dq60k83"
+        }
+      ],
+      "orcid": "0000-0002-7850-3164"
+    },
+    {
+      "name": "Nguyen Tien Son",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Chemistry and Biology, Linköping University",
+          "ror": "05ynxx418"
+        }
+      ],
+      "orcid": "0000-0002-6810-4282"
+    },
+    {
+      "name": "F. Joseph Heremans",
+      "affiliation": [
+        {
+          "name": "Center for Molecular Engineering and Materials Science Division, Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        },
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0003-3337-7958"
+    },
+    {
+      "name": "Giulia Galli",
+      "affiliation": [
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        }
+      ],
+      "orcid": "0000-0002-8001-5290"
+    },
+    {
+      "name": "Christopher Anderson",
+      "affiliation": [
+        {
+          "name": "Department of Materials Science and Engineering, University of Illinois Urbana-Champaign",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0002-5624-0025"
+    },
+    {
+      "name": "David Awschalom",
+      "affiliation": [
+        {
+          "name": "Pritzker School of Molecular Engineering, University of Chicago",
+          "ror": "024mw5h28"
+        },
+        {
+          "name": "Center for Molecular Engineering and Materials Science Division, Argonne National Laboratory",
+          "ror": "05gvnxz63"
+        }
+      ],
+      "orcid": "0000-0002-8591-2687"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100061__SPINUS 2504.13164v1.pdf"
+  ]
+}

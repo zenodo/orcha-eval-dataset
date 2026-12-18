@@ -1,0 +1,60 @@
+{
+  "doi": null,
+  "title": "Excitations of Ising Strings on a Lattice",
+  "publication_date": "2023-05-02",
+  "language": "English",
+  "abstract": "The 3d Ising model in the low temperature (ferromagnetic) phase describes dynamics of two-dimensional surfaces—domain walls between clusters of parallel spins. The Kramers–Wannier duality maps these surfaces into worldsheets of confining strings in the Wegner’s Z2 gauge theory. We study the excitation spectrum of long Ising strings by simulating the Z2 gauge theory on a lattice. We observe a strong mixing between string excitations and the lightest glueball state and do not find indications for light massive resonances on the string worldsheet.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Andreas Athenodorou",
+      "affiliation": [
+        {
+          "name": "Computation-based Science and Technology Research Center, The Cyprus Institute",
+          "ror": "01q8k8p90"
+        },
+        {
+          "name": "Dipartimento di Fisica, Universit´a di Pisa and INFN",
+          "ror": "03ad39j10"
+        }
+      ],
+      "orcid": "0000-0003-4600-4245"
+    },
+    {
+      "name": "Sergei Dubovsky",
+      "affiliation": [
+        {
+          "name": "Center for Cosmology and Particle Physics, Department of Physics, New York University",
+          "ror": "0190ak572"
+        }
+      ],
+      "orcid": "0000-0002-7096-9314"
+    },
+    {
+      "name": "Conghuan Luo",
+      "affiliation": [
+        {
+          "name": "Center for Cosmology and Particle Physics, Department of Physics, New York University",
+          "ror": "0190ak572"
+        }
+      ],
+      "orcid": "0000-0002-8028-7720"
+    },
+    {
+      "name": "Michael Teper",
+      "affiliation": [
+        {
+          "name": "Rudolf Peierls Centre for Theoretical Physics, Clarendon Laboratory, University of Oxford",
+          "ror": "052gg0110"
+        }
+      ],
+      "orcid": "0009-0008-5353-4838"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100046__2301.00034v2.pdf"
+  ]
+}

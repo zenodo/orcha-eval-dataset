@@ -1,0 +1,61 @@
+{
+  "doi": null,
+  "title": "Anomalies and symmetric mass generation for Kahler-Dirac fermions",
+  "publication_date": "2022-08-09",
+  "language": "English",
+  "abstract": "We show that massless Kähler-Dirac fermions exhibit a mixed gravitational anomaly involving an exact U(1) symmetry which is unique to Kähler-Dirac fields. Under this U(1) symmetry the partition function transforms by a phase depending only on the Euler character of the background space. Compactifying flat space to a sphere we learn that the anomaly vanishes in odd dimensions but breaks the symmetry down to Z4 in even dimensions. This Z4 is sufficient to prohibit bilinear terms from arising in the fermionic effective action. Four fermion terms are allowed but require multiples of two flavors of Kähler-Dirac field. In four dimensional flat space each Kähler-Dirac field can be decomposed into four Dirac spinors and hence these anomaly constraints ensure that eight Dirac fermions or, for real representations, sixteen Majorana fermions are needed for a consistent interacting theory. These constraints on fermion number agree with known results for topological insulators and recent work on discrete anomalies rooted in the Dai-Freed theorem. Our work suggests that Kähler-Dirac fermions may offer an independent path to understanding these constraints. Finally we point out that this anomaly survives intact under discretization and hence is relevant in understanding recent numerical results on lattice models possessing massive symmetric phases.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "US Department of Energy (DOE), Office of Science, Office of High Energy Physics",
+      "grant_number": "DE-SC0009998"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Nouman Butt",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Illinois at Urbana-Champaign",
+          "ror": "047426m28"
+        }
+      ],
+      "orcid": "0000-0001-9460-6932"
+    },
+    {
+      "name": "Simon Catterall",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Syracuse University",
+          "ror": "025r5qe02"
+        }
+      ],
+      "orcid": "0000-0003-2735-2682"
+    },
+    {
+      "name": "Arnab Pradhan",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Syracuse University",
+          "ror": "025r5qe02"
+        }
+      ],
+      "orcid": "0000-0002-7312-2389"
+    },
+    {
+      "name": "Goksu Can Toga",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Syracuse University",
+          "ror": "025r5qe02"
+        }
+      ],
+      "orcid": "0000-0002-0316-2502"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100039__2101.01026v4.pdf"
+  ]
+}

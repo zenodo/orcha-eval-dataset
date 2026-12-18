@@ -1,0 +1,63 @@
+{
+  "doi": null,
+  "title": "Implementation of the HMC algorithm on the tempered Lefschetz thimble method",
+  "publication_date": "2020-02-13",
+  "language": "English",
+  "abstract": "The tempered Lefschetz thimble method (TLTM) is a parallel- tempering algorithm towards solving the numerical sign problem, where the system is tempered by the antiholomorphic gradient ﬂow to tame both the sign and er godicity problems simultaneously. In this paper, we implement the hybrid Monte C arlo (HMC) algorithm for transitions on each ﬂowed surface, expecting that this i mplementation on TLTM will give a useful framework for future computations of larg e-scale systems including fermions. Although the use of HMC in Lefschetz thimble metho ds has been proposed so far, our crucial achievement here is that HMC is implement ed on TLTM so as to work within the parallel-tempering algorithm in TLTM, es pecially by developing an algorithm to handle zeros of fermion determinants in the c ourse of the moleculardynamics process. We conﬁrm that the algorithm works correc tly by applying it to the sign problem of the Hubbard model on a small lattice, for w hich the TLTM is known to work with the Metropolis algorithm. We show that the use of HMC significantly reduces the autocorrelation times with less comput ational times compared to the Metropolis algorithm.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "JSPS KAKENHI",
+      "grant_number": "16K05321"
+    },
+    {
+      "funder_name": "JSPS KAKENHI",
+      "grant_number": "18J22698"
+    },
+    {
+      "funder_name": "JSPS KAKENHI",
+      "grant_number": "17J08709"
+    },
+    {
+      "funder_name": "SPIRITS 2019 of Kyoto University",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Masafumi Fukuma",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Kyoto University",
+          "ror": "02kpeqv85"
+        }
+      ],
+      "orcid": "0000-0001-8146-5034"
+    },
+    {
+      "name": "Nobuyuki Matsumoto",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Kyoto University",
+          "ror": "02kpeqv85"
+        }
+      ],
+      "orcid": "0000-0003-2474-8147"
+    },
+    {
+      "name": "Naoya Umeda",
+      "affiliation": [
+        {
+          "name": "PricewaterhouseCoopers Aarata LLC, Japan",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0001-9156-4343"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100031__1912.13303v2.pdf"
+  ]
+}

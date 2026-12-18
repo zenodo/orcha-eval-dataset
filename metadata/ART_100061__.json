@@ -1,0 +1,103 @@
+{
+  "doi": "10.1103/PhysRevD.97.034030",
+  "issn": [
+    {
+      "value": "2470-0010",
+      "type": "print"
+    },
+    {
+      "value": "2470-0029",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review D",
+    "volume": "97",
+    "issue": "3",
+    "article_number": "034030"
+  },
+  "title": "Strong decays of the higher isovector scalar mesons",
+  "publication_date": "2018-02-27",
+  "language": "English",
+  "abstract": "Under the assignment of a0ð1450Þ as the ground isovector scalar meson, the strong decays of a0ð1950Þ and a0ð2020Þ are evaluated in the 3 P0 model. Our calculations suggest that a0ð1950Þ and a0ð2020Þ can be regarded as the same resonance referring to a0ð33 P0Þ. The masses and strong decays of a0ð23 P0Þ and a0ð43 P0Þ are also predicted, which can be useful in the search for radially excited scalar mesons in the future.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "11505158"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "11605158"
+    },
+    {
+      "funder_name": "China Postdoctoral Science Foundation",
+      "grant_number": "2015M582197"
+    },
+    {
+      "funder_name": "Postdoctoral Research Sponsorship in Henan Province",
+      "grant_number": "2015023"
+    },
+    {
+      "funder_name": "Academic Improvement Project of Zhengzhou University",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Guan-Ying Wang",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Zhengzhou University",
+          "ror": "04ypx8c21"
+        }
+      ],
+      "orcid": "0000-0001-5771-5582"
+    },
+    {
+      "name": "Shi-Chen Xue",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Zhengzhou University",
+          "ror": "04ypx8c21"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Guan-Nan Li",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Zhengzhou University",
+          "ror": "04ypx8c21"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "En Wang",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Zhengzhou University",
+          "ror": "04ypx8c21"
+        }
+      ],
+      "orcid": "0000-0001-8302-2376"
+    },
+    {
+      "name": "De-Min Li",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Zhengzhou University",
+          "ror": "04ypx8c21"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100061__PhysRevD.97.034030.pdf"
+  ]
+}

@@ -3,12 +3,12 @@
 This repository contains the fixed evaluation dataset for
 [Orcha's](https://github.com/inveniosoftware/orcha)
 bibliographic metadata extraction pipeline.
-It pairs 181 scholarly documents with manually curated bibliographic metadata
+It pairs 455 scholarly documents with manually curated bibliographic metadata
 in JSON, including titles, authors, affiliations, and publication details.
 
-The dataset covers 179 PDFs and two PNG posters.
-Of these, 160 documents are stored in Git LFS;
-the other 21 are retrieved from publicly accessible URLs.
+The dataset covers 453 PDFs and two PNG posters.
+Of these, 389 documents are stored in Git LFS;
+the other 66 are retrieved from publicly accessible URLs.
 All metadata and the complete `manifest.json` are stored in regular Git files.
 
 ## Layout
@@ -108,8 +108,8 @@ The publishing script creates a new Zenodo record or a new version
 with two downloadable files:
 
 - `orcha-eval-dataset-<version>.zip`, a deterministic archive containing
-  the complete `manifest.json`, all 181 metadata files,
-  and the 160 local documents under `files/`.
+  the complete `manifest.json`, all 455 metadata files,
+  and the 389 local documents under `files/`.
   Remote document bytes are omitted.
 - `manifest.json`, the same complete manifest available outside the ZIP
   so consumers can inspect every record without downloading the archive.

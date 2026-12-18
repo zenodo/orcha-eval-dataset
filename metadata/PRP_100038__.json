@@ -1,0 +1,81 @@
+{
+  "doi": null,
+  "title": "Degenerate Hořava gravity",
+  "publication_date": "2021-04-20",
+  "language": "English",
+  "abstract": "Hořava gravity breaks Lorentz symmetry by introducing a dynamical timelike scalar field (the khronon), which can be used as a preferred time coordinate (thus selecting a preferred space-time foliation). Adopting the khronon as the time coordinate, the theory is invariant only under time reparametrizations and spatial diffeomorphisms. In the infrared limit, this theory is sometimes referred to as khronometric theory. Here, we explicitly construct a generalization of khronometric theory, which avoids the propagation of Ostrogradski modes as a result of a suitable degeneracy condition (although stability of the latter under radiative corrections remains an open question). While this new theory does not have a general-relativistic limit and does not yield a Friedmann-Robertson-Walker-like cosmology on large scales, it still passes, for suitable choices of its coupling constants, local tests on Earth and in the solar system, as well as gravitational-wave tests. We also comment on the possible usefulness of this theory as a toy model of quantum gravity, as it could be completed in the ultraviolet into a degenerate Hořava gravity theory that could be perturbatively renormalizable without imposing any projectability condition.",
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "European Union’s H2020 ERC Consolidator Grant “GRavity from Astrophysical to Microscopic Scales”",
+      "grant_number": "GRAMS-815673"
+    },
+    {
+      "funder_name": "Italian Ministry of Education and Scientific Research (MIUR) under the grant PRIN MIUR",
+      "grant_number": "2017-MB8AEZ"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Enrico Barausse",
+      "affiliation": [
+        {
+          "name": "SISSA",
+          "ror": "004fze387"
+        },
+        {
+          "name": "INFN Sezione di Trieste IFPU - Institute for Fundamental Physics of the Universe",
+          "ror": "0409c3r50"
+        }
+      ],
+      "orcid": "0000-0001-6499-6263"
+    },
+    {
+      "name": "Marco Crisostomi",
+      "affiliation": [
+        {
+          "name": "SISSA",
+          "ror": "004fze387"
+        },
+        {
+          "name": "INFN Sezione di Trieste IFPU - Institute for Fundamental Physics of the Universe",
+          "ror": "0409c3r50"
+        }
+      ],
+      "orcid": "0000-0002-7622-4911"
+    },
+    {
+      "name": "Stefano Liberati",
+      "affiliation": [
+        {
+          "name": "SISSA",
+          "ror": "004fze387"
+        },
+        {
+          "name": "INFN Sezione di Trieste IFPU - Institute for Fundamental Physics of the Universe",
+          "ror": "0409c3r50"
+        }
+      ],
+      "orcid": "0000-0002-7632-7443"
+    },
+    {
+      "name": "Lotte ter Haar",
+      "affiliation": [
+        {
+          "name": "SISSA",
+          "ror": "004fze387"
+        },
+        {
+          "name": "INFN Sezione di Trieste IFPU - Institute for Fundamental Physics of the Universe",
+          "ror": "0409c3r50"
+        }
+      ],
+      "orcid": "0000-0002-8731-5456"
+    }
+  ],
+  "file_paths": [
+    "files/Preprint/PRP_100038__2101.00641v3.pdf"
+  ]
+}

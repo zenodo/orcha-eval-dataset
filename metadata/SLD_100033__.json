@@ -5,6 +5,19 @@
   "publication_date": "2025-05-31",
   "language": "English",
   "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "The Social Science and Humanities Research Council",
+      "grant_number": null
+    },
+    {
+      "funder_name": "Digital Research Alliance of Canada",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Nathan D. Woods",

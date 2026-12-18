@@ -1,0 +1,91 @@
+{
+  "doi": "10.1038/s41598-021-83798-6",
+  "issn": [
+    {
+      "value": "2045-2322",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Scientific Reports",
+    "volume": "11",
+    "issue": "1",
+    "article_number": "4212"
+  },
+  "title": "Feral swine as sources of fecal contamination in recreational waters",
+  "publication_date": "2021",
+  "language": "English",
+  "abstract": "Recreational waters are primary attractions at many national and state parks where feral swine populations are established, and thus are possible hotspots for visitor exposure to feral swine contaminants. Microbial source tracking (MST) was used to determine spatial and temporal patterns of fecal contamination in Congaree National Park (CONG) in South Carolina, U.S.A., which has an established population of feral swine and is a popular destination for water-based recreation. Water samples were collected between December 2017 and June 2019 from 18 surface water sites distributed throughout CONG. Host specific MST markers included human (HF183), swine (Pig2Bac), ruminant (Rum2Bac), cow (CowM3), chicken (CL), and a marker for shiga toxin producing Escherichia coli (STEC; stx2). Water samples were also screened for culturable Escherichia coli (E. coli) as part of a citizen science program. Neither the cow nor chicken MST markers were detected during the study. The human marker was predominantly detected at boundary sites or could be attributed to upstream sources. However, several detections within CONG without concurrent detections at upstream external sites suggested occasional internal contamination from humans. The swine marker was the most frequently detected of all MST markers, and was present at sites located both internal and external to the Park. Swine MST marker concentrations≥ 43 gene copies/mL were associated with culturable E. coli concentrations greater than the U.S. Environmental Protection Agency beach action value for recreational waters. None of the MST markers showed a strong association with detection of the pathogenic marker (stx2). Limited information about the health risk from exposure to fecal contamination from non-human sources hampers interpretation of the human health implications.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International License",
+  "copyright": "foreign copyright protection may apply 2021",
+  "funding": [
+    {
+      "funder_name": "U.S. Geological Survey/National Park Service (USGS-NPS) Water Quality Partnership Program",
+      "grant_number": null
+    },
+    {
+      "funder_name": "USGS Toxic Substances Hydrology Program",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Anna McKee",
+      "affiliation": [
+        {
+          "name": "South Atlantic Water Science Center, U.S. Geological Survey",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0003-2790-5320"
+    },
+    {
+      "name": "Paul M. Bradley",
+      "affiliation": [
+        {
+          "name": "South Atlantic Water Science Center, U.S. Geological Survey",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0001-7522-8606"
+    },
+    {
+      "name": "David Shelley",
+      "affiliation": [
+        {
+          "name": "National Park Service, Congaree National Park",
+          "ror": null
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Shea McCarthy",
+      "affiliation": [
+        {
+          "name": "National Park Service, Congaree National Park",
+          "ror": null
+        },
+        {
+          "name": "Department of Environmental Health Sciences, University of South Carolina",
+          "ror": "02b6qw903"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marirosa Molina",
+      "affiliation": [
+        {
+          "name": "Office of Research and Development, U.S. Environmental Protection Agency",
+          "ror": null
+        }
+      ],
+      "orcid": "0000-0002-6373-8374"
+    }
+  ],
+  "file_paths": [
+    "files/Reports/RPT_100042__s41598-021-83798-6.pdf"
+  ]
+}

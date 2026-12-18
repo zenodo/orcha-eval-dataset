@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "NGT & ATLAS",
+  "publication_date": "2025-07-04",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN Next Generation Triggers",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Noemi Calace",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-1494-9538"
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100047__NGT&ATLAS_BSM_benchmarks_for_NGT_July25.pdf"
+  ]
+}

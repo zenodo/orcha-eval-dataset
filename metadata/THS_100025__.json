@@ -1,0 +1,26 @@
+{
+  "doi": null,
+  "title": "Simultaneous cross section measurements of top quark-antiquark pair production with additional heavy flavor jets at the CMS experiment",
+  "publication_date": "2025-01-24",
+  "language": "English",
+  "abstract": "This thesis presents a simultaneous cross section measurement of top quark-antiquark pair (t¯t) production in association with b jets, c jets, a Higgs boson, or a Z boson in the H/Z → bb¯ decay mode with exactly two charged leptons (e,µ), targeting the dilepton t¯t decay channel. The measurement is performed at the CMS experiment at the CERN LHC in proton-proton collisions at a center-of-mass energy of 13 TeV and the analyzed data corresponds to an integrated luminosity of approximately 60 fb−1. Collision events are modeled as a mathematical graph structure and processed using graph transformer neural network architectures based on multi-head attention mechanisms to perform multi-class classification. The measured cross sections are parameterized as signal strength parameters relative to the cross sections predicted by the Standard Model of particle physics (SM). Four signal strength parameters are simultaneously extracted in a maximum likelihood fit to data and result to 𝜇obst¯tB = 0.98+0.34−0.25, 𝜇obst¯tC = 0.74+0.41−0.41, 𝜇obst¯tH = 0.89+0.95−0.93, and 𝜇obst¯tZ = 1.28+1.15−1.06, corresponding to an observed (expected) significance of 15𝜎 (16𝜎) for t¯tB, 1.8𝜎 (2.9𝜎) for t¯tC, 1.0𝜎 (1.1𝜎) for t¯tH, and 1.2𝜎 (1.0𝜎) for t¯tZ compared to the SM prediction without these processes. The results reveal a good agreement with the SM expectation for the signal strength of one within the 68% confidence interval.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-Non Commercial 4.0 International License (CC BY-NC 4.0)",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Emanuel Pfeffer",
+      "affiliation": [
+        {
+          "name": "Karlsruhe Institute of Technology",
+          "ror": "04t3en479"
+        }
+      ],
+      "orcid": "0009-0009-1748-974X"
+    }
+  ],
+  "file_paths": [
+    "files/Thesis/THS_100025__CERN-THESIS-2025-002.pdf"
+  ]
+}

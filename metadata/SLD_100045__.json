@@ -1,0 +1,31 @@
+{
+  "doi": null,
+  "title": "Anomaly detection for the ATLAS trigger system",
+  "publication_date": "2025-04-11",
+  "language": "English",
+  "abstract": null,
+  "keywords": null,
+  "license": null,
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "CERN openlab",
+      "grant_number": null
+    }
+  ],
+  "authors": [
+    {
+      "name": "Kalle Pakarinen",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Slides/SLD_100045__Lightning_Talk_Kalle.pdf"
+  ]
+}

@@ -24,6 +24,22 @@
   "publication_date": "2026-02-06",
   "language": "English",
   "abstract": "Impedance measurements have long been used to study superconducting magnets in their non-energized state, providing valuable insights into their electromagnetic behaviour. However, studies involving powering have primarily been conducted at low currents, due to the impact of the power converter impedance on the measurement. This paper presents a comprehensive set of impedance measurements on the powered MQXFS7 superconducting magnet, marking the first time such measurements have been performed up to its nominal operating current of I = 16.23 kA. The magnet's impedance was characterized using two distinct measurement configurations: low-frequency (f = 10 Hz-1 kHz) and high-frequency (f = 1 kHz-45 kHz). Measurements were conducted across all powering phases (ramp-up, steady state, and ramp-down) at two cryogenic temperatures T = 1.9 K and 4.5 K. Impedance variations as a function of current were observed at T = 1.9 K, with the most notable result being an impedance shift towards the impedance measured at T=4.5K as the nominal operating current was approached. We hypothesize that this may be due to the presence of superconducting (Ti–6Al–4V) magnet poles. Being able to measure the impedance of superconducting magnets in a powered state represent a significant improvement in the understanding of impedance-based diagnostics for superconducting magnets, demonstrating their potential for characterizing magnet behaviour under operating conditions.",
+  "keywords": [
+    "Accelerator magnets",
+    "impedance",
+    "magnet diagnostic",
+    "magnetization",
+    "measurements and techniques",
+    "superconducting magnet"
+  ],
+  "copyright": "2026 The Authors",
+  "license": "Creative Commons Attribution 4.0 License",
+  "funding": [
+    {
+      "funder_name": "High Field Magnet R&D (HFM) Programme",
+      "grant_number": null
+    }
+  ],
   "authors": [
     {
       "name": "Magnus Bøgh Borregaard Christensen",

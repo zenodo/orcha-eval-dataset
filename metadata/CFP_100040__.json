@@ -1,0 +1,162 @@
+{
+  "doi": "10.1088/1757-899X/1344/1/012141",
+  "issn": [
+    {
+      "value": "1757-8981",
+      "type": "print"
+    },
+    {
+      "value": "1757-899X",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "IOP Conference Series: Materials Science and Engineering",
+    "volume": "1344",
+    "issue": "1",
+    "article_number": "012141"
+  },
+  "title": "Upgrade of the CERN cryogenic test facility for the HL-LHC superconducting magnets and superconducting links",
+  "publication_date": "2026",
+  "language": "English",
+  "abstract": "New superconducting magnets, based on Nb3Sn technology, have been developed for the HL-LHC project, the High-Luminosity upgrade of the LHC (Large Hadron Collider) at Interaction Points 1 and 5. These magnets require thorough testing in cryogenic conditions at 4.5 and 1.9 K before their installation into the LHC. Additionally, the HL-LHC includes high-current superconducting transmission lines (SC Links) for feeding the magnets of the Inner Triplets and Matching Sections at LHC Point 1 and Point 5, which also require cryogenic testing and validation before installation. The existing test benches built in the early 2000s to test the LHC magnets in CERN’s SM18 facility needed to be upgraded because the HL-LHC magnet apertures and internal line routings were incompatible. CERN has upgraded five test benches of the major LHC magnet test facility to perform the cryogenic powering tests and magnetic measurements of the HL-LHC magnets and SC Links. The upgrade included additional shuffling modules, anti-cryostats and new current leads. The paper details the cryogenic characteristics of the upgraded test benches and reports on the first operational results.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 licence",
+  "copyright": null,
+  "funding": null,
+  "authors": [
+    {
+      "name": "Olivier Pirotte",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-0724-7482"
+    },
+    {
+      "name": "Thomas Barbe",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Marco Buzio",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5752-1865"
+    },
+    {
+      "name": "Luca Dassa",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-5978-1003"
+    },
+    {
+      "name": "Vanessa Gahier",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Nicolas Guillotin",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Andrew John Lees",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Franco Mangiarotti",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8299-0711"
+    },
+    {
+      "name": "Remi Mauny",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Stephan Russenschuck",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-3370-7419"
+    },
+    {
+      "name": "Frederic Savary",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-7703-6840"
+    },
+    {
+      "name": "Arnaud Vande Craen",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gerard Willering",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100040__Pirotte_2026_IOP_Conf._Ser.__Mater._Sci._Eng._1344_012141.pdf"
+  ]
+}

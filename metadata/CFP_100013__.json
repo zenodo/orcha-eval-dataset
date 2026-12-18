@@ -1,0 +1,89 @@
+{
+  "doi": null,
+  "title": "Magnetic Reconnection, Cosmic Ray Acceleration, and Gamma-Ray emission around Black Holes and Relativistic Jets",
+  "publication_date": "2019-03-19",
+  "language": "English",
+  "abstract": "Particle acceleration by magnetic reconnection is now recognized as an important process in magnetically dominated regions of galactic and extragalactic black hole sources. This process helps to solve current puzzles specially related to the origin of the very high energy flare emission in these sources. In this review, we discuss this acceleration mechanism and show recent analytical studies and multidimensional numerical SRMHD and GRMHD (special and general relativistic magnetohydrodynamical) simulations with the injection of test particles, which help us to understand this process both in relativistic jets and coronal regions of these sources. The very high energy and neutrino emission resulting from the accelerated particles by reconnection is also discussed.",
+  "keywords": null,
+  "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)",
+  "copyright": "the author(s)",
+  "funding": [
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2013/10559-5"
+    },
+    {
+      "funder_name": "CNPq",
+      "grant_number": "308643/2017-8"
+    },
+    {
+      "funder_name": "FAPESP",
+      "grant_number": "2009/54006-4"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Elisabete de Gouveia Dal Pino",
+      "affiliation": [
+        {
+          "name": "Instituto de Astronomia, Geofísica e Ciências Atmosféricas - Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0001-8058-4752"
+    },
+    {
+      "name": "Rafael Alves Batista",
+      "affiliation": [
+        {
+          "name": "IAG - Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0003-2656-064X"
+    },
+    {
+      "name": "Luís H.S. Kadowaki",
+      "affiliation": [
+        {
+          "name": "IAG - Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0002-6908-5634"
+    },
+    {
+      "name": "Grzergorz Kowal",
+      "affiliation": [
+        {
+          "name": "EACH - Universidade de São Paulo, and UniSul",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0002-0176-9909"
+    },
+    {
+      "name": "Tania Medina Torrejon",
+      "affiliation": [
+        {
+          "name": "Instituto de Fisica - Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": "0000-0003-4666-1843"
+    },
+    {
+      "name": "Juan Carlos Ramirez-Rodriguez",
+      "affiliation": [
+        {
+          "name": "IAG - Universidade de São Paulo",
+          "ror": "036rp1748"
+        }
+      ],
+      "orcid": null
+    }
+  ],
+  "file_paths": [
+    "files/Conference_papers/CFP_100013__1903.08982v1.pdf"
+  ]
+}

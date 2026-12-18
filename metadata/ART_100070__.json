@@ -1,0 +1,601 @@
+{
+  "doi": "10.1103/fvsy-v1q6",
+  "issn": [
+    {
+      "value": "2643-1564",
+      "type": "electronic"
+    }
+  ],
+  "journal": {
+    "title": "Physical Review Research",
+    "volume": "8",
+    "issue": "1",
+    "article_number": "L012012"
+  },
+  "title": "Ionization potential of radium monofluoride",
+  "publication_date": "2026-01-13",
+  "language": "English",
+  "abstract": "The ionization potential (IP) of radium monofluoride (RaF) was measured to be 4.969(2)[10] eV, revealing a relativistic enhancement in the series of alkaline earth monofluorides. The results are in agreement with a relativistic coupled-cluster prediction of 4.981(7) eV, incorporating up to quantum electrodynamics corrections. Using the same computational methodology, an improved calculation for the dissociation energy (D0) of 5.54(5) eV is presented. This confirms that RaF joins the group of diatomic molecules for which D0 > IP, paving the way for precision control and interrogation of its Rydberg states.",
+  "keywords": null,
+  "license": "Creative Commons Attribution 4.0 International license",
+  "copyright": null,
+  "funding": [
+    {
+      "funder_name": "Office of Nuclear Physics, U.S. Department of Energy",
+      "grant_number": "DE-SC0021176"
+    },
+    {
+      "funder_name": "Office of Nuclear Physics, U.S. Department of Energy",
+      "grant_number": "DE-SC0021179"
+    },
+    {
+      "funder_name": "MISTI Global Seed Funds, Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)—Projektnummer 328961117— SFB 1319 ELCH",
+      "grant_number": "ST/P004423/1"
+    },
+    {
+      "funder_name": "MISTI Global Seed Funds, Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)—Projektnummer 328961117— SFB 1319 ELCH",
+      "grant_number": "ST/V001116/1"
+    },
+    {
+      "funder_name": "ERC Consolidator Grant",
+      "grant_number": "648381 (FNPMLS)"
+    },
+    {
+      "funder_name": "Belgian Excellence of Science (EOS)",
+      "grant_number": "40007501"
+    },
+    {
+      "funder_name": "KU Leuven C1",
+      "grant_number": "C14/22/104"
+    },
+    {
+      "funder_name": "FWO",
+      "grant_number": "G081422N"
+    },
+    {
+      "funder_name": "International Research Infrastructures (IRI)",
+      "grant_number": "I001323N"
+    },
+    {
+      "funder_name": "European on Grant Agreement",
+      "grant_number": "654002 (ENSAR2)"
+    },
+    {
+      "funder_name": "LISA: European Union’s H2020 Framework Programme",
+      "grant_number": "861198"
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "grant_number": "2016-03650"
+    },
+    {
+      "funder_name": "Swedish Research Council",
+      "grant_number": "2020-03505"
+    },
+    {
+      "funder_name": "National Key R&D Program of China",
+      "grant_number": "2022YFA1604800"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "grant_number": "12027809"
+    },
+    {
+      "funder_name": "Dutch Research Council (NWO)",
+      "grant_number": "Vi.Vidi.192.088"
+    },
+    {
+      "funder_name": "Dutch Research Council (NWO)",
+      "grant_number": "VI.C.212.016"
+    },
+    {
+      "funder_name": "Slovak Research and Development Agency",
+      "grant_number": "APVV-20-0098"
+    },
+    {
+      "funder_name": "Slovak Research and Development Agency",
+      "grant_number": "APVV-20-0127"
+    },
+    {
+      "funder_name": "JSPS Overseas Challenge Program for Young Researchers",
+      "grant_number": "201880193"
+    },
+    {
+      "funder_name": "JST Moonshot R&D",
+      "grant_number": "JPMJMS2269"
+    },
+    {
+      "funder_name": "NSF RII Track-4",
+      "grant_number": "2327247"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Shane Wilkins",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        },
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-8897-7227"
+    },
+    {
+      "name": "Holly Perrett",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0002-8831-2935"
+    },
+    {
+      "name": "Silviu-Marian Udrescu",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-1989-576X"
+    },
+    {
+      "name": "Aleksandra Kyuberis",
+      "affiliation": [
+        {
+          "name": "Van Swinderen Institute for Particle Physics and Gravity, University of Groningen",
+          "ror": "012p63287"
+        }
+      ],
+      "orcid": "0000-0001-7544-3576"
+    },
+    {
+      "name": "Lukáš F. Pašteka",
+      "affiliation": [
+        {
+          "name": "Van Swinderen Institute for Particle Physics and Gravity, University of Groningen",
+          "ror": "012p63287"
+        },
+        {
+          "name": "Department of Physical and Theoretical Chemistry, Faculty of Natural Sciences, Comenius University",
+          "ror": "0587ef340"
+        }
+      ],
+      "orcid": "0000-0002-0617-0524"
+    },
+    {
+      "name": "Mia Au",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        },
+        {
+          "name": "Department Chemie, Johannes Gutenberg-Universität Mainz",
+          "ror": "023b0x485"
+        }
+      ],
+      "orcid": "0000-0002-8358-7235"
+    },
+    {
+      "name": "Ivana Belosevic",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        },
+        {
+          "name": "TRIUMF",
+          "ror": "03kgj4539"
+        }
+      ],
+      "orcid": "0000-0002-8001-8889"
+    },
+    {
+      "name": "R. Berger",
+      "affiliation": [
+        {
+          "name": "Fachbereich Chemie, Philipps-Universität Marburg",
+          "ror": "01rdrb571"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Cory Binnersley",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0009-0005-4174-6014"
+    },
+    {
+      "name": "M. L. Bissell",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Anastasia Borschevsky",
+      "affiliation": [
+        {
+          "name": "Van Swinderen Institute for Particle Physics and Gravity, University of Groningen",
+          "ror": "012p63287"
+        }
+      ],
+      "orcid": "0000-0002-6558-1921"
+    },
+    {
+      "name": "Alexander A. Breier",
+      "affiliation": [
+        {
+          "name": "Laboratory for Astrophysics, Institute of Physics, University of Kassel",
+          "ror": "04zc7p361"
+        }
+      ],
+      "orcid": "0000-0003-1086-9095"
+    },
+    {
+      "name": "Alex Brinson",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-9551-5298"
+    },
+    {
+      "name": "Katerina Chrysalidis",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0003-2908-8424"
+    },
+    {
+      "name": "Thomas Elias Cocolios",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0002-0456-7878"
+    },
+    {
+      "name": "B. S. Cooper",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "R. P. de Groote",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0003-4942-1220"
+    },
+    {
+      "name": "Anaïs Dorne",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0002-4014-5816"
+    },
+    {
+      "name": "Ephraim Eliav",
+      "affiliation": [
+        {
+          "name": "School of Chemistry, Tel Aviv University",
+          "ror": "04mhzgx49"
+        }
+      ],
+      "orcid": "0000-0002-2656-4934"
+    },
+    {
+      "name": "Robert W. Field",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-7609-4205"
+    },
+    {
+      "name": "Kieran Flanagan",
+      "affiliation": [
+        {
+          "name": "Photon Science Institute, The University of Manchester",
+          "ror": "027m9bs27"
+        },
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0003-0847-2662"
+    },
+    {
+      "name": "Serge Franchoo",
+      "affiliation": [
+        {
+          "name": "Laboratoire Irène Joliot-Curie",
+          "ror": "03gc1p724"
+        }
+      ],
+      "orcid": "0000-0001-7520-5922"
+    },
+    {
+      "name": "RONALD FERNANDO GARCIA RUIZ",
+      "affiliation": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "ror": "042nb2s44"
+        }
+      ],
+      "orcid": "0000-0002-2926-5569"
+    },
+    {
+      "name": "Konstantin Gaul",
+      "affiliation": [
+        {
+          "name": "Fachbereich Chemie, Philipps-Universität Marburg",
+          "ror": "01rdrb571"
+        }
+      ],
+      "orcid": "0000-0002-6990-6949"
+    },
+    {
+      "name": "Sarina Geldhof",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0002-1335-3505"
+    },
+    {
+      "name": "Thomas Giesen",
+      "affiliation": [
+        {
+          "name": "Laboratory for Astrophysics, Institute of Physics, University of Kassel",
+          "ror": "04zc7p361"
+        }
+      ],
+      "orcid": "0000-0002-2401-0049"
+    },
+    {
+      "name": "Fredrik Olof Andre Parnefjord Gustafsson",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0003-2063-4310"
+    },
+    {
+      "name": "Dag Hanstorp",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Gothenburg",
+          "ror": "01tm6cn81"
+        }
+      ],
+      "orcid": "0000-0001-6490-6897"
+    },
+    {
+      "name": "Reinhard Heinke",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-6053-1346"
+    },
+    {
+      "name": "Agota Koszorus",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-7959-8786"
+    },
+    {
+      "name": "Sonja Kujanpää",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Accelerator Laboratory, University of Jyväskylä",
+          "ror": "05n3dz165"
+        }
+      ],
+      "orcid": "0000-0002-5709-3442"
+    },
+    {
+      "name": "L. Lalanne",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Gerda Neyens",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0001-8613-1455"
+    },
+    {
+      "name": "M. Nichols",
+      "affiliation": [
+        {
+          "name": "Department of Physics, University of Gothenburg",
+          "ror": "01tm6cn81"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "J. R. Reilly",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Christopher Ricketts",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0003-1084-3573"
+    },
+    {
+      "name": "Sebastian Rothe",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0001-5727-7754"
+    },
+    {
+      "name": "Ayaki Sunaga",
+      "affiliation": [
+        {
+          "name": "Department of Physics, Graduate School of Science, Kyoto University",
+          "ror": "02kpeqv85"
+        },
+        {
+          "name": "ELTE, Eötvös Loránd University, Institute of Chemistry",
+          "ror": "01jsq2704"
+        }
+      ],
+      "orcid": "0000-0002-3802-680X"
+    },
+    {
+      "name": "Bram van den Borne",
+      "affiliation": [
+        {
+          "name": "KU Leuven, Instituut voor Kern- en Stralingsfysica",
+          "ror": "05f950310"
+        }
+      ],
+      "orcid": "0000-0003-3348-7276"
+    },
+    {
+      "name": "Adam Robert Vernon",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0001-8130-0109"
+    },
+    {
+      "name": "Q. Wang",
+      "affiliation": [
+        {
+          "name": "School of Nuclear Science and Technology, Lanzhou University",
+          "ror": "01mkqqe32"
+        }
+      ],
+      "orcid": null
+    },
+    {
+      "name": "Julius Wessolek",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, The University of Manchester",
+          "ror": "027m9bs27"
+        }
+      ],
+      "orcid": "0000-0001-9804-5538"
+    },
+    {
+      "name": "Frank Wienholtz",
+      "affiliation": [
+        {
+          "name": "CERN",
+          "ror": "01ggx4157"
+        }
+      ],
+      "orcid": "0000-0002-4367-7420"
+    },
+    {
+      "name": "Xiaofei Yang",
+      "affiliation": [
+        {
+          "name": "School of Physics and State Key Laboratory of Nuclear Physics and Technology, Peking University",
+          "ror": "02v51f717"
+        }
+      ],
+      "orcid": "0000-0002-1633-4000"
+    },
+    {
+      "name": "Yan Zhou",
+      "affiliation": [
+        {
+          "name": "Department of Physics and Astronomy, University of Nevada",
+          "ror": "01keh0577"
+        }
+      ],
+      "orcid": "0000-0003-2786-6405"
+    },
+    {
+      "name": "Carsten Zülch",
+      "affiliation": [
+        {
+          "name": "Fachbereich Chemie, Philipps-Universität Marburg",
+          "ror": "01rdrb571"
+        }
+      ],
+      "orcid": "0009-0007-2563-1342"
+    }
+  ],
+  "file_paths": [
+    "files/Articles/ART_100070__fvsy-v1q6.pdf"
+  ]
+}
